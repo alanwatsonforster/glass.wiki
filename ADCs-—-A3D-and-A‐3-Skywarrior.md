@@ -13,4 +13,4 @@ ADC from TSOH.
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/avskywar.html)
-- [Wikipedia on A-3](https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior)
+- [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior)
