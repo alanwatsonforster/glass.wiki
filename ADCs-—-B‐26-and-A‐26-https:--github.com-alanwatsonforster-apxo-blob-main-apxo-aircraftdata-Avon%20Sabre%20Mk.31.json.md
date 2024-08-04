@@ -1,0 +1,23 @@
+# B-26 Invader and A-26A Counter-Invader
+
+## B-26B
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B.json)
+
+ADC in APJ 51.
+
+## B-26C
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C.json)
+
+ADC in APJ 51. The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
+
+## B-26K/A-26A
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26K.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-26A.json)
+
+ADC in APJ 51.
+
+## Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
