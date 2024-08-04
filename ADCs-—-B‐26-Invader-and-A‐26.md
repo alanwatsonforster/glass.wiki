@@ -20,4 +20,5 @@ ADC in APJ 51.
 
 ## Bibliography
 
+- [Goebel][https://www.airvectors.net/ava26.html]
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
