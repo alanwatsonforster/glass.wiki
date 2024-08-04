@@ -12,7 +12,7 @@ ADC from TSOH.
 
 ## A-1J (AD-7)
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A1-J.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1J.json)
 
 ADC from TSOH.
 
