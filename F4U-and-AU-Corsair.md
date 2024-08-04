@@ -14,6 +14,7 @@ ADC appears as a variant on the F4U-5 ADC from APJ 32.
 
 ## Bibliography
 
+- [Goebel](https://www.airvectors.net/avf4u.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
 
 
