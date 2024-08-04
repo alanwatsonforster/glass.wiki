@@ -1,0 +1,20 @@
+# F4U and AU Corsair
+
+## F4U-5
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
+
+ADC from APJ 32.
+
+## AU-1
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
+
+ADC appears as a variant on the F4U-5 ADC from APJ 32.
+
+## Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
+
+
+
