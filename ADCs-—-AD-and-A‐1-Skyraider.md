@@ -4,7 +4,7 @@
 
 ADC from TSOH.
 
-## AD-6/
+## AD-6/A-1H
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-6.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1H.json)
 
