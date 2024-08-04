@@ -1,14 +1,14 @@
 ## A3D-2/A-3B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-3.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A3D-2.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-3.json)
 
 ADC from TSOH.
 
 ## A3D-2Q/EA-3B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/EA-3.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A3D-2Q.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/EA-3.json)
 
-ADC from TSOH.
+ADC from TSOH, as a variant of the A-3.
 
 ## Bibliography
 
