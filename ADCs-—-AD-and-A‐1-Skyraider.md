@@ -18,4 +18,5 @@ ADC from TSOH.
 
 ## Bibliography
 
+- [Goebel](https://www.airvectors.net/ava1spad.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-1_Skyraider)
