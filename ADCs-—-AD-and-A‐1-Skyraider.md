@@ -16,6 +16,12 @@ This had no dive brakes.
 
 Wikipedia mentions it being flown by the USN, USMC, USAF, and RVNAF.
 
+## AD-5N/A-1G
+
+- No ADC.
+
+Flown by RVNAF.
+
 ## AD-6/A-1H
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-6.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1H.json)
