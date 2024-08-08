@@ -4,6 +4,18 @@
 
 ADC from TSOH.
 
+## AD-5/A-1E
+
+- No ADC
+
+This had side-by-side seating for a pilot and copilot. However, Wikipedia mentions several missions with apparently only a pilot (the shoot-downs of Sather and Goss and the rescue by Fisher).
+
+This had no dive brakes.
+
+Wikipedia mentions it being flown by the USN, USMC, USAF, and RVNAF.
+
+Used by 602nd Air Commando Squadron used A-1Es in Operation Farm Gate.
+
 ## AD-6/A-1H
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-6.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1H.json)
@@ -20,3 +32,6 @@ ADC from TSOH.
 
 - [Goebel](https://www.airvectors.net/ava1spad.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-1_Skyraider)
+- [Wikipedia on Farm Gate](https://en.wikipedia.org/wiki/Operation_Farm_Gate)
+- [Air Force Magazine on A-1E](https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2007/June%202007/0607classics.pdf), which mentions the A-1E was used in Farm Gate with a Vietnamese crew member.
+- [Jayne](https://www.airuniversity.af.edu/Portals/10/ASPJ/journals/Volume-31_Issue-2/V-Jayne.pdf), which mentions the Stanley extraction system was retrofitted in 1967.
