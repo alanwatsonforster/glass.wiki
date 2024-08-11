@@ -12,7 +12,7 @@ ADC adapted by AWF from A-1H. Added in [f9d795f](https://github.com/alanwatsonfo
 
 This had side-by-side seating for a pilot and copilot. The 602nd Air Commando Squadron used the A-1E in Farm Gate with a USAF pilot and Vietnamese copilot, but in later USAF and USN action it flew with only a pilot (see the shoot-downs of Sather and Goss and the rescue by Fisher).
 
-Wikipedia says it had no dive brakes, but Goebel says it retained the ventral brake.
+The A-1E omits the lateral dive brakes and retains only the ventral dive brakes, so its speed brake DP capability is less than that of the other A-1s. Added in [c7fc1dc](https://github.com/alanwatsonforster/apxo/commit/c7fc1dca91757dd5eec766faee8ae8cef6d66429).
 
 Wikipedia mentions it being flown by the USN, USMC, USAF, and RVNAF.
 
