@@ -18,4 +18,6 @@ The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight ru
 
 I have created an ADC to allow it to be used with normal flight rules.
 
+- Power: I assume half the power of the B-26 (so 0.5 at FT, regardless of configuration) and fade this to half above a speed of 2.5. This gives an acceleration of about 0.5 in four turns at speed 2.5 or less and 0.5 in eight turns at speed 3.0 or more.
+
 
