@@ -16,11 +16,12 @@ The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight ru
  - Ceiling = 40
  - Defensive guns with to-hit rolls of 2/1/1, modified by -1 if firing in the 60- arc, target size, and -1 for each additional bomber attacking. Attack rating = 2. Unlimited ammunition. Defensive guns can fire twice per turn, but only once offensively.
 
-I have created an ADC to allow it to be used with normal flight rules. I do not have definitive flight characteristics for the B-29, so much of this is based on imagination and informed by the ADC for the B-26 (which used two 2,000 hp radials rather than four 2,200 hp radials).
+I have created an ADC to allow it to be used with normal flight rules, based on the SAC and informed by the ADC for the B-26 (which used two 2,000 hp radials rather than four 2,200 hp radials).
 
 - Power. I assume half the power of the B-26 (so 0.5 at FT, regardless of configuration) and a similar fade above a speed of 2.5. This gives an acceleration of about 0.5 in four turns at speed 2.5 or less and 0.5 in eight turns at speed 3.0 or more.
 
-- Cruise speed. Wikipedia gives a cruise speed of 220 mph, so I adopt 2.0. 
+- Cruise speed. Wikipedia gives a cruise speed of 220 mph, so I adopt 2.0.
+
 - Climb speed. The "B-29 Combat Crew Manual" (referenced on the Wikipedia page) states on pages III-4 and III-5 that the optimum speed for climbing is 200 mph.
 
 - Fuel consumption. I assume twice the fuel consumption of the B-26.
@@ -33,7 +34,7 @@ I have created an ADC to allow it to be used with normal flight rules. I do not 
 
 - Configuration. The AP model has configuration determined by weapons and other stores. This is not really applicable to the B-29, which takes off with about 45,000 lb of fuel and 10,000-20,000 lb of bombs. The SAC gives an empty weight of 72,000 lb, a typical take-off weight of 140,000 lb, a typical landing weight of 84,000 lb, and a typical combat weight of 100,000 lb (excluding the bomb load).
 
-- We will assume: DT = 120,000 to 140,000 lb (e.g., combat weight plus 20,000 lb of bombs); 1/2 = 100,000 to 120,000 lb (e.g., combat weight with 10,000 lb bombs); CL = 100,000 lb or less (i.e., combat weight after dropping bombs).
+- We will assume: DT = 115,000 to 140,000 lb (e.g., combat weight plus 15,000 lb of bombs); 1/2 = 105,000 to 115,000 lb (e.g., combat weight with 5,000 to 15,000 lb bombs); CL = 105,000 lb or less (i.e., combat weight with 5,000 or less of bombs). Assuming 500 lb bombs carried internally (so 1.0 load points each), these correspond to limits of 10 and 30. The maximum load is 20,000.
 
 - Ceiling from SAC
   - 36,000 ft (500 ft/min) at combat weight (CL)
@@ -68,7 +69,5 @@ I have created an ADC to allow it to be used with normal flight rules. I do not 
 
 ## Bibliography
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
 - SAC
-
-
+- [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
