@@ -24,6 +24,17 @@ ADC from the TSOH ADC for the F-4B/C.
 
 Given as a variant of the F-4C on the TSOH ADC for the F-4B/C.
 
+## F-4E
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4E.json)
+
+ADC from the TSOH ADC for the F-4E/J.
+
+## F-4J
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4J.json)
+
+ADC from the TSOH ADC for the F-4E/J.
 
 
 
