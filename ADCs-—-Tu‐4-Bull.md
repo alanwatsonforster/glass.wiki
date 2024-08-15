@@ -1,0 +1,40 @@
+# Tu-4 Bull
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Tu-4.json)
+
+The ADC is based on that for the [B-29](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9029-Superfortress).
+
+The twin .50 cal machine guns in the B-29 were replaced with twin 23 mm NS-23 (Nudelman-Suranov) cannons. We can compare them to the twin AM-23 (Afanasev-Makarov) cannons in the Tu-16 and the twin NR-23 mm (Nudelman-Rikhter) cannons in the Il-28. The rates of fire per barrel are:
+
+- .50 cal M2	800 RPM
+- NS-23		550 RPM
+- AM-23		1250 RPM
+- NR-23		650 RPM
+
+In Air Power, these are:
+
+- B-26		0=2	1=1	2=1	Ammo = ?		AtA = 2	360 degrees
+- B-29		0=2	1=1	2=1	Ammo = ?		AtA = 2	90+ arc
+- B-29		0=3	1=2	2=2	Ammo = ?		AtA = 2	60− arc
+- Il-28		0=3	1=2	2=1	Ammo = 6.0		AtA = 4	60− arc
+- Tu-16		0=2	1=1	2=1	Ammo = 12.0		AtA = 4	360 degrees
+
+The B-29 has a −1 modifier when firing into its 60− arc, which I show above, and are otherwise modified only for size. The Il-28 tail guns can fire into the 60− arc with no modifiers except target size. The Tu-16 guns are only modified by target size and possibly tail radar ranging in the 30− arc.
+
+All can fire defensively twice against aircraft carrying out gun attacks. The B-26 can only fire at one target, since there is only one gunner, but it can fire twice. The B-26 and B-29 can fire offensively once if they do not fire defensively, and I presume the Tu-16 could do the same.
+
+I’m surprised the rolls to hit of the Tu-16 are so low, given the higher rate of fire of the AM-23 compared to the NR-23 and, presumably, its longer range compared to the .50 cal in the B-29. That said, the Tu-16 has a tail radar that gives a −1 RE modifier against targets in its 30− arc on a roll of 7−. Successful ranging gives an effective rating of 3/2/2. The Il-28 does not have an equivalent capability.
+The −1 modifier for the B-29 is rather generous, as it gives a better roll-to-hit than that Il-28 at a range of 2.
+
+I’d suggest that the AtA rating of the Tu-4 be 4, matching the other similar twin 23 mm mounts.
+
+Given the similarity between their fire-control systems and rates of fire, the rolls-to-hit of the Tu-4 should be no worse than the B-29. They should also be no better than the similar Il-28, but as noted above the Il-28 is not completely consistent with the B-29 tail gun. I adopt the B-29 rolls-to-hit.
+
+- Tu-4		0=2	1=1	2=1	Ammo = 20		AtA = 4	60+ arc
+- Tu-4		0=3	1=2	2=2	Ammo = 20		AtA = 4	60− arc
+
+The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The weight of the NS-23 round is about 6.2 oz. Assuming the same weight of ammunition, the Tu-4 would carry 380 rounds per gun. With a rate of 550 RPM, this gives 20 two-second bursts.
+
+## Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-4)
