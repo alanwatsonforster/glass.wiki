@@ -36,5 +36,7 @@ ADC from the TSOH ADC for the F-4E/J.
 
 ADC from the TSOH ADC for the F-4E/J.
 
+## Bibliography
 
+- [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II)
 
