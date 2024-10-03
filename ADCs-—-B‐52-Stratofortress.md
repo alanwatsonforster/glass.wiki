@@ -11,3 +11,7 @@ ADC from TSOH.
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-52G.json)
 
 ADC from TSOH.
+
+## Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress)
