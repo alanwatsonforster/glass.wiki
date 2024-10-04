@@ -2,9 +2,14 @@
 
 ## B-26B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B.json)
+- [ADC for original WWII variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B.json)
+- [ADC for 1950s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B (1950s).json)
+- [ADC for 1960s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B (1960s).json)
 
 ADC in APJ 51.
+
+The 1950s variant deletes the lower turret and adds extra fuel. The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
+
 
 ## B-26C
 
