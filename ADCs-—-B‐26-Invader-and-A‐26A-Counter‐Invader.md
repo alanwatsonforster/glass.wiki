@@ -3,8 +3,8 @@
 ## B-26B
 
 - [ADC for original WWII variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B.json)
-- [ADC for 1950s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B (1950s).json)
-- [ADC for 1960s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B (1960s).json)
+- [ADC for 1950s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(1950s).json)
+- [ADC for 1960s variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(1960s).json)
 
 ADC in APJ 51.
 
