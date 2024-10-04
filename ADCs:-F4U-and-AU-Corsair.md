@@ -10,6 +10,8 @@ ADC from APJ 32.
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
 
+Attack variant for USMC, with armor, oil coolers relocated to reduce vulnerability,  simplified superchargers, and two additional weapon racks.
+
 ADC appears as a variant on the F4U-5 ADC from APJ 32.
 
 ## Bibliography
