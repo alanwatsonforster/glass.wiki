@@ -8,7 +8,9 @@
 
 ADC in APJ 51.
 
-The 1950s variant deletes the lower turret and adds extra fuel. The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
+The 1950s variant deletes the lower turret and adds extra fuel. Drendel (p. 8) states that Invaders destined for service in the Pacific swapped the lower turret for a 125-gal fuel tank.
+
+The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
 
 
 ## B-26C
@@ -25,5 +27,6 @@ ADC in APJ 51.
 
 ## Bibliography
 
+- Drendel, "A/B-26 Invader Illustrated"
 - [Goebel](https://www.airvectors.net/ava26.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
