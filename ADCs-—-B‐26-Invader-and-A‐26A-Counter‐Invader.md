@@ -8,6 +8,8 @@
 
 ADC in APJ 51.
 
+Drendel (pp. 5—8) states that the original B-26B had six nose guns (possibly augmented by up to twelve additional guns in under-wing pods), but the post-was B-26B was modified to have eight nose guns and six wing guns from the B-26D.
+
 The 1950s variant deletes the lower turret and adds extra fuel. Drendel (p. 8) states that Invaders destined for service in the Pacific swapped the lower turret for a 125-gal fuel tank.
 
 The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
