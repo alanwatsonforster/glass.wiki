@@ -24,13 +24,15 @@ The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C.json)
 
-ADC in APJ 51. The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
+ADC in APJ 51. 
 
 Originally designated the A-26C, but redesigned as the B-26C in 1948 (Baughter).
 
 In Korea, some B-26Cs carried an H2S radar for night bombing (Baughter).
 
 Drendel (p. 8) states that the B.26C had a Norden bombsight.
+
+The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
 ## B-26K/A-26A
 
