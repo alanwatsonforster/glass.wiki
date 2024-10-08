@@ -38,6 +38,10 @@ Drendel (p. 8) states that the B.26C had a Norden bombsight.
 
 ADC in APJ 51.
 
+Converted from 40  by On Mark Engineering Company.
+
+All B-26Ks were fitted with eight-gun noses --- although these could be replaced by the glass nose -- and the wing guns were deleted (Baughter).
+
 ## Bibliography
 
 - [Baughter](http://www.joebaugher.com/usattack/a26.html)
