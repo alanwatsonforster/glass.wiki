@@ -8,9 +8,14 @@
 
 ADC in APJ 51.
 
-Drendel (pp. 5—8) states that the original B-26B had six nose guns (possibly augmented by up to eight additional guns in twin-gun under-wing pods), but the post-was B-26B was modified to have eight nose guns and six wing guns from the B-26D.
+Originally designated the A-26B, but redesigned as the B-26B in 1948 (Baughter).
 
-The 1950s variant deletes the lower turret and adds extra fuel. Drendel (p. 8) states that Invaders destined for service in the Pacific swapped the lower turret for a 125-gal fuel tank.
+The early version B-26B had six nose guns (possibly augmented by up to eight additional guns in twin-gun under-wing pods), but later was modified to have eight nose guns and six wing guns (Baughter).
+
+Invaders destined for service in the Pacific swapped the lower turret for a 125-gal fuel tank (Baughter).
+
+The 1950s variant deletes the lower turret and adds extra fuel. 
+
 
 The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
 
@@ -20,6 +25,10 @@ The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C.json)
 
 ADC in APJ 51. The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
+
+Originally designated the A-26C, but redesigned as the B-26C in 1948 (Baughter).
+
+In Korea, some B-26Cs carried an H2S radar for night bombing (Baughter).
 
 Drendel (p. 8) states that the B.26C had a Norden bombsight.
 
@@ -31,6 +40,7 @@ ADC in APJ 51.
 
 ## Bibliography
 
+- [Baughter](http://www.joebaugher.com/usattack/a26.html)
 - Drendel, "A/B-26 Invader Illustrated"
 - [Goebel](https://www.airvectors.net/ava26.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
