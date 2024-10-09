@@ -12,7 +12,7 @@ Originally designated the A-26B, but redesigned as the B-26B in 1948 (Baughter).
 
 The early version B-26B had six nose guns (possibly augmented by up to eight additional guns in twin-gun under-wing pods), but later was modified to have eight nose guns and six wing guns (Baughter).
 
-Invaders destined for service in the Pacific swapped the lower turret for a 125-gal fuel tank (Baughter).
+Invaders destined for service in the Pacific swapped the lower turret for an additional fuel tank, whose capacity is given as either 125 gal (Baughter) or 175 gal Clayborn, quoted by Drendel, p. 53). Those that fought in Korea were a mixture of variants with one and two turrets (Clayborn, quoted by Drendel, p. 53; Drendel also shows photos of both in Korea).
 
 The 1950s variant deletes the lower turret and adds extra fuel. 
 
@@ -30,7 +30,11 @@ Originally designated the A-26C, but redesigned as the B-26C in 1948 (Baughter).
 
 In Korea, some B-26Cs carried an H2S radar for night bombing (Baughter).
 
-Drendel (p. 8) states that the B.26C had a Norden bombsight.
+The B-26C had a Norden bombsight (Drendel, p. 8).
+
+The original B-26C had two .50 cal nose guns on the right side. However, I see no evidence for these in the 1950s aircraft shown by Drendel.
+
+
 
 The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
