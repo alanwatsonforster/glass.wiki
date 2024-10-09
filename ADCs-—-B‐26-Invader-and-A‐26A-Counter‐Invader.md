@@ -12,10 +12,9 @@ Originally designated the A-26B, but redesigned as the B-26B in 1948 (Baughter).
 
 The early version B-26B had six nose guns (possibly augmented by up to eight additional guns in twin-gun under-wing pods), but later was modified to have eight nose guns and six wing guns (Baughter).
 
-Invaders destined for service in the Pacific swapped the lower turret for an additional fuel tank, whose capacity is given as either 125 gal (Baughter) or 175 gal Clayborn, quoted by Drendel, p. 53). Those that fought in Korea were a mixture of variants with one and two turrets (Clayborn, quoted by Drendel, p. 53; Drendel also shows photos of both in Korea).
+Invaders destined for service in the Pacific swapped the lower turret for an additional fuel tank, whose capacity is given as either 125 gal (Baughter) or 175 gal (Clayborn, quoted by Drendel, p. 53). Those that fought in Korea were a mixture of variants with one and two turrets (Clayborn, quoted by Drendel, p. 53; Drendel also shows photos of both in Korea).
 
 The 1950s variant deletes the lower turret and adds extra fuel. 
-
 
 The 1960s variant deletes both turrets, the wing guns, and adds extra fuel.
 
