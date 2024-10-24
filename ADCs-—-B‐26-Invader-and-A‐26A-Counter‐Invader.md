@@ -41,7 +41,7 @@ The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal no
 
 ADC in APJ 51.
 
-Converted from 40 B-26B/B-26C/RB-26C by On Mark Engineering Company (Graham).
+Converted from 40 B-26s by On Mark Engineering Company (Graham).
 
 All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses.
 
