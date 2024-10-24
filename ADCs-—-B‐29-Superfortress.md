@@ -69,6 +69,11 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
   - 12 x 1,000 lb GP (18 load points)
   - 40 x 500 lb GP (40 load points)
 
+## RB-29A
+  
+- [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
+
+
 ## Bibliography
 
 - SAC
