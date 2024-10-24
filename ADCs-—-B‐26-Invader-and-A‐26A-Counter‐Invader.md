@@ -2,9 +2,9 @@
 
 ## B-26B
 
-- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(Two Turrets).json)
-- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(One Turret).json)
-- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(No Turrets).json)
+- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(Two%20Turrets).json)
+- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(One%20Turret).json)
+- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(No%20Turrets).json)
 
 ADC in APJ 51.
 
@@ -16,9 +16,9 @@ In WWII, Invaders destined for service in Europe had two turrets whereas those d
 
 ## B-26C
 
-- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(Two Turrets).json)
-- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(One Turret).json)
-- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(No Turrets).json)
+- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(Two%20Turrets).json)
+- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(One%20Turret).json)
+- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(No%20Turrets).json)
 
 ADC in APJ 51. 
 
