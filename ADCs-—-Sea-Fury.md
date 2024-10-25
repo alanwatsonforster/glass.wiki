@@ -4,3 +4,7 @@
 
 
 ADC from APJ 32.
+
+# Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Hawker_Sea_Fury)
