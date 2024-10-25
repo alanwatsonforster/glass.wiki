@@ -7,4 +7,5 @@ ADC from APJ 32.
 
 # Bibliography
 
+- [Goebel](https://www.airvectors.net/avcfury.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Hawker_Sea_Fury)
