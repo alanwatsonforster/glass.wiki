@@ -11,7 +11,9 @@ Typical air-to-ground loads:
 - 12 x [RP-3 rockets](https://en.wikipedia.org/wiki/RP-3) (two each on stations 5–10)
 - 500 lb or 1000 lb bombs (one each on stations 1 and 4)
 - 1000 lb incendiary bombs (one each on stations 1 and 4)
-- 90 gal fuel tanks (one each on stations 2 and 3)
+- 90 gal (400L) fuel tanks (one each on stations 2 and 3)
+
+Stations 1 and 4 and stations 5-10 cannot be used simultaneously.
 
 # Bibliography
 
