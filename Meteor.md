@@ -6,6 +6,8 @@ ADC from APJ 50.
 
 - The blind arc might better be 30L rather than 30-.
 
+Used by No. 77 Squadron RAAF in Korea from July 1951 (Wikipedia).
+
 Typical loads:
 
 - Centerline conformal 175 gal (800L) fuel tank (weight 1600, load 3.0 full and 2.0 empty, and 70 fuel points).
@@ -14,6 +16,8 @@ Typical loads:
 - Eight RP-3 rockets (on stations 4–11)
 
 Stations 1 and 3 and stations 4-11 cannot be used simultaneously.
+
+The centerline tank was used in Korea (photo in Wikipedia).
 
 # Meteor FR.9
 
