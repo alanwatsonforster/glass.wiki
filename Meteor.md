@@ -29,4 +29,5 @@ ADC from APJ 50.
 
 - [Goebel](https://www.airvectors.net/avmeteor.html)
 - [Tempora Aviation Museum](https://aviationmuseum.com.au/gloster-meteor-f-8/)
-- [Wikipedia](https://en.wikipedia.org/wiki/Gloster_Meteor)
+- [Wikipedia on Meteor](https://en.wikipedia.org/wiki/Gloster_Meteor)
+- [Wikipedia on No 77 Squadron RAAF](https://en.wikipedia.org/wiki/No._77_Squadron_RAAF)
