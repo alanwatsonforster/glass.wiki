@@ -37,3 +37,5 @@ M24 used by: B-36, B-47, B-66, F-89C.
 ## Colt Mk 12
 
 Developed from the M24, using a lighter round for a higher rate of fire (1000 RPM) and muzzle velocity (1010 m/s).
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Colt_Mk_12_cannon)
