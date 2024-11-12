@@ -8,8 +8,9 @@ Single-barreled gas-operation with a rate of 700 RPM and muzzle velocity of 870 
 
 British licensed versions.
 
-- Mk. II used by: Meteor
-- Mk. V used by: Sea Fury.
+Mk. II used by: Meteor
+
+Mk. V used by: Sea Fury.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#British_production)
 
