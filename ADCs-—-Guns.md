@@ -1,6 +1,6 @@
 # 20 mm Hispano-Suiza HS.404
 
-Single-barreled gas-operation with a rate of 700 RPM.
+Single-barreled gas-operation with a rate of 700 RPM and muzzle velocity of 870 m/s.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404)
 
