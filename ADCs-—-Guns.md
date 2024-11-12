@@ -1,0 +1,25 @@
+# 20 mm Hispano-Suiza HS.404
+
+Single-barreled gas-operation with a rate of 700 RPM.
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404)
+
+## Hispano Mk. 1 to Mk. V
+
+British licensed versions.
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#British_production)
+
+## 20 mm M1/M2/M3
+
+US adaptions of British version Hispano. The M1 was adapted from the Mk 1, the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
+
+Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
+
+## 20 mm M24
+
+M3 with electrical cocking to allow recovery from misfires.
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
