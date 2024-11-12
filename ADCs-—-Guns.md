@@ -8,6 +8,9 @@ Single-barreled gas-operation with a rate of 700 RPM.
 
 British licensed versions.
 
+- Mk. II used by: Meteor
+- Mk. V used by: Sea Fury.
+
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#British_production)
 
 ## 20 mm M1/M2/M3
