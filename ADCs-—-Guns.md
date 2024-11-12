@@ -24,12 +24,16 @@ M2 used by: B-29, AD/A-1, F3D, F9F Panther, F9F Cougar
 
 M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
 
-M24 used by: B-36, B-47, B-66, F-89C.
-
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
 ## 20 mm M24
 
 M3 with electrical cocking to allow recovery from misfires.
 
+M24 used by: B-36, B-47, B-66, F-89C.
+
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
+
+## Colt Mk 12
+
+Developed from the M24, using a lighter round for a higher rate of fire (1000 RPM) and muzzle velocity (1010 m/s).
