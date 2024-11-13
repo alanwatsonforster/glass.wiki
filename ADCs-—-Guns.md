@@ -34,9 +34,12 @@ The M12 does not seem to be the same as the "Colt Mk 12", as according to Wikipe
 
 The designation "Mark 16" was used for M3 and M24 cannon adapted small-craft in Vietnam.
 
+Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed".
+
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
 - [Mark 16](http://www.navweaps.com/Weapons/WNUS_20mm_mk16.php)
+- Chin, The Machine Gun, Volume III.
 
 ## 20 mm M24
 
