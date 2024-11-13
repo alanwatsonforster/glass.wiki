@@ -17,7 +17,9 @@ ADC from TSOH
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3.json)
 - [ADC for variant with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3%20(ATA%20Refueling).json)
 
-ADC from TSOH
+ADC from TSOH.
+
+Burgess (ch. 5) states that the M3 cannon of the earlier -2 were replaced with M12 or M16 cannon.
 
 ## F2H-4
 
