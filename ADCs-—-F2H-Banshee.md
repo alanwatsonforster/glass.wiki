@@ -19,7 +19,11 @@ ADC from TSOH
 
 ADC from TSOH.
 
-Burgess (ch. 5) states that the M3 cannon of the earlier -2 were replaced with M12 or M16 cannon.
+The SAC for the F2H-3/4 states that it uses four "20 mm Mk.16" guns. Burgess (ch. 5) states that the M3 cannon of the earlier -2 were replaced with M12 or M16 cannon, but Chin (pp. 25–26) does not list any US 20 mm cannon with these designations; I think Burgess must be confused here.
+
+- [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
+- Burgess, F2H Banshee Units, Osprey
+- Chin, The Machine Gun, Volume III, 
 
 ## F2H-4
 
