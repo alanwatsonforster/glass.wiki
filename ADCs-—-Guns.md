@@ -20,7 +20,7 @@ Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
 M2 used by: B-29, AD/A-1, F3D, F9F Panther, F9F Cougar
 
-M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
+M3 used by: later version of F4U, F7U, A-3, F2H-1/2, F9F Panther, F9F Cougar
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
@@ -29,6 +29,8 @@ M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
 The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed".
 
 Do not confuse this with the "Mark 16," which was ab M3 and M24 cannon adapted for small-craft in Vietnam.
+
+Used by: F2H-3/4.
 
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
