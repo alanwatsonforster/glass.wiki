@@ -30,7 +30,7 @@ The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. C
 
 Do not confuse this with the "Mark 16," which was ab M3 and M24 cannon adapted for small-craft in Vietnam.
 
-Used by: F2H-3/4.
+Used by: [F2H-3/4](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee).
 
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
