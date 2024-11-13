@@ -30,6 +30,8 @@ M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
 
 The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Burgess (ch. 5) states that in the F2H-3, "M12 or M16 20 mm cannon replaced the M3 guns [of the F2H-2]".
 
+The M12 does not seem to be the same as the "Colt Mk 12", as according to Wikipedia the latter is listed as being used on "F4D Skyray, F3H Demon, A-4 Skyhawk, F-8 Crusader, F-11 Tiger and early navy versions of the LTV A-7 Corsair II."
+
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
 
@@ -46,3 +48,13 @@ M24 used by: B-36, B-47, B-66, F-89C.
 Developed from the M24, using a lighter round for a higher rate of fire (1000 RPM) and muzzle velocity (1010 m/s).
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Colt_Mk_12_cannon)
+
+## M39 (T-160)
+
+Single-barreled revolver. 1500 RPM and 1030 m/s.
+
+Initially designated T-160 and used on the GUNVAL F-86s.
+
+Used on: F-86H, F-100, F-101A and F-101C, F-5, and B-57B.
+
+- [Wikipedia](https://en.wikipedia.org/wiki/M39_cannon)
