@@ -32,8 +32,11 @@ The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. B
 
 The M12 does not seem to be the same as the "Colt Mk 12", as according to Wikipedia the latter is listed as being used on "F4D Skyray, F3H Demon, A-4 Skyhawk, F-8 Crusader, F-11 Tiger and early navy versions of the LTV A-7 Corsair II."
 
+The designation "Mark 16" was used for M3 and M24 cannon adapted small-craft in Vietnam.
+
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
+- [Mark 16](http://www.navweaps.com/Weapons/WNUS_20mm_mk16.php)
 
 ## 20 mm M24
 
