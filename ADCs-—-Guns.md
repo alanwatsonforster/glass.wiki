@@ -1,12 +1,8 @@
-# 20 mm Hispano-Suiza HS.404
+## British Guns
 
-Single-barreled gas-operation with a rate of 700 RPM and muzzle velocity of 870 m/s.
+## 20 mm Hispano Mk. 1 to Mk. V
 
-- [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404)
-
-## Hispano Mk. 1 to Mk. V
-
-British licensed versions.
+British licensed versions of the Hispano-Suiza HS.404. Single-barreled gas-operation with a rate of 700 RPM and muzzle velocity of 870 m/s.
 
 Mk. II used by: Meteor
 
@@ -14,9 +10,11 @@ Mk. V used by: Sea Fury.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#British_production)
 
+# US Guns
+
 ## 20 mm M1/M2/M3
 
-US adaptions of British version Hispano. The M1 was adapted from the Mk 1, the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
+US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted from the Mk 1, the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
 
 Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
@@ -26,15 +24,11 @@ M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
-## 20 mm M12/M16
+## 20 mm Mk 16
 
-The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Burgess (ch. 5) states that in the F2H-3, "M12 or M16 20 mm cannon replaced the M3 guns [of the F2H-2]".
+The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed".
 
-The M12 does not seem to be the same as the "Colt Mk 12", as according to Wikipedia the latter is listed as being used on "F4D Skyray, F3H Demon, A-4 Skyhawk, F-8 Crusader, F-11 Tiger and early navy versions of the LTV A-7 Corsair II."
-
-The designation "Mark 16" was used for M3 and M24 cannon adapted small-craft in Vietnam.
-
-Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed".
+Do not confuse this with the "Mark 16," which was ab M3 and M24 cannon adapted for small-craft in Vietnam.
 
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - Burgess, F2H Banshee Units, Osprey
