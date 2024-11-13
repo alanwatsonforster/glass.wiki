@@ -4,6 +4,8 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2.json)
 
+Guns changed to 20 mm M3 in [920ff11](https://github.com/alanwatsonforster/apxo/commit/920ff11b33f0c0dd66a67cb69c263f2d43b7641a). Burgess (ch. 5) states that the F2H-2 used the M3 cannon.
+
 ADC from TSOH
 
 ## F2H-2P
