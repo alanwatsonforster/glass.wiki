@@ -12,15 +12,15 @@ Mk. V used by: Sea Fury.
 
 # US Guns
 
-## 20 mm M1/M2/M3
+## 20 mm M2/M3
 
-US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted from the Mk 1, the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
+US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted from the Mk 1 but did not see service (Chin, p. 25), the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
 
 Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
 M2 used by: B-29, AD/A-1, F3D, F9F Panther, F9F Cougar
 
-M3 used by: later version of F4U, F7U, A-3, F2H-1/2, F9F Panther, F9F Cougar
+M3 used by: later version of F4U, F7U, A-3, [F2H-1/2](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee), F9F Panther, F9F Cougar
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
