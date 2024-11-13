@@ -26,6 +26,13 @@ M3 used by: later version of F4U, F7U, A-3, F9F Panther, F9F Cougar
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
+## 20 mm M12/M16
+
+The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Burgess (ch. 5) states that in the F2H-3, "M12 or M16 20 mm cannon replaced the M3 guns [of the F2H-2]".
+
+- [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
+- Burgess, F2H Banshee Units, Osprey
+
 ## 20 mm M24
 
 M3 with electrical cocking to allow recovery from misfires.
