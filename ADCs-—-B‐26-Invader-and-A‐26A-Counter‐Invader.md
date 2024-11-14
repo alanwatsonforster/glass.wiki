@@ -14,6 +14,8 @@ The early version B-26B had six nose guns (possibly augmented by up to eight add
 
 In WWII, Invaders destined for service in Europe had two turrets whereas those destined for service in the Pacific swapped the lower turret for an additional fuel tank, whose capacity is given as either 125 gal (Baughter) or 175 gal (Clayborn, quoted by Drendel, p. 53). Invaders that fought in the Korean War were a mixture of variants with one and two turrets (Clayborn, quoted by Drendel, p. 53; Drendel, pp. 42-80, also shows photos of both in Korea). Invaders that fought in Vietnam in Operation Farm Gate (1961–1964) had their turrets removed (Drendel p. 87-88).
 
+Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/apxo/commit/8ec22cc2e1af97e637dac1ec30304cb45490b675).
+
 ## B-26C
 
 - [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(Two%20Turrets).json)
@@ -34,6 +36,8 @@ The original B-26C had two .50 cal nose guns on the right side. However, I see n
 
 The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
+Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/apxo/commit/8ec22cc2e1af97e637dac1ec30304cb45490b675).
+
 ## B-26K/A-26A
 
 - [ADC for B-26K](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26K.json)
@@ -45,9 +49,11 @@ Converted from 40 B-26s by On Mark Engineering Company (Graham).
 
 All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses.
 
-Four were loaned to Belgium for usine in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
+Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
 
 The A-26A was simply a redesignation of the B-26K to as an attack aircraft to avoid having bombers fly from Thailand (Graham).
+
+Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/apxo/commit/8ec22cc2e1af97e637dac1ec30304cb45490b675).
 
 ## Bibliography
 
