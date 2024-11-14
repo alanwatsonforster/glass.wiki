@@ -4,6 +4,8 @@
 
 ADC from TSOH.
 
+The SAC states that the tail guns are two 20 mm M3 each with 500 rounds.
+
 ## A3D-2Q/EA-3B
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A3D-2Q.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/EA-3B.json)
@@ -13,4 +15,5 @@ ADC from TSOH, as a variant of the A-3.
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/avskywar.html)
+- SAC for A3D-2
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-3_Skywarrior)
