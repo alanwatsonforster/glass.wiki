@@ -20,7 +20,7 @@ Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
 M2 used by: B-29, AD/A-1, F3D, F9F Panther, F9F Cougar
 
-M3 used by: later version of [AU-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair)), [F4U-5](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), F7U, [A3D-2/A-3B](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-A3D-and-A%E2%80%903-Skywarrior), [F2H-1/2](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee), F9F Panther, F9F Cougar
+M3 used by: [AU-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair)), [F4U-5](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), F7U, [A3D-2/A-3B](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-A3D-and-A%E2%80%903-Skywarrior), [F2H-1/2](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee), F9F Panther, F9F Cougar
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
