@@ -26,9 +26,9 @@ M3 used by: later version of F4U, F7U, A-3, [F2H-1/2](https://github.com/alanwat
 
 ## 20 mm Mk 16
 
-The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed".
+The SAC for the F2H-3/4 states that it is armed with four "20mm (Mk.16)" guns. Chin (p. 27) states that the "Mk 16 Mod 0" is a "M3 gun modified by NGF to use Mk 8 feed". I presume the NGF is the [Naval Gun Factory](https://en.wikipedia.org/wiki/Washington_Navy_Yard#1900s).
 
-Do not confuse this with the "Mark 16," which was ab M3 and M24 cannon adapted for small-craft in Vietnam.
+Do not confuse this with the "Mark 16," which was M3/M24 cannon adapted for small-craft in Vietnam.
 
 Used by: [F2H-3/4](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee).
 
