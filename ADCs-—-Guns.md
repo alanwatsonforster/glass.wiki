@@ -12,6 +12,24 @@ Mk. V used by: Sea Fury.
 
 # US Guns
 
+## 0.50 cal M2
+
+600 RPM and 857 m/s (2810 ft/s).
+
+Used by: B-26.
+
+- Chin, The Machine Gun, Volume III, pp. 315 and 334–341.
+- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning)
+
+## 0.50 cal M3
+
+Faster-firing electrically feed-boosted version of the M2. Rate of fire is 1150-1200 RPM.
+
+Used by: F-80, F-84, F-86, and B-57.
+
+- Chin, The Machine Gun, Volume III, pp. 322–334.
+- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning)
+
 ## 20 mm M2/M3
 
 US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted from the Mk 1 but did not see service (Chin, p. 25), the M2 developed from the M1, and the M3 adapted from the Mk V. Compared to the British versions, the US versions are noted as being susceptible to misfires which required recocking on the ground (with the exception of those in the P-38 which could be recocked in flight).
