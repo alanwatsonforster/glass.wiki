@@ -41,6 +41,11 @@ ADC from TSOH.
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/ava1spad.html)
+- [SAC for AD-4](https://www.aahs-online.org/images/Navy_SAC/AD-4.pdf)
+- [SAC for AD-5](https://www.aahs-online.org/images/Navy_SAC/AD-5.pdf)
+- [SAC for AD-5N](https://www.aahs-online.org/images/Navy_SAC/AD-5N.pdf)
+- [SAC for AD-6](https://www.aahs-online.org/images/Navy_SAC/AD-6.pdf)
+- [SAC for AD-7](https://www.aahs-online.org/images/Navy_SAC/AD-7.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-1_Skyraider)
 - [Wikipedia on Farm Gate](https://en.wikipedia.org/wiki/Operation_Farm_Gate)
 - [Air Force Magazine on A-1E](https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2007/June%202007/0607classics.pdf), which mentions the A-1E was used in Farm Gate with a Vietnamese crew member.
