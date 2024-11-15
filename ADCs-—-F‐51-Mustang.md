@@ -12,7 +12,7 @@ Six .50 cal M2 guns with 1840 rounds total (Wikipedia). Specified as M2 guns in 
 
 ADC appears as a variant of the F-51D ADC in APJ 32.
 
-The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one vertical), and I assume the F-6D did too (Wikipedia).
+The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one vertical), and I assume the F-6D did too (Wikipedia). Added in [6f6319a](https://github.com/alanwatsonforster/apxo/commit/6f6319ac58eb8098d0159d2f888180dc3ee0aaea).
 
 # Bibliography
 
