@@ -12,13 +12,15 @@ ADC from TSOH.
 
 ADC from TSOH.
 
+Guns are four 20 mm M3 with 760 rounds total (SAC and Wikipedia).
+
 ## F9F-5
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-5.json)
 
 ADC from TSOH.
 
-Guns are four 20 mm M3 with 760 rounds total (SAC).
+Guns are four 20 mm M3 with 760 rounds total (SAC and Wikipedia).
 
 ## F9F-5P
 
