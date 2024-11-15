@@ -69,6 +69,8 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
   - 12 x 1,000 lb GP (18 load points)
   - 40 x 500 lb GP (40 load points)
 
+The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). The 20 mm M2 in the tail was removed in later aircraft (Wikipedia).
+
 ## RB-29A
   
 - [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
