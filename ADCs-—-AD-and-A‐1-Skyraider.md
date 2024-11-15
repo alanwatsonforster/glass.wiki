@@ -4,6 +4,8 @@
 
 ADC from TSOH.
 
+Four 20 mm M3 each with 200 rounds (Wikipedia). Guns changed from Mk 12 (from the original TSOH ADC) to M3 in [1e051cb](https://github.com/alanwatsonforster/apxo/commit/1e051cbb5e75da017d8c016e9726645657c6d3ff).
+
 ## AD-5/A-1E
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-5.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1E.json)
@@ -16,7 +18,7 @@ The A-1E omits the lateral dive brakes and retains only the ventral dive brakes,
 
 Wikipedia mentions it being flown by the USN, USMC, USAF, and RVNAF.
 
-SAC states that the guns as four 20 mm M3 each with 200 rounds.
+Four 20 mm M3 each with 200 rounds (SAC). Guns changed from Mk 12 (from the original TSOH ADC) to M3 in [1e051cb](https://github.com/alanwatsonforster/apxo/commit/1e051cbb5e75da017d8c016e9726645657c6d3ff).
 
 ## AD-5N/A-1G
 
@@ -28,7 +30,7 @@ Flown by RVNAF.
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-6.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1H.json)
 
-SAC states that the guns as four 20 mm M3 each with 200 rounds.
+Four 20 mm M3 each with 200 rounds (SAC). Guns changed from Mk 12 (from the original TSOH ADC) to M3 in [1e051cb](https://github.com/alanwatsonforster/apxo/commit/1e051cbb5e75da017d8c016e9726645657c6d3ff).
 
 ADC from TSOH.
 
@@ -38,7 +40,7 @@ ADC from TSOH.
 
 ADC from TSOH.
 
-SAC states that the guns as four 20 mm M3 each with 200 rounds.
+Four 20 mm M3 each with 200 rounds (SAC). Guns changed from Mk 12 (from the original TSOH ADC) to M3 in [1e051cb](https://github.com/alanwatsonforster/apxo/commit/1e051cbb5e75da017d8c016e9726645657c6d3ff).
 
 ## Stanley Yankee Extraction System
 
