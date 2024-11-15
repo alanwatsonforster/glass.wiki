@@ -25,7 +25,7 @@ Used by: [B-26](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%
 
 Faster-firing electrically feed-boosted version of the M2. Rate of fire is 1150-1200 RPM.
 
-Used by: [AT-33](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), [F-80](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), F-84, F-86, and B-57.
+Used by: [AD/A-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-AD-and-A%E2%80%901-Skyraider), [AT-33](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), [F-80](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), F-84, F-86, and B-57.
 
 - Chin, The Machine Gun, Volume III, pp. 322–334.
 - [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#AN/M3,_GAU-21/A,_and_M3P)
