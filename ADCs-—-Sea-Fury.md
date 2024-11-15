@@ -6,6 +6,8 @@ ADC from APJ 32.
 
 - Restricted arc changed to 180L in [3a1bd42](https://github.com/alanwatsonforster/apxo/commit/3a1bd42f22d1a9c44ca8afdfb01578f9580949f4).
 
+In service with RN in August 1947 (BAE).
+
 The Sea Fury FB.11 saw service in the Korean War from October 1950 onwards, with both the RN and RAN, and in the Bay of Pigs Invasion, with the FAR (Wikipedia).
 
 Typical air-to-ground loads:
@@ -19,5 +21,6 @@ Stations 1 and 4 and stations 5-10 cannot be used simultaneously.
 
 # Bibliography
 
+- [BAE](https://www.baesystems.com/en/heritage/hawker-fury---sea-fury)
 - [Goebel](https://www.airvectors.net/avcfury.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Hawker_Sea_Fury)
