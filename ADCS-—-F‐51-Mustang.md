@@ -10,7 +10,7 @@ Six .50 cal M2 guns with 1840 rounds total (Wikipedia). Specified as M2 guns in 
 
 ## RF-51D
 
-ADC adapted from that of F-51D by AWF.
+ADC appears as a variant of the F-51D ADC in APJ 32.
 
 # Bibliography
 
