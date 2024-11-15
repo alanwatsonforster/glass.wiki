@@ -6,7 +6,7 @@
 
 ADC from APJ 32.
 
-Six .50 cal M2 guns with 1840 rounds total (Wikipedia).
+Six .50 cal M2 guns with 1840 rounds total (Wikipedia). Specified as M2 guns in [8cee6b0](https://github.com/alanwatsonforster/apxo/commit/8cee6b01a1744e54cf70e85c08d94d8a57d71be3).
 
 ## RF-51D
 
