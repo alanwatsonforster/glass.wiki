@@ -16,10 +16,10 @@ Mk. V used by: Sea Fury.
 
 600 RPM and 857 m/s (2810 ft/s).
 
-Used by: B-26.
+Used by: B-26 and F-51.
 
 - Chin, The Machine Gun, Volume III, pp. 315 and 334–341.
-- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning)
+- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#.50_Browning_AN/M2)
 
 ## 0.50 cal M3
 
