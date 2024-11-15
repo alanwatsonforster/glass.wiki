@@ -69,7 +69,8 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
   - 12 x 1,000 lb GP (18 load points)
   - 40 x 500 lb GP (40 load points)
 
-The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). In Korea, the 20 mm M2 in the tail was typically replaced by a third .50 cal, giving a total of 11 .50 cals (Dorr, ch. 1).
+The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). 
+Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
 
 ## RB-29A
   
