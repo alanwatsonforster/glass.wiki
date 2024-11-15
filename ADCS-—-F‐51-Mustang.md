@@ -6,6 +6,8 @@
 
 ADC from APJ 32.
 
+Six .50 cal M2 guns with 1840 rounds total (Wikipedia).
+
 ## RF-51D
 
 ADC adapted from that of F-51D by AWF.
