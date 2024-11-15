@@ -4,9 +4,13 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-84E.json)
 
+Six .50 cal M3 guns each with 200 rounds (Wikipedia). Specified as M3 in [2261538](https://github.com/alanwatsonforster/apxo/commit/2261538f1aad8ceb7c10520a94e0a1ccf0629e24).
+
 ## F-84G
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-84G.json)
+
+Six .50 cal M3 guns each with 200 rounds (Wikipedia). Specified as M3 in [2261538](https://github.com/alanwatsonforster/apxo/commit/2261538f1aad8ceb7c10520a94e0a1ccf0629e24).
 
 # Bibliography
 
