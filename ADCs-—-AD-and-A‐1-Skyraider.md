@@ -38,6 +38,8 @@ ADC from TSOH.
 
 ADC from TSOH.
 
+SAC states that the guns as four 20 mm M3 each with 200 rounds.
+
 ## Stanley Yankee Extraction System
 
 - [Jayne](https://www.airuniversity.af.edu/Portals/10/ASPJ/journals/Volume-31_Issue-2/V-Jayne.pdf) states that the Stanley extraction system was retrofitted in 1967. Added to ADCs in [3d3f674](https://github.com/alanwatsonforster/apxo/commit/3d3f674dcca86a640f4df7996111a4826d654c24).
