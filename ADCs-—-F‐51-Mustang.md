@@ -12,7 +12,11 @@ Six .50 cal M2 guns with 1840 rounds total (Wikipedia). Specified as M2 guns in 
 
 ADC appears as a variant of the F-51D ADC in APJ 32.
 
+The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one vertical), and I assume the F-6D did too (Wikipedia).
+
 # Bibliography
 
+- [National Museum of the USAF on K24 camera](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196129/k-24-camera/)
+- [Camera Wiki on K24 camera](http://camera-wiki.org/wiki/Kodak_K-24)
 - Thomson, Warren, F-51 Units of the Korean War, Osprey Press
 - [Wikipedia](https://en.wikipedia.org/wiki/North_American_P-51_Mustang)
