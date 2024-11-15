@@ -28,7 +28,7 @@ Faster-firing electrically feed-boosted version of the M2. Rate of fire is 1150-
 Used by: F-80, F-84, F-86, and B-57.
 
 - Chin, The Machine Gun, Volume III, pp. 322–334.
-- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning)
+- [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#AN/M3,_GAU-21/A,_and_M3P)
 
 ## 20 mm M2/M3
 
