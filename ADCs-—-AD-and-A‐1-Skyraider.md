@@ -28,6 +28,8 @@ Flown by RVNAF.
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AD-6.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-1H.json)
 
+SAC states that the guns as four 20 mm M3 each with 200 rounds.
+
 ADC from TSOH.
 
 ## AD-7/A-1J
