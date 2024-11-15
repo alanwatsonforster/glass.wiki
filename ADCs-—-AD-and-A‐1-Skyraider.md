@@ -16,6 +16,8 @@ The A-1E omits the lateral dive brakes and retains only the ventral dive brakes,
 
 Wikipedia mentions it being flown by the USN, USMC, USAF, and RVNAF.
 
+SAC states that the guns as four 20 mm M3 each with 200 rounds.
+
 ## AD-5N/A-1G
 
 - No ADC.
