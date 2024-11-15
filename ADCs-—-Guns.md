@@ -16,7 +16,7 @@ Mk. V used by: Sea Fury.
 
 600 RPM and 857 m/s (2810 ft/s).
 
-Used by: B-26 and F-51.
+Used by: [B-26](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9026-Invader-and-A%E2%80%9026A-Counter%E2%80%90Invader), [B-29](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9029-Superfortress) and F-51.
 
 - Chin, The Machine Gun, Volume III, pp. 315 and 334–341.
 - [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#.50_Browning_AN/M2)
@@ -25,7 +25,7 @@ Used by: B-26 and F-51.
 
 Faster-firing electrically feed-boosted version of the M2. Rate of fire is 1150-1200 RPM.
 
-Used by: F-80, F-84, F-86, and B-57.
+Used by: [AT-33](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), [F-80](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), F-84, F-86, and B-57.
 
 - Chin, The Machine Gun, Volume III, pp. 322–334.
 - [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#AN/M3,_GAU-21/A,_and_M3P)
@@ -36,7 +36,7 @@ US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted 
 
 Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
-M2 used by: B-29, AD/A-1, F3D, F9F Panther, F9F Cougar
+M2 used by: [B-29](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9029-Superfortress), AD/A-1, F3D, F9F Panther, F9F Cougar
 
 M3 used by: [AU-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), [F4U-5](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), F7U, [A3D-2/A-3B](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-A3D-and-A%E2%80%903-Skywarrior), [F2H-1/2](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee), F9F Panther, F9F Cougar
 
