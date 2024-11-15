@@ -26,4 +26,7 @@ ADC from TSOH.
 
 # Bibliography
 
+- [SAC for F9F-2](https://www.aahs-online.org/images/Navy_SAC/F9F-2.pdf)
+- [SAC for F9F-5](https://www.aahs-online.org/images/Navy_SAC/F9F-5.pdf)
+- [SAC for F9F-5/5P](https://www.aahs-online.org/images/Navy_SAC/F9F-5-5P.pdf)
 - Thomson, Warren, 2014: F9F Units of the Korean War, Osprey
