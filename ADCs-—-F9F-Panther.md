@@ -8,6 +8,8 @@ ADC from TSOH.
 
 Guns are four 20 mm M3 with 760 rounds total (Wikipedia). Changed from Mk 12 (from the TSOH ADC) to M3 in [4a1e318](https://github.com/alanwatsonforster/apxo/commit/4a1e31879f1b9ec8b64b7906006b2ac13c5ea0bc).
 
+Has an APG-30 gunsight radar (SAC).
+
 ## F9F-2P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-2P.json)
@@ -24,11 +26,15 @@ ADC from TSOH.
 
 Guns are four 20 mm M3 with 760 rounds total (SAC and Wikipedia).
 
+Has an APG-30 gunsight radar (SAC).
+
 ## F9F-5P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-5P.json)
 
 ADC from TSOH.
+
+Has an APG-30 gunsight radar (SAC).
 
 # Bibliography
 
