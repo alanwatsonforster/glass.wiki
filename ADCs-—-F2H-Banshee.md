@@ -6,13 +6,18 @@
 
 Guns changed to 20 mm M3 in [920ff11](https://github.com/alanwatsonforster/apxo/commit/920ff11b33f0c0dd66a67cb69c263f2d43b7641a). Burgess (ch. 5) states that the F2H-2 used the M3 cannon.
 
-ADC from TSOH
+ADC from TSOH.
+
+Has APG-30 gunsight radar (SAC).
 
 ## F2H-2P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2P.json)
 
-ADC from TSOH
+ADC from TSOH.
+
+Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://github.com/alanwatsonforster/apxo/commit/5d390d1a1c76958c64b80c3c3b15ba4a85020c6d).
+
 
 ## F2H-3
 
@@ -34,5 +39,7 @@ ADC from TSOH
 
 - Chin, The Machine Gun, Volume III, 
 - Burgess, F2H Banshee Units, Osprey
+- [SAC for F2H-2](https://www.aahs-online.org/images/Navy_SAC/F2H-2.pdf)
+- [SAC for F2H-2B](https://www.aahs-online.org/images/Navy_SAC/F2H-2B.pdf)
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 
