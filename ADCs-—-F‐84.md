@@ -14,6 +14,8 @@ Radar is APG-30 (Wikipedia). Added in [a7bfe91](https://github.com/alanwatsonfor
 
 Six .50 cal M3 guns each with 200 rounds (Wikipedia). Specified as M3 in [2261538](https://github.com/alanwatsonforster/apxo/commit/2261538f1aad8ceb7c10520a94e0a1ccf0629e24).
 
+Can carry a Mk 7 nuclear bomb (Wikipedia). I presume on stations 4 or 5.
+
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avf84.html)
