@@ -16,4 +16,5 @@ Six .50 cal M3 guns each with 200 rounds (Wikipedia). Specified as M3 in [226153
 
 # Bibliography
 
+- [Goebel](http://www.airvectors.net/avf84.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Republic_F-84_Thunderjet)
