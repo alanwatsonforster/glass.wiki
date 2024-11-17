@@ -19,6 +19,10 @@ Stations 1 and 3 and stations 4-11 cannot be used simultaneously.
 
 The centerline tank was used in Korea (photo in Wikipedia).
 
+According to Wilson, the ventral fuel tank was regarded as a weakness during ground attack operations by No. 77 Squadron RAAF in Korea:
+- On 9th. March 1952, Sergeant Cranston was killed whilst making a second rocket pass on a target in North Korea. Hit in the vulnerable ventral tank, the Meteor caught fire and crashed before Cranston could eject.
+- Another pilot managed to jettison his flaming tank.
+
 # Meteor FR.9
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Meteor%20FR.9.json)
@@ -31,3 +35,4 @@ ADC from APJ 50.
 - [Tempora Aviation Museum](https://aviationmuseum.com.au/gloster-meteor-f-8/)
 - [Wikipedia on Meteor](https://en.wikipedia.org/wiki/Gloster_Meteor)
 - [Wikipedia on No 77 Squadron RAAF](https://en.wikipedia.org/wiki/No._77_Squadron_RAAF)
+- Wilson, David, Lion Over Korea
