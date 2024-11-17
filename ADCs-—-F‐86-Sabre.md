@@ -1,0 +1,49 @@
+# Variants
+
+## F-86A
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86A.json)
+
+ADC originally from APJ 25.
+
+## F-86D
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86D.json)
+
+ADC originally from APJ 25.
+
+## F-86E
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86E.json)
+
+ADC originally from APJ 25.
+
+## F-86F
+
+- [ADC for F-1 to F-15](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F.json)
+- [ADC for F-25](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-25.json)
+- [ADC for F-35](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-35.json)
+- [ADC for F-40](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-40.json)
+
+ADC originally from APJ 25.
+
+## F-86H
+
+- [ADC for early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86H%20(Early).json)
+- [ADC for late variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86H%20(Late).json)
+
+ADC originally from APJ 25.
+
+## F-86K
+
+- [ADC for early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86K%20(Early).json)
+- [ADC for late variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86K%20(Late).json)
+
+ADC originally from APJ 25.
+
+# Bibliography
+
+- [Wikipedia on F-86](https://en.wikipedia.org/wiki/North_American_F-86_Sabre)
+- [Wikipedia on F-86D](https://en.wikipedia.org/wiki/North_American_F-86D_Sabre)
+
+
