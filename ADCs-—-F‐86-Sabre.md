@@ -18,6 +18,8 @@ ADC originally from APJ 25.
 
 ADC originally from APJ 25.
 
+The E has an all-flying tail.
+
 ## F-86F
 
 - [ADC for F-15](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-15.json)
