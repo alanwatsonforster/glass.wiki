@@ -25,12 +25,17 @@ Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://gi
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3.json)
 - [ADC for variant with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3%20(ATA%20Refueling).json)
+- [ADC
 
 ADC from TSOH.
 
 Guns changed to "Mk 16" in [5d8436e](https://github.com/alanwatsonforster/apxo/commit/5d8436e7852fba13adb17f6b98afdd4b82310a01). The SAC for the F2H-3/4 states that it uses four "20 mm Mk.16" guns. Burgess (ch. 5) states that the M3 cannon of the earlier -2 were replaced with M12 or M16 cannon, but Chin (pp. 25–26) does not list any US 20 mm cannon with these designations; I think Burgess must be confused here.
 
 USN F2H-3 carried Sidewinders on the inner stations (Burgess, ch. 6). Changed in [8963543](https://github.com/alanwatsonforster/apxo/commit/8963543a5a3d39fdd7c970679dcb0e0b2754e11d).
+
+RCN F2H3 carried Sidewinders on the outer stations (Burgess, ch. ), rarely used wing-tip tanks, and were not equipped for air-to-air refueling (Burgess, ch. 6). I added this version in [dede367](https://github.com/alanwatsonforster/apxo/commit/dede36779bf9d28139da9d2f4255b9024f5817c3).
+
+The F2H-2 had 877 gal of internal fuel and two 200 gal wing-tip tanks, for 1277 gal total (Wikipedia). The F2H-3 had 1102 gal of internal fuel and two 170 gal wing-tip tanks, for 1442 gal total (Wikipedia). These ratio of these capacities is very close to the ratio of the internal fuel capacities on the TSOH ADCs (410 and 470 fuel points). This indicates that the TSOH internal fuel capacities include the wing-tip tanks. Scaling, an F2H-3 without wing-tip tanks would have an internal fuel capacity of 360 fuel points.
 
 ## F2H-4
 
