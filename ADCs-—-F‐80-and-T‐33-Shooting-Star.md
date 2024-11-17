@@ -25,6 +25,7 @@ Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/a
 
 ## Bibliography
 
+- Thompson, Warren, F-80 Units of the Korean War, Osprey
 - [Wikipedia on F-80](https://en.wikipedia.org/wiki/Lockheed_P-80_Shooting_Star)
 - [Wikipedia on T-33](https://en.wikipedia.org/wiki/Lockheed_T-33)
 
