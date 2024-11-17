@@ -33,7 +33,7 @@ Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://gi
 
 The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2600 lb) and configuration points (4 for a two empty tanks).
 
-The -2B could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its port-side inner wing-root pylon (Burgess, ch. 4). The Mk 7 is in the "Pods & Ordnance 2022" spreadsheet with a weight of 1600 lb and a load of 3.5. The Mk 8 is not, but the similar Mark 27 has 5.0 load points. I have added this in [dc2fc32](https://github.com/alanwatsonforster/apxo/commit/dc2fc3206a2481c4d10d8ff21dc295159b3e0135).
+The -2B could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its port inner wing-root pylon (Burgess, ch. 4). The Mk 7 is in the "Pods & Ordnance 2022" spreadsheet with a weight of 1600 lb and a load of 3.5. The Mk 8 is not, but the similar Mark 27 has 5.0 load points. I have added this in [dc2fc32](https://github.com/alanwatsonforster/apxo/commit/dc2fc3206a2481c4d10d8ff21dc295159b3e0135).
 
 The -2B was later fitted with an ATA refueling probe in place of the upper starboard cannon (Burgess, ch. 4). I have added this in [aa7954e](https://github.com/alanwatsonforster/apxo/commit/aa7954e07477b4648d660945629326cf173174a5).
 
@@ -53,6 +53,8 @@ The wing-tip tanks are removable. I have added this in [c9ba021](https://github.
 
 RCN F2H-3 carried Sidewinders on the outer stations, rarely used wing-tip tanks, and were not equipped for air-to-air refueling (Burgess, ch. 6). Canada also did not use the Mk 7 or Mk 8 nuclear bomb (Wikipedia). I added this version in [dede367](https://github.com/alanwatsonforster/apxo/commit/dede36779bf9d28139da9d2f4255b9024f5817c3).
 
+The -3 could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its starboard inner wing-root pylon (Burgess, ch. 5). I added this in [4cc5293](https://github.com/alanwatsonforster/apxo/commit/4cc5293316e4da34154a957f1d3ea830ee52578d).
+
 ## F2H-4
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-4.json)
@@ -61,6 +63,8 @@ RCN F2H-3 carried Sidewinders on the outer stations, rarely used wing-tip tanks,
 ADC from TSOH.
 
 The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2200 lb) and configuration points (4 for a two empty tanks).
+
+The -4 could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its starboard inner wing-root pylon (Burgess, ch. 5). I added this in [4cc5293](https://github.com/alanwatsonforster/apxo/commit/4cc5293316e4da34154a957f1d3ea830ee52578d).
 
 # Bibliography
 
