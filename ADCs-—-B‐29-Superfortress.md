@@ -34,10 +34,6 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
 
 - Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. Wikipedia states that the maximum speed is 357 mph and the stall speed is 100 mph.
 
-- Configuration. The AP model has configuration determined by weapons and other stores. This is not really applicable to the B-29, which takes off with about 45,000 lb of fuel and 10,000-20,000 lb of bombs. The SAC gives an empty weight of 72,000 lb, a typical take-off weight of 140,000 lb, a typical landing weight of 84,000 lb, and a typical combat weight of 100,000 lb (excluding the bomb load).
-
-- We will assume: DT = 115,000 to 140,000 lb (e.g., combat weight plus 15,000 lb of bombs); 1/2 = 105,000 to 115,000 lb (e.g., combat weight with 5,000 to 15,000 lb bombs); CL = 105,000 lb or less (i.e., combat weight with 5,000 or less of bombs). Assuming 500 lb bombs carried internally (so 1.0 load points each), these correspond to limits of 10 and 30. The maximum load is 20,000.
-
 - Ceiling from SAC
   - 36,000 ft (500 ft/min) at combat weight (CL)
   - At least 30,000 ft at combat weight with 10,000 lb of bombs for mission III (1/2)
@@ -68,6 +64,12 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
   - 12 x 1,600 lb AP
   - 12 x 1,000 lb GP (18 load points)
   - 40 x 500 lb GP (40 load points)
+
+- Configuration. The AP model has configuration determined by weapons and other stores. This is not really applicable to the B-29, which takes off with about 45,000 lb of fuel and 10,000-20,000 lb of bombs. The SAC gives an empty weight of 72,000 lb, a typical take-off weight of 140,000 lb, a typical landing weight of 84,000 lb, and a typical combat weight of 100,000 lb (excluding the bomb load).
+
+- We will assume: CL = 6 (e.g., 1-3 x 2,000 lb), 1/2 = 12 (i.e., 3-6 x 2,000 lb). The maximum load is 20,000. Added in 
+[8d6468e](https://github.com/alanwatsonforster/apxo/commit/8d6468eb73ac4a720c9c14c1f3ededefaf291c6c).
+
 
 The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). 
 Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
