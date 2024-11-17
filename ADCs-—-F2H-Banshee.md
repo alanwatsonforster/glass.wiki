@@ -12,8 +12,6 @@ I can find no evidence that the F2H-2 ever carried the Sidewinder (unlike the -3
 
 Has APG-30 gunsight radar (SAC).
 
-
-
 ## F2H-2P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2P.json)
@@ -23,6 +21,18 @@ ADC from TSOH.
 Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://github.com/alanwatsonforster/apxo/commit/5d390d1a1c76958c64b80c3c3b15ba4a85020c6d).
 
 The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2600 lb) and configuration points (4 for a two empty tanks).
+
+## F2H-2B
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2B.json)
+
+ADC from TSOH.
+
+Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://github.com/alanwatsonforster/apxo/commit/5d390d1a1c76958c64b80c3c3b15ba4a85020c6d).
+
+The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2600 lb) and configuration points (4 for a two empty tanks).
+
+The -2B could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its port-side inner wing-root pylon (Burgess, ch. 4). The Mk 7 is in the "Pods & Ordnance 2022" spreadsheet with a weight of 1600 lb and a load of 3.5. The Mk 8 is not, but the similar Mark 27 has 5.0 load points. I have added this in [dc2fc32](https://github.com/alanwatsonforster/apxo/commit/dc2fc3206a2481c4d10d8ff21dc295159b3e0135).
 
 ## F2H-3
 
