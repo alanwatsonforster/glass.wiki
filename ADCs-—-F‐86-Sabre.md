@@ -43,6 +43,7 @@ ADC originally from APJ 25.
 
 # Bibliography
 
+- [Goebel](http://airvectors.net/avf86.html)
 - [Wikipedia on F-86](https://en.wikipedia.org/wiki/North_American_F-86_Sabre)
 - [Wikipedia on F-86D](https://en.wikipedia.org/wiki/North_American_F-86D_Sabre)
 
