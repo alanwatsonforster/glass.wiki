@@ -41,7 +41,7 @@ The -2B was later fitted with an ATA refueling probe in place of the upper starb
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3.json)
 - [ADC for variant with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3%20(ATA%20Refueling).json)
-- [ADC
+- [ADC for RCN variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-3%20(RCN).json)
 
 ADC from TSOH.
 
@@ -70,4 +70,4 @@ The wing-tip tanks are removable. I have added this in [c9ba021](https://github.
 - [SAC for F2H-2B](https://www.aahs-online.org/images/Navy_SAC/F2H-2B.pdf)
 - [SAC for F2H-3/4](https://www.ibiblio.org/hyperwar/USN/SAC/F2H-3+4_BansheeSAC-510501.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_F2H_Banshee)
-
+- [Wikipedia on Nuclear Weapons used by Canadian forces](https://en.wikipedia.org/wiki/Canada_and_weapons_of_mass_destruction)
