@@ -20,12 +20,14 @@ ADC originally from APJ 25.
 
 ## F-86F
 
-- [ADC for F-1 to F-15](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F.json)
+- [ADC for F-15](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-15.json)
 - [ADC for F-25](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-25.json)
 - [ADC for F-35](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-35.json)
 - [ADC for F-40](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86F-40.json)
 
 ADC originally from APJ 25.
+
+F-15 has the original wing and improved engine (APJ 25).
 
 ## F-86H
 
