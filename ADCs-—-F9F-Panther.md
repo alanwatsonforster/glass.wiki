@@ -10,6 +10,8 @@ Guns are four 20 mm M3 with 760 rounds total (Wikipedia). Changed from Mk 12 (fr
 
 Has an APG-30 gunsight radar (SAC). Added, with RE radar ranging, in [d618e82](https://github.com/alanwatsonforster/apxo/commit/d618e82977ab8d2ec727a76bb7e42b26648aaead) and [41e838b](https://github.com/alanwatsonforster/apxo/commit/41e838bb4298237e3e6579369ab9f0a5e734258d).
 
+Early versions of the -2 and -3 could only carry three HVARs on each wing (McKelvey Cleaver, ch. 5). Later versions of the -2 could carry six HVARs, six 250 lb bombs, or four 500 lb bombs in the outer wing stations and two 1000 lb bombs on the inner wing stations (SAC). However, they typically launched with a load of 1000-1200 lb (Thompson). I have implemented these changes in [76ed039](https://github.com/alanwatsonforster/apxo/commit/76ed039c690df1dd581806a917418078134bce47).
+
 ## F9F-2P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-2P.json)
@@ -38,6 +40,7 @@ Has an APG-30 gunsight radar (SAC).
 
 # Bibliography
 
+- McKelvey Cleaver, Thomas, Holding the Line, Osprey.
 - [SAC for F9F-2](https://www.aahs-online.org/images/Navy_SAC/F9F-2.pdf)
 - [SAC for F9F-5](https://www.aahs-online.org/images/Navy_SAC/F9F-5.pdf)
 - [SAC for F9F-5/5P](https://www.aahs-online.org/images/Navy_SAC/F9F-5-5P.pdf)
