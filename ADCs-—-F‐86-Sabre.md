@@ -29,9 +29,11 @@ The E has an all-flying tail.
 
 ADC originally from APJ 25.
 
-F-15 has the original wing and improved engine (APJ 25).
+F-15 has the original wing and improved engine (APJ 25). F-25 has the unslatted 6-3 wing (APJ 25). F-35 is an F-25 with a nuclear capability (APJ 25). F-40 is an F-25 with the slatted 6-3 wing.
 
 Goebel says the F-5 could carry 200 gal FTs (each 1300 lb) on its wing stations. These are only rated for 1000 lb in the ADC from APJ 25. 
+
+The lock-on number increases from 6 to 7 in the F-40. Why?
 
 ## F-86H
 
