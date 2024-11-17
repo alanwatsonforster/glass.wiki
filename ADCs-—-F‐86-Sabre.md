@@ -29,6 +29,8 @@ ADC originally from APJ 25.
 
 F-15 has the original wing and improved engine (APJ 25).
 
+Goebel says the F-5 could carry 200 gal FTs (each 1300 lb) on its wing stations. These are only rated for 1000 lb in the ADC from APJ 25. 
+
 ## F-86H
 
 - [ADC for early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86H%20(Early).json)
