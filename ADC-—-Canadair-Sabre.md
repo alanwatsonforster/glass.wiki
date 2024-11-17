@@ -14,4 +14,4 @@ ADC originally from APJ 25.
 
 # Bibliography
 
-- [Wikipedia](https://en.wikipedia.org/wiki/CAC_Sabre)
+- [Wikipedia](https://en.wikipedia.org/wiki/Canadair_Sabre)
