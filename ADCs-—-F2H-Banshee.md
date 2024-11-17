@@ -10,7 +10,7 @@ Guns changed to 20 mm M3 in [920ff11](https://github.com/alanwatsonforster/apxo/
 
 I can find no evidence that the F2H-2 ever carried the Sidewinder (unlike the -3 and -4). I have removed this in [33df46b](https://github.com/alanwatsonforster/apxo/commit/33df46b13d1fbacdd046920dc05c1312a0500476).
 
-Has APG-30 gunsight radar (SAC).
+Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://github.com/alanwatsonforster/apxo/commit/5d390d1a1c76958c64b80c3c3b15ba4a85020c6d).
 
 ## F2H-2P
 
