@@ -25,6 +25,7 @@ The wing-tip tanks are removable. I have added this in [c9ba021](https://github.
 ## F2H-2B
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2B.json)
+- [ADC for variant with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F2H-2B%20(ATA%20Refueling).json)
 
 ADC from TSOH.
 
@@ -33,6 +34,8 @@ Has APG-30 gunsight radar (SAC). Added, with RE ranging, in [5d390d1](https://gi
 The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2600 lb) and configuration points (4 for a two empty tanks).
 
 The -2B could carry the Mk 7 (1700 lb) or Mk 8 (3280 lb) on a specially modified pylon on its port-side inner wing-root pylon (Burgess, ch. 4). The Mk 7 is in the "Pods & Ordnance 2022" spreadsheet with a weight of 1600 lb and a load of 3.5. The Mk 8 is not, but the similar Mark 27 has 5.0 load points. I have added this in [dc2fc32](https://github.com/alanwatsonforster/apxo/commit/dc2fc3206a2481c4d10d8ff21dc295159b3e0135).
+
+The -2B was later fitted with an ATA refueling probe in place of the upper starboard cannon (Burgess, ch. 4). I have added this in [aa7954e](https://github.com/alanwatsonforster/apxo/commit/aa7954e07477b4648d660945629326cf173174a5).
 
 ## F2H-3
 
