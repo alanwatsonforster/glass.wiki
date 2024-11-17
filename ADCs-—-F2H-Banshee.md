@@ -51,7 +51,7 @@ USN F2H-3 carried Sidewinders on the inner stations (Burgess, ch. 6). Changed in
 
 The wing-tip tanks are removable. I have added this in [c9ba021](https://github.com/alanwatsonforster/apxo/commit/c9ba021a8ebef1f63b50fbae813702695a739c33), accounting for the additional load (2200 lb) and configuration points (4 for a two empty tanks).
 
-RCN F2H3 carried Sidewinders on the outer stations (Burgess, ch. ), rarely used wing-tip tanks, and were not equipped for air-to-air refueling (Burgess, ch. 6). I added this version in [dede367](https://github.com/alanwatsonforster/apxo/commit/dede36779bf9d28139da9d2f4255b9024f5817c3).
+RCN F2H-3 carried Sidewinders on the outer stations, rarely used wing-tip tanks, and were not equipped for air-to-air refueling (Burgess, ch. 6). Canada also did not use the Mk 7 or Mk 8 nuclear bomb (Wikipedia). I added this version in [dede367](https://github.com/alanwatsonforster/apxo/commit/dede36779bf9d28139da9d2f4255b9024f5817c3).
 
 ## F2H-4
 
