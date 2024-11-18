@@ -2,6 +2,10 @@
 
 ## B-50D
 
-- [ADC]()
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50D.json)
 
 ADC uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in the airpower.io files area.
+
+# Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
