@@ -53,3 +53,4 @@ The original TSOH ADC mentioned wing-tip tanks, but these were apparently not us
 - [Topwar.ru on the RAT-52](https://en.topwar.ru/92365-reaktivnaya-aviacionnaya-torpeda-rat-52.html)
 - [Weaponsystem.net on the RAT-52](https://weaponsystems.net/system/1248-RAT-52)
 - [Wikipedia](https://en.wikipedia.org/wiki/Ilyushin_Il-28)
+- [Wikipedia on the Yu-2, similar to the RAT-52](https://en.wikipedia.org/wiki/Yu-2_torpedo)
