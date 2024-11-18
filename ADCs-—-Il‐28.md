@@ -33,6 +33,9 @@ Issues:
 
 No ADC.
 
+- RAT-52 weights 627 kg (Weaponsystems.net) or 1400 lb. Comparing it to a 1500 lb FAB-750 bomb, it would have a load of 3.5 (and then halved for internal carriage).
+- One carried internally and two under the wigs (Weaponsystems.net).
+
 Issues:
 
 - Fuel capacity unknown.
@@ -47,4 +50,5 @@ The original TSOH ADC mentioned wing-tip tanks, but these were apparently not us
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avil28.html)
+- [Weaponsystem.net on the RAT-52](https://weaponsystems.net/system/1248-RAT-52)
 - [Wikipedia](https://en.wikipedia.org/wiki/Ilyushin_Il-28)
