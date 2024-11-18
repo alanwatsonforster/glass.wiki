@@ -6,6 +6,18 @@
 
 Original ADC from TSOH.
 
+## Il-28N
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Il-28N.json)
+
+ADC created by AWF on the basis of information in Goebel.
+
+Issues:
+
+- Radar unknown.
+- Fuel capacity unknown. This version had wing-tip tanks, but I don't know their capacity.
+- Use of additional weapons unknown; I assume that the wing stations are only used for FTs.
+
 # Changes to ADCs
 
 ## Wing-Tip Tanks
