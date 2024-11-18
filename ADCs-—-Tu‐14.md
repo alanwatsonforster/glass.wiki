@@ -19,5 +19,6 @@ Ejection seats were fitted (Wikipedia). Added in [7c8913d](https://github.com/al
 
 # Bibliography
 
+- [Goebel](http://www.airvectors.net/avtu16_1.html#m1)
 - [Weaponsystem.net on the RAT-52](https://weaponsystems.net/system/1248-RAT-52)
 - [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-14)
