@@ -1,5 +1,22 @@
 # Versions and Variants
 
+## F-94A
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-94A.json)
+
+Original ADC from APJ 50.
+
+## F-94B
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-94B.json)
+
+Original ADC from APJ 50.
+
+## F-94C
+
+- No ADC.
+
+
 # Changes to ADC
 
 ## Bombs
