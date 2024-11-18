@@ -33,12 +33,13 @@ Issues:
 
 No ADC.
 
-- RAT-52 weights 627 kg (Weaponsystems.net) or 1400 lb. Comparing it to a 1500 lb FAB-750 bomb, it would have a load of 3.5 (and then halved for internal carriage).
-- One carried internally and two under the wings (Weaponsystems.net/Topwar.ru).
+- RAT-52 weights 627 kg (Weaponsystems.net) or 1400 lb. Comparing it to a 1500 lb FAB-750 bomb, it would have a load of 3.5 (and then halved for internal carriage). Similar to Yu-2 (Wikipedia). 
+
+According to Weaponsystems.net/Topwar.ru, one carried internally and two under the wings according, but according to Goebel this was not adopted for service. Instead, Goebel states that the Il-28T was modified for a single torpedo in the weapons bay (and with only one forward gun).
 
 Issues:
 
-- Fuel capacity unknown.
+- Fuel capacity unknown. Goebel states that it used wing-tip tanks.
 - Weight and load of torpedoes unknown.
 
 # Changes to ADCs
