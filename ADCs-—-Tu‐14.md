@@ -1,12 +1,12 @@
 # Versions and Variants
 
-## Tu-4
+## Tu-14
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Tu-14.json)
 
 ADC from Air Power flyer in TSOH.
 
-## Tu-4T
+## Tu-14T
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Tu-14.json)
 
