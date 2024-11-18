@@ -2,9 +2,15 @@
 
 # Changes to ADC
 
-## Mid-Wing Stations
+## Bombs
 
 The ADC suggests that the F-94A/B can carry bombs on mid-wing stations. I can find no evidence for this. In particular, the SACs for the F-94A/B state that their maximum bomb capacity is 2 bombs, regardless of weight. I would suggest these bombs are being carried on the wing-tip stations. I can find no photos of the F-94A/B carrying bombs.
+
+The Flight Operating Instructions for the F-94B (USAF) state in several places that the bomb controls are disabled.
+
+I have removed bombs from the F-94A/B in [51921f3](https://github.com/alanwatsonforster/apxo/commit/51921f33af64bf5b9d16b324a00f47306bc56a20).
+
+## Gun Pods
 
 [This photo](http://www.nationalmuseum.af.mil/Upcoming/Photos/igphoto/2000544223/) shows an F-94B with two twin gun pods.
 
@@ -21,4 +27,5 @@ The ADC states that the 230 gal FT has 74 fuel points.
 # Bibliography
 
 - [Baughter](http://www.joebaugher.com/usaf_fighters/f94.html)
+- [USAF, F-94B Flight Operating Instructions](https://www.avialogs.com/aircraft-l/lockheed/item/4408-an-01-75fab-1-handbook-flight-operating-instructions-usaf-series-f-94b)
 - [Wikipedia](https://en.wikipedia.org/wiki/Lockheed_F-94_Starfire)
