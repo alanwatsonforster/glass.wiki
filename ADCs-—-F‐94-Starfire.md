@@ -18,4 +18,5 @@ The ADC states that the 230 gal FT has 74 fuel points.
 
 # Bibliography
 
+- [Baughter](http://www.joebaugher.com/usaf_fighters/f94.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Lockheed_F-94_Starfire)
