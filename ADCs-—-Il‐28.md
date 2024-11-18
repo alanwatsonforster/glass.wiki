@@ -6,6 +6,17 @@
 
 Original ADC from TSOH.
 
+## Il-28R
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Il-28R.json)
+
+ADC created by AWF on the basis of information in Goebel.
+
+Issues:
+
+- Fuel capacity unknown.
+- Weight and load of flares unknown.
+
 ## Il-28N
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Il-28N.json)
