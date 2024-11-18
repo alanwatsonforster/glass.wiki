@@ -12,8 +12,12 @@ ADC from Air Power flyer in TSOH.
 
 ADC from Air Power flyer in TSOH.
 
-Ejection seats were fitter (Wikipedia). Added in [7c8913d](https://github.com/alanwatsonforster/apxo/commit/7c8913dd6523a58ad6f5fa9fdc60230c005ade10).
+- Carried two RAT-52 torpedoes under the wing (Weaponsystems.net).
+- RAT-52 weights 627 kg (Weaponsystems.net) or 1400 lb. Comparing it to a 1500 lb FAB-750 bomb, it would have a load of 3.5.
+
+Ejection seats were fitted (Wikipedia). Added in [7c8913d](https://github.com/alanwatsonforster/apxo/commit/7c8913dd6523a58ad6f5fa9fdc60230c005ade10).
 
 # Bibliography
 
+- [Weaponsystem.net on the RAT-52](https://weaponsystems.net/system/1248-RAT-52)
 - [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-14)
