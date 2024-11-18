@@ -12,7 +12,7 @@ ADC from Air Power flyer in TSOH.
 
 ADC from Air Power flyer in TSOH.
 
-- Carried two RAT-52 torpedoes under the wing (Weaponsystems.net).
+- Carried two RAT-52 torpedoes under the wing (Weaponsystems.net) or in the bomb bay (TSOH ADC).
 - RAT-52 weights 627 kg (Weaponsystems.net) or 1400 lb. Comparing it to a 1500 lb FAB-750 bomb, it would have a load of 3.5.
 
 # Changes
