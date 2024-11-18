@@ -8,4 +8,5 @@ Original ADC from TSOH.
 
 # Bibliography
 
+- [Goebel](http://www.airvectors.net/avil28.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Ilyushin_Il-28)
