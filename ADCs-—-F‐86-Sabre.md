@@ -35,7 +35,7 @@ Goebel says the F-5 could carry 200 gal FTs (each 1300 lb) on its wing stations.
 
 The lock-on number increases from 6 to 7 in the F-40. Why?
 
-The F-86F-35 could carried a Mk 12 nuclear bomb on its port wing and drop tanks on its starboard wing (Air Force).
+The F-86F-35 could carried a Mk 12 nuclear bomb on its port wing and drop tanks on its starboard wing (Goebel, Air Force). I assumed the Mk 12 has a weight of 1200 and 3.0 load points.
 
 ## F-86H
 
