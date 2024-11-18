@@ -35,7 +35,6 @@ Issues:
 
 The original TSOH ADC mentioned wing-tip tanks, but these were apparently not used on the Il-28 medium bomber version (Wikipedia, Goebel).
 
-
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avil28.html)
