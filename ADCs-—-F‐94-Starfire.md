@@ -1,5 +1,21 @@
 # Versions and Variants
 
+# Changes to ADC
+
+## Mid-Wing Stations
+
+The ADC suggests that the F-94A/B can carry bombs on mid-wing stations. I can find no evidence for this. In particular, the SACs for the F-94A/B state that their maximum bomb capacity is 2 bombs, regardless of weight. I would suggest these bombs are being carried on the wing-tip stations. I can find no photos of the F-94A/B carrying bombs.
+
+## Fuel
+
+The SAC for the F-94A/B show that they are at MTO weight when the 165/230 gal wing-tip tanks are full. Thus, if bombs are carried in addition to FTs (see above), any weight for bombs must come by reducing fuel. Assuming 6.5 lb/gal and 20 lb per fuel point:
+
+- 1000 lb bomb = 153 gal = reduction of 50 fuel points
+- 750 lb bomb = 115 gal = reduction of 38 fuel points
+- 500 lb bomb = 80 gal = reduction of 25 fuel points
+
+The ADC states that the 230 gal FT has 74 fuel points. 
+
 # Bibliography
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Lockheed_F-94_Starfire)
