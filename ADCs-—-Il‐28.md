@@ -29,6 +29,15 @@ Issues:
 - Fuel capacity unknown. This version had wing-tip tanks, but I don't know their capacity.
 - Use of additional weapons unknown; I assume that the wing stations are only used for FTs.
 
+## Il-28T
+
+No ADC.
+
+Issues:
+
+- Fuel capacity unknown.
+- Weight and load of torpedoes unknown.
+
 # Changes to ADCs
 
 ## Wing-Tip Tanks
