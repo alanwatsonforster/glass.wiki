@@ -22,7 +22,9 @@ The original ADC allows HT at all configurations. This seems unlikely when we co
 
 The aircraft that can do HT in all configurations are either two-engined medium bombers or have their engines buried in their wing roots (Tu-16).
 
-Let's assume the B-29 can TT when CL otherwise EZ and the B-50 can HT when CL and otherwise TT.
+Let's assume the B-50 can HT when CL and otherwise TT. I have implemented this in [71c4d5a](https://github.com/alanwatsonforster/apxo/commit/71c4d5a405bc68c2a539c2618bf2c6e86f88a380).
+
+If we knock down the B-29 one notch, it can TT when clean and otherwise EZ.
 
 # Operational History
 
