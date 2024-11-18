@@ -35,6 +35,8 @@ Goebel says the F-5 could carry 200 gal FTs (each 1300 lb) on its wing stations.
 
 The lock-on number increases from 6 to 7 in the F-40. Why?
 
+The F-86F-35 could carried a Mk 12 nuclear bomb on its port wing and drop tanks on its starboard wing (Air Force).
+
 ## F-86H
 
 - [ADC for early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86H%20(Early).json)
@@ -51,6 +53,7 @@ ADC originally from APJ 25.
 
 # Bibliography
 
+- [Air Force photo of F-86F-35 and caption](https://www.af.mil/News/Photos.aspx?igphoto=2000593829)
 - [Goebel](http://airvectors.net/avf86.html)
 - [Wikipedia on F-86](https://en.wikipedia.org/wiki/North_American_F-86_Sabre)
 - [Wikipedia on F-86D](https://en.wikipedia.org/wiki/North_American_F-86D_Sabre)
