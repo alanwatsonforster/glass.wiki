@@ -6,6 +6,8 @@
 
 The ADC suggests that the F-94A/B can carry bombs on mid-wing stations. I can find no evidence for this. In particular, the SACs for the F-94A/B state that their maximum bomb capacity is 2 bombs, regardless of weight. I would suggest these bombs are being carried on the wing-tip stations. I can find no photos of the F-94A/B carrying bombs.
 
+[This photo](http://www.nationalmuseum.af.mil/Upcoming/Photos/igphoto/2000544223/) shows an F-94B with two twin gun pods.
+
 ## Fuel
 
 The SAC for the F-94A/B show that they are at MTO weight when the 165/230 gal wing-tip tanks are full. Thus, if bombs are carried in addition to FTs (see above), any weight for bombs must come by reducing fuel. Assuming 6.5 lb/gal and 20 lb per fuel point:
