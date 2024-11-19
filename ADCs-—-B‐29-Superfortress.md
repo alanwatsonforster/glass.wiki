@@ -128,8 +128,8 @@ Using 1 load point = 1000 lb or 50 fuel points, we see:
 
 We therefore require:
 
-- CL if < 10
-- 1/2 if < 25
+- CL if < 12
+- 1/2 if < 24
 
 A typical return mission requires 15 points of fuel.
 
