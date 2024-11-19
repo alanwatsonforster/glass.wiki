@@ -67,6 +67,10 @@ The SAC gives the internal fuel capacity as 11,685 gal = 4000 fuel points. Chang
 
 Wikipedia and Goebel state that the B-50 was equipped for flying-boom refueling. Added in [fcdef65](https://github.com/alanwatsonforster/apxo/commit/fcdef651abb0713b674ccd81f51b5b094eb0f16d).
 
+## Guns
+
+The SAC say there were thirteen guns. Added in [3d36626](https://github.com/alanwatsonforster/apxo/commit/3d36626ba4be82d4db236e59c20ec0e98275ff28).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
