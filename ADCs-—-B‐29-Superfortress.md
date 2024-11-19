@@ -1,8 +1,14 @@
-# B-29 Superfortress
+# Versions and Variants
 
 ## B-29A
 
 - [ADC for B-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A.json)
+
+## RB-29A
+  
+- [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
+
+# Creation of ADC
 
 The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight rules:
 
@@ -16,11 +22,11 @@ The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight ru
  - Ceiling = 40
  - Defensive guns with to-hit rolls of 2/1/1, modified by -1 if firing in the 60- arc, target size, and -1 for each additional bomber attacking. Attack rating = 2. Unlimited ammunition. Defensive guns can fire twice per turn, but only once offensively.
 
-I have created an ADC to allow it to be used with normal flight rules, based on the SAC and informed by the ADC for the B-26 (which used two 2,000 hp radials rather than four 2,200 hp radials). It gives very similar performance, except that when climbing one FP is used as a VFP rather than a HFP.
+I have created an ADC to allow it to be used with normal flight rules. It gives very similar performance, except that when climbing one FP is used as a VFP rather than a HFP.
 
 - Restrictions. UD, VD, ZC, and VC are forbidden. SC and SD may only use 1 VFP per turn. SD may only lose 1 altitude level per VFP. Limited to power level N (i.e., cruise speed in level flight) with H or C damage.
 
-- Power. I assume half the power of the B-26 (so 0.5 at FT, regardless of configuration) and a similar fade above a speed of 2.5. This gives an acceleration of about 0.5 in four turns at speed 2.5 or less and 0.5 in eight turns at speed 3.0 or more.
+- Power. The B-29 has four times the weight of a B-26 but only twice the power. I therefor assume half the power of the B-26 (so 0.5 at FT, regardless of configuration) and a similar fade above a speed of 2.5. This gives an acceleration of about 0.5 in four turns at speed 2.5 or less and 0.5 in eight turns at speed 3.0 or more.
 
 - Cruise speed. Wikipedia gives a cruise speed of 220 mph, so I adopt 2.0.
 
@@ -32,12 +38,12 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
 
 - Ceiling. Wikipedia gives this as 31,850 feet, but gives no indication of the load.
 
-- Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. Wikipedia states that the maximum speed is 357 mph and the stall speed is 100 mph.
-
 - Ceiling from SAC
   - 36,000 ft (500 ft/min) at combat weight (CL)
   - At least 30,000 ft at combat weight with 10,000 lb of bombs for mission III (1/2)
   - 24,000 ft (100 ft/min) at maximum weight (DT)
+
+- Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. Wikipedia states that the maximum speed is 357 mph and the stall speed is 100 mph.
 
 - Speed from the SAC at combat weight (CL)
   - 270 kt = 310 mph at LO (1-8)
@@ -70,16 +76,12 @@ I have created an ADC to allow it to be used with normal flight rules, based on 
 - We will assume: CL = 6 (e.g., 1-3 x 2,000 lb), 1/2 = 12 (i.e., 3-6 x 2,000 lb). The maximum load is 20,000. Added in 
 [8d6468e](https://github.com/alanwatsonforster/apxo/commit/8d6468eb73ac4a720c9c14c1f3ededefaf291c6c).
 
-
 The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). 
 Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
 
-## RB-29A
-  
-- [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
+# Operational History
 
-
-## Bibliography
+# Bibliography
 
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
 - SAC
