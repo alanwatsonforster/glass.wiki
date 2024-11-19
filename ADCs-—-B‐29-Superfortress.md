@@ -99,6 +99,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 # Bibliography
 
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
+- [Goebel](http://www.airvectors.net/avb29_1.html)
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3589-b-29asuperfortressstandardaircraftcharacteristics-19april1950)
 - [Wikipedia on B29](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
 - [Wikipedia on Silverplate/Saddletree](https://en.wikipedia.org/wiki/Silverplate)
