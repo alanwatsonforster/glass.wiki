@@ -97,3 +97,6 @@ The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 73
 
 According to the SAC, the TO weight with full internal fuel is 163,519 lb and the MTO is only 173,000 lb. The two wing tanks would contribute about 9000 lb. There doesn't seem to be much use for this tank (or indeed the wing tanks on combat missions).
 
+## Power
+
+Knaacke says the B-50 had 56% more power. At 1/2, the power to weight ratio increased by 1.56*100/130 = 1.20. This is not dramatic.
