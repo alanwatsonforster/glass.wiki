@@ -38,11 +38,30 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
 
 - Turns Rates. In [a27bf43](https://github.com/alanwatsonforster/apxo/commit/a27bf43c7f8096a1b6805103298aa698fdac79b3), I allow TT when CL and EZ otherwise. See the discussion in [[https://github.com/alanwatsonforster/apxo/wiki/ADCs — Bombers]]. I assume 1.0 DPs for this turn.
 
-- Ceiling. Wikipedia gives this as 31,850 feet, but gives no indication of the load. The SAC gives:
-  - 36,000 ft (500 ft/min) at combat weight (CL)
-  - At least 30,000 ft at combat weight with 10,000 lb of bombs for mission III (1/2)
-  - 24,000 ft (100 ft/min) at maximum weight (DT)
-  I have adopted these.
+- Configurations. The SAC gives various example missions with differing bomb loads (10,000 to 20,000) but the same take-off weight of 140,000 lb (i.e., more or less fuel according to the bomb load) but similar combat weights of about 100,000 lb. It also gives a no-bombs mission in which characteristics are given for 85,000 lb, only about 10,000 above empty weight.
+  - 140,000 lb = DT
+  - 100,000 lb = 1/2
+  - 85,000 lb = CL
+
+- Range. With 10,000 lb bomb load and 25,000 ft bombing run = 1800 nm = 2000 miles. With 20,000 lb bomb load and 25,000 ft bombing run = 1400 nm = 1600 miles. In both case, the B-29 will be 1/2 just before dropping bombs and CL just after dropping bombs.
+
+- Modified configuration rules: Sum the weight of bombs and fuel. If 110,000 lb or more then DT. If 90,000 lb or less then CL. Otherwise 1/2. 
+
+- We then have a ceiling (500 ft/m) of:
+  - DT = 20
+  - 1/2 = 36
+  - CL = 39
+
+- Climb rate
+  - 1/2 at SL = 1600 ft/min = 0.33 level/turn
+  - 1/2 at 25,000 ft = 1300 ft/min = 0.26 level/turn
+  - 1/2 at 30,000 ft = 1200 ft/min = 0.24 level/turn
+  - CL at SL = 2140 ft/min = 0.43 level/turn
+  - DT at SL = 500 ft/min = 0.10 level/turn
+
+- Mean climb rate
+  - DT from SL to 10 = 23.5 min = 0.085 level/turn
+  - 
 
 - Dive Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. 
 
@@ -87,3 +106,59 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3589-b-29asuperfortressstandardaircraftcharacteristics-19april1950)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
+
+# Notes
+
+## Ranges
+
+- Yokota to Andung = 550 miles
+- Kadena to Andung = 970 miles
+
+The max bombs radius is 1600 miles, so B-29 missions in Korea could be max bombs. This is confirmed by some of the specific bomb loads mentioned by Dorr.
+
+# Loads 
+
+In the SAC, the combat weight is the weight over the target after dropping bombs.
+
+- Basic mission: expend 28,500 lb of fuel to target, drop 10,000 lb bombs, expend 17,200 lb returning, have 4600 lb reserve. Load before dropping bombs is 31,800 lb. Load after is 21,800 lb.
+- Max bombs mission: expend 23,100 lb of fuel to target, drop 20,000 lb of bombs, expend 13,400 lb returning, have 3700 lb reserve. Load before dropping bombs is 37,100 lb. Load after is 17,100 lb.
+- Ferry: about 5,000 lb of fuel
+
+Note that the load before and after dropping bombs changes only by about 5,000 lb.
+
+I propose that the scenario determine the load options, either explicitly or implicitly by giving a load-equivalent for the return fuel.
+
+- Return mission: DT = before dropping, 1/2 = after dropping, CL = before landing
+- One-way mission: 1/2 = before dropping, CL = after dropping
+
+Using 1 load point = 1000 lb or 50 fuel points,
+
+- Basic: 31 before and 21 after
+- Max bombs: 37 before and 17 after
+- Ferry: 5
+
+Approximately:
+
+- Basic: 20 points of fuel and 10 points of bombs
+- Max bombs: 15 points of field and 20 points of bombs
+- Ferry 5:
+
+Limits:
+
+- CL if < 10
+- 1/2 if < 25
+
+Return mission requires 15 points of fuel.
+
+
+
+- Max bombns
+
+With this interpretation, 
+
+- DT = 110,000 lb or more
+- 1/2 = combat weight for normal mission (about 95,000 to 105,000 lb)
+- CL = combat weight for ferry mission (about 85,000 lb)
+
+
+
