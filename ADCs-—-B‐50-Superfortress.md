@@ -48,6 +48,7 @@ The B-50 used:
 - [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
 - [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
 
+Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f27606b57c35d01f5da5faececc75eb98).
 
 
 # Bibliography
