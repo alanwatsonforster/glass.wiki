@@ -28,6 +28,10 @@ A return mission typically will require 25 load points of fuel.
 
 Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee57f792b7085907e494a7b7f10e4d343b5f).
 
+# Weight Limits
+
+According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000 lb for the wing stations. Also, the bomb loads in the original ADC are awry. Fixed in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
