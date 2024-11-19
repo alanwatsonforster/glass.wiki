@@ -38,12 +38,11 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
 
 - Turns Rates. In [a27bf43](https://github.com/alanwatsonforster/apxo/commit/a27bf43c7f8096a1b6805103298aa698fdac79b3), I allow TT when CL and EZ otherwise. See the discussion in [[https://github.com/alanwatsonforster/apxo/wiki/ADCs — Bombers]]. I assume 1.0 DPs for this turn.
 
-- Ceiling. Wikipedia gives this as 31,850 feet, but gives no indication of the load.
-
-- Ceiling from SAC
+- Ceiling. Wikipedia gives this as 31,850 feet, but gives no indication of the load. The SAC gives:
   - 36,000 ft (500 ft/min) at combat weight (CL)
   - At least 30,000 ft at combat weight with 10,000 lb of bombs for mission III (1/2)
   - 24,000 ft (100 ft/min) at maximum weight (DT)
+  I have adopted these.
 
 - Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. Wikipedia states that the maximum speed is 357 mph and the stall speed is 100 mph.
 
