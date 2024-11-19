@@ -12,6 +12,22 @@ ADC uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in t
 
 In [71c4d5a](https://github.com/alanwatsonforster/apxo/commit/71c4d5a405bc68c2a539c2618bf2c6e86f88a380), I allow the B-50 to HT when CL and otherwise TT. See the discussion in [[ADCs — Bombers]].
 
+## Load
+
+See the discussion on the B-29 page. We choose CL to represent the aircraft after a ferry mission (98,000 lb), 1/2 to represent the aircraft just after dropping its bombs (116,000 to 122,000 lb), and DT to represent the aircraft just before dropping its bombs (126,000 to 131,000 lb). Weight without fuel or bombs is 93,000 lb, so return missions have 23,000 to 29,000 lb of fuel after dropping bombs. The weights are taken from the SAC.
+
+We uniformly treat 1000 lb or bombs or 50 fuel points as 1 load point.
+
+We then have:
+
+- DT = 32 or more
+- 1/2 = 16 or more
+- CL = less than 16
+
+A return mission typically will require 25 load points of fuel.
+
+Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee57f792b7085907e494a7b7f10e4d343b5f).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
@@ -21,3 +37,4 @@ In service June 1948 (Wikipedia).
 
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
+
