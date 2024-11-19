@@ -36,6 +36,8 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
 
 - Fuel. The SAC gives a maximum fuel of 54,900 lb = 2750 fuel points. At normal power, this gives an endurance of about 23 hours in good agreement with the SAC.
 
+- Turns Rates. In [a27bf43](https://github.com/alanwatsonforster/apxo/commit/a27bf43c7f8096a1b6805103298aa698fdac79b3), I allow TT when CL and EZ otherwise. See the discussion in [[https://github.com/alanwatsonforster/apxo/wiki/ADCs — Bombers]]. I assume 1.0 DPs for this turn.
+
 - Ceiling. Wikipedia gives this as 31,850 feet, but gives no indication of the load.
 
 - Ceiling from SAC
