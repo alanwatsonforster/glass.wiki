@@ -70,3 +70,11 @@ In service June 1948 (Wikipedia).
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
 
+# Notes
+
+## Bomb Bay FT
+
+The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 730 fuel points).
+
+With the 
+
