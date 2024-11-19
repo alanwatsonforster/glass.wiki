@@ -27,3 +27,35 @@ Others that are relevant are:
 - Vulcan
 - Valient
 - Victor
+
+# Flight
+
+## Turn Rate
+
+Let's consider the turn rates from the ADCs:
+
+- HT only when CL.
+  - B-52 
+- HT only when CL or 1/2.
+  - Tu-14
+  - Yak-9I
+- HT in all configurations.
+  - B-66 
+  - Tu-16
+  - Il-28
+- HT in all configurations and BT only when CL.
+ - B-26
+- HT in all configurations and BT only when CL or 1/2
+  - B-57
+
+The aircraft that can do HT in all configurations are either two-engined medium bombers or have their engines buried in their wing roots (Tu-16).
+
+The  special flight rules in TSOH for the B-29, B-36, Tu-4, and Tu-95 allow only EZ turns, but the aircraft is presumably at least 1/2.
+
+The B-50 is reported to have stronger wings than the B-29. The Tu-95 and B-36 seem similar to the B-52.
+
+I propose:
+
+- B-29: TT only when CL otherwise EZ
+- B-50 and B-36: HT only when CL otherwise TT
+- Tu-95: HT only when CL otherwise TT
