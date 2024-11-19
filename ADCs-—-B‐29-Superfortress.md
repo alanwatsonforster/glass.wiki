@@ -98,6 +98,9 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - It seems Silverplate was for Mark 4 and 6 bombs, as the Mark 5 was only available from 1952. Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93).
 
+- The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645).
+ ·
+
 # Operational History
 
 # Bibliography
