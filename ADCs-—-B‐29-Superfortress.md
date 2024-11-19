@@ -139,5 +139,5 @@ With this interpretation:
 - 1/2 = combat weight for normal mission (about 95,000 to 105,000 lb)
 - CL = combat weight for ferry mission (about 85,000 lb)
 
-
+Implemented in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
 
