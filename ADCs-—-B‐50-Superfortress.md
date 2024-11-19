@@ -43,6 +43,10 @@ The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added
 - Climb rate at 1/2: LO = 0.4, ML = 0.4, MH = 0.36, HI = 0.3
 - Speed when 1/2: LO = 322, ML = 345, MH = 375, HI = 400 mph
 
+Implemented in [d89180d](https://github.com/alanwatsonforster/apxo/commit/d89180dfa54e1028367c146dcd10c18acac77588).
+
+I added similar flight rules to the B-29, but allowing it to dive up to two levels per turn in [2df1a9f](https://github.com/alanwatsonforster/apxo/commit/2df1a9fe2ad7c6136891f5732c9e76e9543ab72e). This also required updating the dive speed in [6e24f0d](https://github.com/alanwatsonforster/apxo/commit/6e24f0d6b7b520d8961e7a533570d23169f2e962).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
