@@ -38,51 +38,45 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
 
 - Turns Rates. In [a27bf43](https://github.com/alanwatsonforster/apxo/commit/a27bf43c7f8096a1b6805103298aa698fdac79b3), I allow TT when CL and EZ otherwise. See the discussion in [[https://github.com/alanwatsonforster/apxo/wiki/ADCs — Bombers]]. I assume 1.0 DPs for this turn.
 
-- Configurations. The SAC gives various example missions with differing bomb loads (10,000 to 20,000) but the same take-off weight of 140,000 lb (i.e., more or less fuel according to the bomb load) but similar combat weights of about 100,000 lb. It also gives a no-bombs mission in which characteristics are given for 85,000 lb, only about 10,000 above empty weight.
-  - 140,000 lb = DT
-  - 100,000 lb = 1/2
-  - 85,000 lb = CL
+- Configurations. See the discussion below. 1 load point = 1000 lb or bombs or 50 fuel points. Then:
+  - CL = 85,000 lb
+  - 1/2 = about 100,000 lb
+  - DT = 110,000 lb or more
 
 - Range. With 10,000 lb bomb load and 25,000 ft bombing run = 1800 nm = 2000 miles. With 20,000 lb bomb load and 25,000 ft bombing run = 1400 nm = 1600 miles. In both case, the B-29 will be 1/2 just before dropping bombs and CL just after dropping bombs.
 
-- Modified configuration rules: Sum the weight of bombs and fuel. If 110,000 lb or more then DT. If 90,000 lb or less then CL. Otherwise 1/2. 
-
 - We then have a ceiling (500 ft/m) of:
-  - DT = 20
-  - 1/2 = 36
-  - CL = 39
+  - DT = 32 (since in the high mission bombs are dropped while DT at 30,000 ft)
+  - 1/2 = 37
+  - CL = 40
 
 - Climb rate
   - 1/2 at SL = 1600 ft/min = 0.33 level/turn
   - 1/2 at 25,000 ft = 1300 ft/min = 0.26 level/turn
   - 1/2 at 30,000 ft = 1200 ft/min = 0.24 level/turn
   - CL at SL = 2140 ft/min = 0.43 level/turn
-  - DT at SL = 500 ft/min = 0.10 level/turn
-
-- Mean climb rate
-  - DT from SL to 10 = 23.5 min = 0.085 level/turn
-  - 
+  - MTO at SL = 500 ft/min = 0.10 level/turn
 
 - Dive Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. 
 
-- Max Speeds. Wikipedia states that the maximum speed is 357 mph. - Speed from the SAC at combat weight (CL)
-  - 270 kt = 310 mph at LO (1-8)
-  - 290 kt = 330 mph at ML (9-16)
-  - 320 kt = 370 mph at MH (17-25)
-  - 340 kt = 390 mph at HI (26-35)
-  - 320 kt = 370 mph at VH (36-45)
-  Speed from SAC at maximum weight (DT)
-  - 259 kt = 300 mph at ML
+- Max Speeds. Wikipedia states that the maximum speed is 357 mph. Speed from the SAC at combat weight (1/2)
+  - 270 kt = 310 mph at LO (1-8) at 1/2
+  - 290 kt = 330 mph at ML (9-16) at 1/2
+  - 320 kt = 370 mph at MH (17-25) at 1/2
+  - 340 kt = 390 mph at HI (26-35) at 1/2
+  - 320 kt = 370 mph at VH (36-45) at 1/2
 
-- Min Speeds. Wikipedia states that the stall speed is 100 mph. I assume this is for CL. For other aircraft, this often increases by 0.5 going to HI/CL or DT/LO and something in between for 1/2.
+- Min Speeds. Wikipedia states that the stall speed is 100 mph. The SAC has the stall speed being 100 kn for MTOW. For other aircraft, this often increases by 0.5 going to HI/CL or DT/LO and something in between for 1/2.
 
-- Climb Rate. Climb rate from SAC at combat weight (CL)
+- Climb Rate. Climb rate from SAC at combat weight (1/2)
   - 1250 ft/min = 0.25 at LO/ML/MH.
   - 1000 ft/min = 0.20 at HI.
   - 500  ft/min = 0.10 at VH
-  Climb rate at maximum weight (assume maximum power gives twice climb rate at normal power)
+  Climb rate at MTOW (assume maximum power gives twice climb rate at normal power)
   - 1000 ft/min = 0.20 at LO
   - 500  ft/min = 0.10 at ML/MH
+  Climb rate from SAC when CL:
+  - 2140 ft/min = 0.40 at LO
 
 - Bomb load. Maximum of 20,000 lb.
   - 4 x 4,000 lb GP
@@ -90,11 +84,6 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
   - 12 x 1,600 lb AP
   - 12 x 1,000 lb GP (18 load points)
   - 40 x 500 lb GP (40 load points)
-
-- Configuration. The AP model has configuration determined by weapons and other stores. This is not really applicable to the B-29, which takes off with about 45,000 lb of fuel and 10,000-20,000 lb of bombs. The SAC gives an empty weight of 72,000 lb, a typical take-off weight of 140,000 lb, a typical landing weight of 84,000 lb, and a typical combat weight of 100,000 lb (excluding the bomb load).
-
-- We will assume: CL = 6 (e.g., 1-3 x 2,000 lb), 1/2 = 12 (i.e., 3-6 x 2,000 lb). The maximum load is 20,000. Added in 
-[8d6468e](https://github.com/alanwatsonforster/apxo/commit/8d6468eb73ac4a720c9c14c1f3ededefaf291c6c).
 
 The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). 
 Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
