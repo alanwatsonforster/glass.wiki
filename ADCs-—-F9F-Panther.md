@@ -46,6 +46,10 @@ Guns are four 20 mm M3 with 760 rounds total (Wikipedia). Changed from Mk 12 (fr
 
 Has an APG-30 gunsight radar (SAC). Added, with RE radar ranging, in [d618e82](https://github.com/alanwatsonforster/apxo/commit/d618e82977ab8d2ec727a76bb7e42b26648aaead) and [41e838b](https://github.com/alanwatsonforster/apxo/commit/41e838bb4298237e3e6579369ab9f0a5e734258d).
 
+# Operational History
+
+Operated by USN from May 1949.
+
 # Bibliography
 
 - McKelvey Cleaver, Thomas, Holding the Line, Osprey.
