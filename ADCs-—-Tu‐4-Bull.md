@@ -50,6 +50,10 @@ The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The w
 - [RDS-3](https://en.wikipedia.org/wiki/RDS-3) [Three times](https://en.wikipedia.org/wiki/RDS-2_Linage) weight of RDS-4, so 3600 kg = 8000 lb
 - [RDS-4](https://en.wikipedia.org/wiki/RDS-4) 1200 kg = 2600 lb (tested, but this is a tactical weapon so probably not deployed on the Tu4).
 
+## Radar
+
+The Tu-4 (may)[https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance/] have been equipped with a navigation radar.
+
 # Bibliography
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-4)
