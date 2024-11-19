@@ -59,3 +59,22 @@ I propose:
 - B-29: TT only when CL otherwise EZ
 - B-50 and B-36: HT only when CL otherwise TT
 - Tu-95: HT only when CL otherwise TT
+
+## Loads
+
+Consider the loads of a B-29, including the factor of 1/2 for the bomb bay:
+
+- 8 x 2,000 lb M66
+  - 16,000 lb
+  - 16 load points
+  - 1 load point per 1,000 lb
+- 12 x 1,000 lb M65
+  - 12,000 lb
+  - 12 x 1.5 = 18 load points
+  - 1.5 load points per 1,000 lb
+- 40 x 500 lb
+  - 20,000 lb
+  - 40 x 1.0 = 40 load points
+  - 2.0 load points per 1,000 lb
+
+It doesn't make much sense for these to vary so much. Smaller bombs carried externally do create more drag, but internally they do not. I suggest for bomb bays, we adopt the rule that 1,000 lb of bombs = 1 load point, regardless of the bomb size.
