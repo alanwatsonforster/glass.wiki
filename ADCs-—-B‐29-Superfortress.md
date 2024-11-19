@@ -106,6 +106,11 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - Armor and flight performance.
  ·
+- Radar
+
+## Radar
+
+
 
 # Operational History
 
