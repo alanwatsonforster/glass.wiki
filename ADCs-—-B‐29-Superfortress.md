@@ -44,24 +44,24 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
   - 24,000 ft (100 ft/min) at maximum weight (DT)
   I have adopted these.
 
-- Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. Wikipedia states that the maximum speed is 357 mph and the stall speed is 100 mph.
+- Dive Speeds. Since the aircraft can lose at most 1 altitude level per turn, the dive speed is irrelevant. 
 
-- Speed from the SAC at combat weight (CL)
+- Max Speeds. Wikipedia states that the maximum speed is 357 mph. - Speed from the SAC at combat weight (CL)
   - 270 kt = 310 mph at LO (1-8)
   - 290 kt = 330 mph at ML (9-16)
   - 320 kt = 370 mph at MH (17-25)
   - 340 kt = 390 mph at HI (26-35)
   - 320 kt = 370 mph at VH (36-45)
-
-- Speed from SAC at maximum weight (DT)
+  Speed from SAC at maximum weight (DT)
   - 259 kt = 300 mph at ML
 
-- Climb rate at combat weight
+- Min Speeds. Wikipedia states that the stall speed is 100 mph. I assume this is for CL. For other aircraft, this often increases by 0.5 going to HI/CL or DT/LO and something in between for 1/2.
+
+- Climb Rate. Climb rate from SAC at combat weight (CL)
   - 1250 ft/min = 0.25 at LO/ML/MH.
   - 1000 ft/min = 0.20 at HI.
   - 500  ft/min = 0.10 at VH
-
-- Climb rate at maximum weight (assume maximum power gives twice climb rate at normal power)
+  Climb rate at maximum weight (assume maximum power gives twice climb rate at normal power)
   - 1000 ft/min = 0.20 at LO
   - 500  ft/min = 0.10 at ML/MH
 
@@ -85,5 +85,5 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 # Bibliography
 
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
-- SAC
+- [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3589-b-29asuperfortressstandardaircraftcharacteristics-19april1950)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
