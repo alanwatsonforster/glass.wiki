@@ -47,6 +47,8 @@ Implemented in [d89180d](https://github.com/alanwatsonforster/apxo/commit/d89180
 
 I added similar flight rules to the B-29, but allowing it to dive up to two levels per turn in [2df1a9f](https://github.com/alanwatsonforster/apxo/commit/2df1a9fe2ad7c6136891f5732c9e76e9543ab72e). This also required updating the dive speed in [6e24f0d](https://github.com/alanwatsonforster/apxo/commit/6e24f0d6b7b520d8961e7a533570d23169f2e962).
 
+I removed LBR and HTD in [68952d3](https://github.com/alanwatsonforster/apxo/commit/68952d35afb7d63dd1dbb2805c1f853e588cee0e). If the B-26 doesn't have LBR, the B-50 should not. HTD is irrelevant as the maximum dive speed if 4.5.
+
 # Operational History
 
 In service June 1948 (Wikipedia).
