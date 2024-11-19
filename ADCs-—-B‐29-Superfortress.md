@@ -24,7 +24,9 @@ The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight ru
 
 I have created an ADC to allow it to be used with normal flight rules. It gives very similar performance, except that when climbing one FP is used as a VFP rather than a HFP.
 
-- Restrictions. UD, VD, ZC, and VC are forbidden. SC and SD may only use 1 VFP per turn. SD may only lose 1 altitude level per VFP. Limited to power level N (i.e., cruise speed in level flight) with H or C damage.
+- Restrictions. UD, VD, ZC, and VC are forbidden. SC and SD may only use 1 VFP per turn. SD may only lose 1 altitude level per VFP. 
+
+- I originally include that power is limited level N (i.e., cruise speed in level flight) with H or C damage. However, I removed it in [b2261d4](https://github.com/alanwatsonforster/apxo/commit/b2261d498c42cc6cf756c67286887137d8f98b54) as it can be handled by the normal damage rules.
 
 - Power. The B-29 has four times the weight of a B-26 but only twice the power. I therefor assume half the power of the B-26 (so 0.5 at FT, regardless of configuration) and a similar fade above a speed of 2.5. This gives an acceleration of about 0.5 in four turns at speed 2.5 or less and 0.5 in eight turns at speed 3.0 or more.
 
