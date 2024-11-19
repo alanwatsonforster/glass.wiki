@@ -40,6 +40,15 @@ The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added
 
 In service June 1948 (Wikipedia).
 
+## Nuclear Weapons
+
+The B-50 used:
+
+- [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb) weight 11,000
+- [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
+- [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
+
+
 
 # Bibliography
 
