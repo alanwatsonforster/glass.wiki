@@ -14,6 +14,8 @@ The ADC is based on that for the [B-29](https://github.com/alanwatsonforster/apx
 
 # Changes
 
+## Guns
+
 The twin .50 cal machine guns in the B-29 were replaced with twin 23 mm NS-23 (Nudelman-Suranov) cannons. We can compare them to the twin AM-23 (Afanasev-Makarov) cannons in the Tu-16 and the twin NR-23 mm (Nudelman-Rikhter) cannons in the Il-28. The rates of fire per barrel are:
 
 - .50 cal M2	800 RPM
