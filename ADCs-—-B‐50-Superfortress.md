@@ -36,6 +36,13 @@ According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000
 
 The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added in [056a26f](https://github.com/alanwatsonforster/apxo/commit/056a26fdc54c2712ca58562322ecc83a992eb7b3).
 
+## Flight Performance
+
+- Ceiling: CL = 39, 1/2 = 36, DT = at least 30 (say 32).
+- Climb rate at LO: CL = 0.6, 1/2 = 0.5.
+- Climb rate at 1/2: LO = 0.4, ML = 0.4, MH = 0.36, HI = 0.3
+- Speed when 1/2: LO = 322, ML = 345, MH = 375, HI = 400 mph
+
 # Operational History
 
 In service June 1948 (Wikipedia).
