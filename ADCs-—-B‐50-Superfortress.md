@@ -32,6 +32,10 @@ Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee
 
 According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000 lb for the wing stations. Also, the bomb loads in the original ADC are awry. Fixed in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
 
+## 700 gal FT
+
+The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added in [056a26f](https://github.com/alanwatsonforster/apxo/commit/056a26fdc54c2712ca58562322ecc83a992eb7b3).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
