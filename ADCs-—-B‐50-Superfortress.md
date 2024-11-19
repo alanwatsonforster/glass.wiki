@@ -71,6 +71,10 @@ Wikipedia and Goebel state that the B-50 was equipped for flying-boom refueling.
 
 The SAC say there were thirteen guns. Added in [3d36626](https://github.com/alanwatsonforster/apxo/commit/3d36626ba4be82d4db236e59c20ec0e98275ff28).
 
+## Crew
+
+Updated crew from Wikipedia in [cf53b2b](https://github.com/alanwatsonforster/apxo/commit/cf53b2b39998156ffa86ac6880cf56403cdadb60).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
