@@ -32,6 +32,10 @@ Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee
 
 According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000 lb for the wing stations. Also, the bomb loads in the original ADC are awry. Fixed in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
 
+## MTO Limitation
+
+The MTO is 173,000. Without any payload and with maximum fuel, the TO weight of the aircraft is about 163,000 lb. Thus, if more than 10,000 lb of stores are carried, the internal fuel must be reduced by the 50 points for every 1000 lb of excess. Added in [af01714](https://github.com/alanwatsonforster/apxo/commit/af017141e973f6f81721710dfb3cdb766dd09ea9).
+
 ## Nuclear Weapons
 
 The B-50 used:
