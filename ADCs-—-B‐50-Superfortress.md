@@ -19,4 +19,5 @@ In service June 1948 (Wikipedia).
 
 # Bibliography
 
+- [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
