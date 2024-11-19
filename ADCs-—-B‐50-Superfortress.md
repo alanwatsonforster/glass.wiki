@@ -63,6 +63,10 @@ I removed LBR and HTD in [68952d3](https://github.com/alanwatsonforster/apxo/com
 
 The SAC gives the internal fuel capacity as 11,685 gal = 4000 fuel points. Changed in [62db538](https://github.com/alanwatsonforster/apxo/commit/62db5384535bac4459ea947439b52f737a63f4c2).
 
+## ATA Refueling
+
+Wikipedia and Goebel state that the B-50 was equipped for flying-boom refueling. Added in [fcdef65](https://github.com/alanwatsonforster/apxo/commit/fcdef651abb0713b674ccd81f51b5b094eb0f16d).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
