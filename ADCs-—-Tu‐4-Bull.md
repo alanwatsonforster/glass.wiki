@@ -45,6 +45,11 @@ Given the similarity between their fire-control systems and rates of fire, the r
 
 The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The weight of the NS-23 round is about 6.2 oz. Assuming the same weight of ammunition, the Tu-4 would carry 380 rounds per gun. With a rate of 550 RPM, this gives 20 two-second bursts.
 
+## Nuclear Weapons
+
+- [RDS-3](https://en.wikipedia.org/wiki/RDS-3) [Three times](https://en.wikipedia.org/wiki/RDS-2_Linage) weight of RDS-4, so 3600 kg = 8000 lb
+- [RDS-4](https://en.wikipedia.org/wiki/RDS-4) 1200 kg = 2600 lb (tested, but this is a tactical weapon so probably not deployed on the Tu4).
+
 # Bibliography
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-4)
