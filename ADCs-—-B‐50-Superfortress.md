@@ -32,6 +32,17 @@ Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee
 
 According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000 lb for the wing stations. Also, the bomb loads in the original ADC are awry. Fixed in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
 
+
+## Nuclear Weapons
+
+The B-50 used:
+
+- [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb) weight 11,000
+- [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
+- [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
+
+Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f27606b57c35d01f5da5faececc75eb98).
+
 ## 700 gal FT
 
 The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added in [056a26f](https://github.com/alanwatsonforster/apxo/commit/056a26fdc54c2712ca58562322ecc83a992eb7b3).
@@ -52,17 +63,6 @@ I removed LBR and HTD in [68952d3](https://github.com/alanwatsonforster/apxo/com
 # Operational History
 
 In service June 1948 (Wikipedia).
-
-## Nuclear Weapons
-
-The B-50 used:
-
-- [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb) weight 11,000
-- [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
-- [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
-
-Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f27606b57c35d01f5da5faececc75eb98).
-
 
 # Bibliography
 
