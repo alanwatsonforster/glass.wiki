@@ -47,6 +47,8 @@ The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The w
 
 ## Nuclear Weapons
 
+Added to Tu-4A in [624b2d5](https://github.com/alanwatsonforster/apxo/commit/624b2d578a4ff93d2fd2c8f36ee3104ac4641200).
+
 - [RDS-3](https://en.wikipedia.org/wiki/RDS-3) [Three times](https://en.wikipedia.org/wiki/RDS-2_Linage) weight of RDS-4, so 3600 kg = 8000 lb
 - [RDS-4](https://en.wikipedia.org/wiki/RDS-4) 1200 kg = 2600 lb (tested, but this is a tactical weapon so probably not deployed on the Tu4).
 
