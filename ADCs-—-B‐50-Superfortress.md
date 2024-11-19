@@ -26,7 +26,7 @@ We then have:
 
 A return mission typically will require 25 load points of fuel.
 
-Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee57f792b7085907e494a7b7f10e4d343b5f).
+Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee57f792b7085907e494a7b7f10e4d343b5f) and [a7754e1](https://github.com/alanwatsonforster/apxo/commit/a7754e146fd944df5d831de615ede1fc9ed9285e).
 
 ## Station Weight Limits and Bomb Loads
 
