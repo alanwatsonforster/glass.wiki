@@ -78,3 +78,10 @@ Consider the loads of a B-29, including the factor of 1/2 for the bomb bay:
   - 2.0 load points per 1,000 lb
 
 It doesn't make much sense for these to vary so much. Smaller bombs carried externally do create more drag, but internally they do not. I suggest for bomb bays, we adopt the rule that 1,000 lb of bombs = 1 load point, regardless of the bomb size.
+
+## Fuel Load
+
+1 fuel point = 20 lb
+
+50 fuel points = 1000 lb
+
