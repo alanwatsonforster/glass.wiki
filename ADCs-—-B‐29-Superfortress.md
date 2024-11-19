@@ -126,35 +126,25 @@ In the SAC, the combat weight is the weight over the target after dropping bombs
 
 Note that the load before and after dropping bombs changes only by about 5,000 lb.
 
-I propose that the scenario determine the load options, either explicitly or implicitly by giving a load-equivalent for the return fuel.
+I propose that the scenario determine the load options, either explicitly or implicitly by giving a load-equivalent for the return fuel and we arrange the limits such that:
 
 - Return mission: DT = before dropping, 1/2 = after dropping, CL = before landing
 - One-way mission: 1/2 = before dropping, CL = after dropping
 
-Using 1 load point = 1000 lb or 50 fuel points,
+Using 1 load point = 1000 lb or 50 fuel points, we see:
 
 - Basic: 31 before and 21 after
 - Max bombs: 37 before and 17 after
 - Ferry: 5
 
-Approximately:
-
-- Basic: 20 points of fuel and 10 points of bombs
-- Max bombs: 15 points of field and 20 points of bombs
-- Ferry 5:
-
-Limits:
+We therefore require:
 
 - CL if < 10
 - 1/2 if < 25
 
-Return mission requires 15 points of fuel.
+A typical return mission requires 15 points of fuel.
 
-
-
-- Max bombns
-
-With this interpretation, 
+With this interpretation:
 
 - DT = 110,000 lb or more
 - 1/2 = combat weight for normal mission (about 95,000 to 105,000 lb)
