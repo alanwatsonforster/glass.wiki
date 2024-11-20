@@ -98,6 +98,12 @@ I have created an ADC to allow it to be used with normal flight rules. It gives 
 The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonforster/apxo/commit/a991a319883ecea905eb193d1c445657320b6e88) (Wikipedia). 
 Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
 
+## Fuel Tanks
+
+- The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. They are actually two 640 gal tanks (Howett). Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645) and 
+[81074b4](https://github.com/alanwatsonforster/apxo/commit/81074b4dc832c072a6a1c2d7110e5f6203f4b3b6).
+
+
 ## Silverplate and Saddletree
 
 - Possible bombs:
@@ -111,8 +117,6 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - 
 
-- The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. They are actually two 640 gal tanks (Howett). Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645) and 
-[81074b4](https://github.com/alanwatsonforster/apxo/commit/81074b4dc832c072a6a1c2d7110e5f6203f4b3b6).
 
 - Guns. The guns have 500 rounds each. At 600 RPM, this is 50 seconds so the ammunition is 25.0. Added in [Added ammunition.](https://github.com/alanwatsonforster/apxo/commit/a587e3dc71b96aecb5a5d3dcd82035e2156a05ab).
 
@@ -131,6 +135,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 # Bibliography
 
+- Crowther, (Online history of the 6th BG)[http://philcrowther.com/6thBG/].
 - Howlett, The Washington Times, Spring 2007, available [here](https://www.cooksontributeb29.com/the-b29-aircraft.html).
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
 - [Goebel](http://www.airvectors.net/avb29_1.html)
