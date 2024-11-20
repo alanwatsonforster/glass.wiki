@@ -105,7 +105,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 ## Radar
 
-In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by Crowther, the scale is about 5 miles between rings terrain can be seen to about 45 miles.
+In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by Crowther, the scale is about 5 miles between rings terrain can be seen to about 45 miles. Let's say: ECCM = 0, arc = 0+, search = 120, track = 60, lock-on = 6. Added in [ba2a6b5](https://github.com/alanwatsonforster/apxo/commit/ba2a6b5e8d33caa376f228634d77ca17c7316dd9).
 
 ## Silverplate and Saddletree
 
