@@ -8,7 +8,7 @@ This ADC is for a B-29A conventional bomber at the start of the 1950s. The tail 
 
 ## B-29A (SILVERPLATE)
 
-- [ADC for B-29A (Silverplate)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(Silverplate).json)
+- [ADC for B-29A (Silverplate)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(SILVERPLATE).json)
 
 This ADC is for a B-29A SILVERPLATE strategic nuclear bomber at the start of the 1950s. The last SILVERPLATE was retired from this role in November 1951.
 
