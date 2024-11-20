@@ -6,15 +6,23 @@
 
 This ADC is for a B-29A conventional bomber at the start of the 1950s. The tail 20 mm has been replaced by a third .50 cal, but otherwise it is almost unchanged from the WW2 version.
 
-## B-29A (Silverplate)
+## B-29A (SILVERPLATE)
 
 - [ADC for B-29A (Silverplate)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(Silverplate).json)
 
-This ADC is for a B-29A Silverplate strategic nuclear bomber at the start of the 1950s. The last Silverplate was retired from this role in November 1951.
+This ADC is for a B-29A SILVERPLATE strategic nuclear bomber at the start of the 1950s. The last SILVERPLATE was retired from this role in November 1951.
 
-## B-29A (Saddletree)
+## B-29A (SADDLETREE)
 
-- [ADC for B-29A (Saddletree)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(Saddletree).json)
+- [ADC for B-29A (Saddletree)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(SADDLETREE).json)
+
+Additional conventional B-29As were converted to nuclear bombers, similar to the B-29 SILVERPLATE aircraft, in 1948 and 1949.
+
+## B-29A (RURALIST)
+
+- [ADC for B-29A (RURALIST)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-29A%20(RURALIST).json)
+
+About half of the SADDLETREE B-29As were fitted with air-to-air refueling and winterized electronics in the RURALIST program in 1948 and 1949.
 
 ## RB-29A
   
