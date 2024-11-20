@@ -103,7 +103,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
   - [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb): 8,000 lb; from 1951; 1100 produced.
   - [Mark 8](https://en.wikipedia.org/wiki/Mark_8_nuclear_bomb): 3,000 lb; from 1952; 40 produced.
 
-- The last Silverplate B-29s served as nuclear bombers until November 1951 (Wikipedia on Silverplate). They carried the Mark 3,  Mark 4, and Mark 6 bombs (Wikipedia on B-29). Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93).
+- The last Silverplate B-29s served as nuclear bombers until November 1951 (Wikipedia on Silverplate). They carried the Mark 3,  Mark 4, and Mark 6 bombs (Wikipedia on B-29). Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93) and [5653814](https://github.com/alanwatsonforster/apxo/commit/5653814f77add8d22d7180b98aa06622e0774ed7).
 
 - 
 
