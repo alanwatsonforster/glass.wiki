@@ -131,9 +131,7 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by C
 
 ## ECM
 
-- RWR A seems about right.
-
-- The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29.
+- RWR A seems about right. The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29. Added in [d7040ae](https://github.com/alanwatsonforster/apxo/commit/d7040ae9834e3540133b6b4af426e61abd1c0f0c).
 
 
 
