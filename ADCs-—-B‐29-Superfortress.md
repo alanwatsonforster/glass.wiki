@@ -109,7 +109,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645).
 
-- Guns.
+- Guns. The guns have 500 rounds each. At 600 RPM, this is 50 seconds so the ammunition is 25.0. Added in [Added ammunition.](https://github.com/alanwatsonforster/apxo/commit/a587e3dc71b96aecb5a5d3dcd82035e2156a05ab).
 
 - Crew. Pilot, Copilot, Flight Engineer, Navigator, Bombardier, Weaponeer, Radio Operator, Radar Operator, Countermeasures Operator, and Tail Gunner (Howlett). Added in [46f9e00](https://github.com/alanwatsonforster/apxo/commit/46f9e00ecc3e8616cd611bdbc99184d1db9913d1).
 
