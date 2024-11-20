@@ -113,9 +113,14 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 ## Radar
 
-In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by Crowther, the scale is about 5 miles between rings terrain can be seen to about 45 miles. Let's say: ECCM = 0, arc = 0+, search = 120, track = 60, lock-on = 6. Added in [ba2a6b5](https://github.com/alanwatsonforster/apxo/commit/ba2a6b5e8d33caa376f228634d77ca17c7316dd9).
+In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) with the APG-13 shown by Crowther, the scale is about 5 miles between rings terrain can be seen to about 45 miles. Let's say: ECCM = 0, arc = 0+, search = 120, track = 60, lock-on = 6. Added in [ba2a6b5](https://github.com/alanwatsonforster/apxo/commit/ba2a6b5e8d33caa376f228634d77ca17c7316dd9).
 
-## Silverplate and Saddletree
+## ECM
+
+- RWR A seems about right. The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29. Added in [d7040ae](https://github.com/alanwatsonforster/apxo/commit/d7040ae9834e3540133b6b4af426e61abd1c0f0c).
+
+
+## Silverplate
 
 - Possible bombs:
   - [Mark 3 Fat Man](https://en.wikipedia.org/wiki/Fat_Man): 10,000 lb; from 1945; 120 produced.
@@ -126,22 +131,17 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by C
 
 - The last Silverplate B-29s served as nuclear bombers until November 1951 (Wikipedia on Silverplate). They carried the Mark 3,  Mark 4, and Mark 6 bombs (Wikipedia on B-29). Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93) and [5653814](https://github.com/alanwatsonforster/apxo/commit/5653814f77add8d22d7180b98aa06622e0774ed7).
 
-- 
-
-
-- Guns. The guns have 500 rounds each. At 600 RPM, this is 50 seconds so the ammunition is 25.0. Added in [Added ammunition.](https://github.com/alanwatsonforster/apxo/commit/a587e3dc71b96aecb5a5d3dcd82035e2156a05ab).
+- Guns. All but tail guns removed. The guns have 500 rounds each. At 600 RPM, this is 50 seconds so the ammunition is 25.0. Added in [Added ammunition.](https://github.com/alanwatsonforster/apxo/commit/a587e3dc71b96aecb5a5d3dcd82035e2156a05ab).
 
 - Crew. Pilot, Copilot, Flight Engineer, Navigator, Bombardier, Weaponeer, Radio Operator, Radar Operator, Countermeasures Operator, and Tail Gunner (Howlett). Added in [46f9e00](https://github.com/alanwatsonforster/apxo/commit/46f9e00ecc3e8616cd611bdbc99184d1db9913d1).
 
 - Armor and flight performance. The Silverplate aircraft had the four turrets and much armor removed. I have reduced the vulnerability to +1. To account for the improved performance, I have increased the configuration limits by 10 (i.e., equivalent to removing 10,000 lb), which will typically allow the aircraft to be 1/2 before dropping rather than DT. Added in [2717e79](https://github.com/alanwatsonforster/apxo/commit/2717e79a3cf7151b6185c50af6a32e8015844e31) and [378316b](https://github.com/alanwatsonforster/apxo/commit/378316b24102fcdfc64a5ac4a1d14e48fbd3fac7).
 
-- Radar, RWR, AJM.
+## Saddletree
 
-## ECM
+According to Little (ch. XI), in 1948 and 1949, about 120 B-29s were modified to SADDLETREE standard. Of these, about half had IFR (RURALIST) and winterized electronics. SADDLETREE aircraft were stripped of the turrets and most armor and fitted for atomic bombs. RURALIST aircraft had a single large tank installed the bomb bay and probe refueling equipment.
 
-- RWR A seems about right. The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29. Added in [d7040ae](https://github.com/alanwatsonforster/apxo/commit/d7040ae9834e3540133b6b4af426e61abd1c0f0c).
-
-
+I would suggest SADDLETREE is basically SILVERPLATE plus a possible IFR capability.
 
 # Operational History
 
@@ -152,6 +152,7 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by C
 - Howlett, The Washington Times, Spring 2007, available [here](https://www.cooksontributeb29.com/the-b29-aircraft.html).
 - Dorr, B-29 Superfortress Units of the Korean War, Osprey Press
 - [Goebel](http://www.airvectors.net/avb29_1.html)
+- [Little, “Air Force Participation in the Atomic Energy Program, 1943-1953”, Volume II, Part 2](https://web.archive.org/web/20160304113736/http://www.foia.af.mil/shared/media/document/afd-091021-047.pdf).
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3589-b-29asuperfortressstandardaircraftcharacteristics-19april1950)
 - [Wikipedia on B29](https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress)
 - [Wikipedia on Silverplate/Saddletree](https://en.wikipedia.org/wiki/Silverplate)
