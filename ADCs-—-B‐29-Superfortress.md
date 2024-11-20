@@ -103,6 +103,9 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 - The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. They are actually two 640 gal tanks (Howett). Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645) and 
 [81074b4](https://github.com/alanwatsonforster/apxo/commit/81074b4dc832c072a6a1c2d7110e5f6203f4b3b6).
 
+## Radar
+
+In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) shown by Crowther, the scale is about 5 miles between rings terrain can be seen to about 45 miles.
 
 ## Silverplate and Saddletree
 
