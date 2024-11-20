@@ -128,7 +128,7 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) with the A
 - RWR A seems about right. The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29. Added in [d7040ae](https://github.com/alanwatsonforster/apxo/commit/d7040ae9834e3540133b6b4af426e61abd1c0f0c).
 
 
-## Silverplate
+## SILVERPLATE
 
 - Possible bombs:
   - [Mark 3 Fat Man](https://en.wikipedia.org/wiki/Fat_Man): 10,000 lb; from 1945; 120 produced.
@@ -145,7 +145,7 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) with the A
 
 - Armor and flight performance. The Silverplate aircraft had the four turrets and much armor removed. I have reduced the vulnerability to +1. To account for the improved performance, I have increased the configuration limits by 10 (i.e., equivalent to removing 10,000 lb), which will typically allow the aircraft to be 1/2 before dropping rather than DT. Added in [2717e79](https://github.com/alanwatsonforster/apxo/commit/2717e79a3cf7151b6185c50af6a32e8015844e31) and [378316b](https://github.com/alanwatsonforster/apxo/commit/378316b24102fcdfc64a5ac4a1d14e48fbd3fac7).
 
-## Saddletree
+## SADDLETREE and RURALIST
 
 According to Little (ch. XI), in 1948 and 1949, about 120 B-29s were modified to SADDLETREE standard. Of these, about half had IFR (RURALIST) and winterized electronics. SADDLETREE aircraft were stripped of the turrets and most armor and fitted for atomic bombs. RURALIST aircraft had a single large tank installed the bomb bay and probe refueling equipment.
 
@@ -184,9 +184,7 @@ In the SAC, the combat weight is the weight over the target after dropping bombs
 - Max bombs mission: expend 23,100 lb of fuel to target, drop 20,000 lb of bombs, expend 13,400 lb returning, have 3700 lb reserve. Load before dropping bombs is 37,100 lb. Load after is 17,100 lb.
 - Ferry: about 5,000 lb of fuel
 
-Note that the load before and after dropping bombs changes only by about 5,000 lb.
-
-I propose that the scenario determine the load options, either explicitly or implicitly by giving a load-equivalent for the return fuel and we arrange the limits such that:
+Note that the load before and after dropping bombs changes only by about 5,000 lb. I propose that the scenario determine the load options, either explicitly or implicitly by giving a load-equivalent for the return fuel and we arrange the limits such that:
 
 - Return mission: DT = before dropping, 1/2 = after dropping, CL = before landing
 - One-way mission: 1/2 = before dropping, CL = after dropping
