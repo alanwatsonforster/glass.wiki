@@ -96,7 +96,16 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 ## Silverplate and Saddletree
 
-- It seems Silverplate was for Mark 4 and 6 bombs, as the Mark 5 was only available from 1952. Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93).
+- Possible bombs:
+  - [Mark 3 Fat Man](https://en.wikipedia.org/wiki/Fat_Man): 10,000 lb; from 1945; 120 produced.
+  - [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb): 11,000 lb; from 1949; 500 produced.
+  - [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb): 3,000 lb; from 1952; 140 produced.
+  - [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb): 8,000 lb; from 1951; 1100 produced.
+  - [Mark 8](https://en.wikipedia.org/wiki/Mark_8_nuclear_bomb): 3,000 lb; from 1952; 40 produced.
+
+- The last Silverplate B-29s served as nuclear bombers until November 1951 (Wikipedia on Silverplate). They carried the Mark 3,  Mark 4, and Mark 6 bombs (Wikipedia on B-29). Added in [fc0046](https://github.com/alanwatsonforster/apxo/commit/fc0046fd927df930ad85cc07f1a1a45256c1dc93).
+
+- 
 
 - The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645).
 
@@ -113,6 +122,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 
 # Operational History
+
 
 # Bibliography
 
