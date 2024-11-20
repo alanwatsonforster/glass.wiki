@@ -122,8 +122,8 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - Crew. Pilot, Copilot, Flight Engineer, Navigator, Bombardier, Weaponeer, Radio Operator, Radar Operator, Countermeasures Operator, and Tail Gunner (Howlett). Added in [46f9e00](https://github.com/alanwatsonforster/apxo/commit/46f9e00ecc3e8616cd611bdbc99184d1db9913d1).
 
-- Armor and flight performance. The Silverplate aircraft had the four turrets and much armor removed. I have reduced the vulnerability to +1. To account for the improved performance, I have increased the configuration limits by 10 (i.e., equivalent to removing 10,000 lb), which will typically allow the aircraft to be 1/2 before dropping rather than DT. Added in [2717e79](https://github.com/alanwatsonforster/apxo/commit/2717e79a3cf7151b6185c50af6a32e8015844e31).
- ·
+- Armor and flight performance. The Silverplate aircraft had the four turrets and much armor removed. I have reduced the vulnerability to +1. To account for the improved performance, I have increased the configuration limits by 10 (i.e., equivalent to removing 10,000 lb), which will typically allow the aircraft to be 1/2 before dropping rather than DT. Added in [2717e79](https://github.com/alanwatsonforster/apxo/commit/2717e79a3cf7151b6185c50af6a32e8015844e31) and [378316b](https://github.com/alanwatsonforster/apxo/commit/378316b24102fcdfc64a5ac4a1d14e48fbd3fac7).
+
 - Radar, RWR, AJM.
 
 ## Radar
