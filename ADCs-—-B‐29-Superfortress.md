@@ -111,11 +111,11 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - Guns.
 
-- Crew.
+- Crew. Pilot, Copilot, Flight Engineer, Navigator, Bombardier, Weaponeer, Radio Operator, Radar Operator, Countermeasures Operator, and Tail Gunner (Howlett). Added in [46f9e00](https://github.com/alanwatsonforster/apxo/commit/46f9e00ecc3e8616cd611bdbc99184d1db9913d1).
 
 - Armor and flight performance.
  ·
-- Radar
+- Radar, RWR, AJM.
 
 ## Radar
 
