@@ -36,16 +36,6 @@ According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000
 
 The MTO is 173,000. Without any payload and with maximum fuel, the TO weight of the aircraft is about 163,000 lb. Thus, if more than 10,000 lb of stores are carried, the internal fuel must be reduced by the 50 points for every 1000 lb of excess. Added in [af01714](https://github.com/alanwatsonforster/apxo/commit/af017141e973f6f81721710dfb3cdb766dd09ea9).
 
-## Nuclear Weapons
-
-The B-50 used:
-
-- [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb) weight 11,000
-- [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
-- [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
-
-Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f27606b57c35d01f5da5faececc75eb98).
-
 ## 700 gal FT
 
 The wing stations can carry a 700 gal (actually 692 gal) FT (SAC, Goebel). Added in [056a26f](https://github.com/alanwatsonforster/apxo/commit/056a26fdc54c2712ca58562322ecc83a992eb7b3).
@@ -79,12 +69,25 @@ The SAC say there were thirteen guns. Added in [3d36626](https://github.com/alan
 
 Updated crew from Wikipedia in [cf53b2b](https://github.com/alanwatsonforster/apxo/commit/cf53b2b39998156ffa86ac6880cf56403cdadb60).
 
+## SADDLETREE and RURALIST
+
+The B-50 used:
+
+- [Mark 4](https://en.wikipedia.org/wiki/Mark_4_nuclear_bomb) weight 11,000
+- [Mark 5](https://en.wikipedia.org/wiki/Mark_5_nuclear_bomb) weight 3,000
+- [Mark 6](https://en.wikipedia.org/wiki/Mark_6_nuclear_bomb) weight 8,000
+
+Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f27606b57c35d01f5da5faececc75eb98).
+
+In 1949, about 72 B-50A had been modified in the SADDLETREE (nuclear weapons added and turrets and armor removed) and RURALIST (ATA refueling and winterization).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
 
 # Bibliography
 
+- [Little, “Air Force Participation in the Atomic Energy Program, 1943-1953”, Volume II, Part 2](https://web.archive.org/web/20160304113736/http://www.foia.af.mil/shared/media/document/afd-091021-047.pdf).
 - [Goebel](https://www.airvectors.net/avb29_2.html)
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
