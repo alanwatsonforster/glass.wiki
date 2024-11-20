@@ -143,6 +143,8 @@ According to Little (ch. XI), in 1948 and 1949, about 120 B-29s were modified to
 
 I would suggest SADDLETREE is basically SILVERPLATE plus a possible IFR capability.
 
+Added in [a26035](https://github.com/alanwatsonforster/apxo/commit/a260350fa32e66095e83e3fa885b9abbfabd9770).
+
 # Operational History
 
 
