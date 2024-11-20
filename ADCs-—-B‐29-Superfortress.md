@@ -12,7 +12,9 @@
   
 - [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
 
-# Creation of ADC
+# Changes
+
+## In TSOH
 
 The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight rules:
 
@@ -25,6 +27,8 @@ The B-29 is presented scenario K-4 of TSOH as an aircraft with special flight ru
  - Size = -2
  - Ceiling = 40
  - Defensive guns with to-hit rolls of 2/1/1, modified by -1 if firing in the 60- arc, target size, and -1 for each additional bomber attacking. Attack rating = 2. Unlimited ammunition. Defensive guns can fire twice per turn, but only once offensively.
+
+## Flight Characteristuics
 
 I have created an ADC to allow it to be used with normal flight rules. It gives very similar performance, except that when climbing one FP is used as a VFP rather than a HFP.
 
@@ -114,7 +118,7 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 - Crew. Pilot, Copilot, Flight Engineer, Navigator, Bombardier, Weaponeer, Radio Operator, Radar Operator, Countermeasures Operator, and Tail Gunner (Howlett). Added in [46f9e00](https://github.com/alanwatsonforster/apxo/commit/46f9e00ecc3e8616cd611bdbc99184d1db9913d1).
 
-- Armor and flight performance.
+- Armor and flight performance. The Silverplate aircraft had the four turrets and much armor removed. I have reduced the vulnerability to +1. To account for the improved performance, I have increased the configuration limits by 10 (i.e., equivalent to removing 10,000 lb), which will typically allow the aircraft to be 1/2 before dropping rather than DT. Added in [2717e79](https://github.com/alanwatsonforster/apxo/commit/2717e79a3cf7151b6185c50af6a32e8015844e31).
  ·
 - Radar, RWR, AJM.
 
