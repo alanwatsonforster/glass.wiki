@@ -14,4 +14,5 @@ ADC from TSOH.
 
 ## Bibliography
 
+- [Goebel](http://www.airvectors.net/avb52.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress)
