@@ -8,10 +8,9 @@ ADC from TSOH
 
 ## B-57B (Early)
 
-- [ADC for early B-57B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B-early.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B%20(Early).json)
 
-The ADC for the B-57 is from TSOH.
-
+The is an early B-57B with eight .50 cal instead of four 20 mm M24.
 
 ## B-57G
 
