@@ -10,7 +10,11 @@ ADC from TSOH.
 
 ## Radar
 
-Goebel states that the Tu-16A radar is "PRS-1AG Argo" and the tail radar is "Bee Hind".
+The Tu-16A radar is "PRS-1AG Argo" and the tail radar is "Bee Hind" (Goebel).
+
+## Guns
+
+The guns are NR-23. An additional one is mounted firing forwards.
 
 
 # Bibliography
