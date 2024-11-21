@@ -32,8 +32,7 @@ ADC from TSOH.
 
 ## RWR
 
-Goebel states that the B-57B has an AN/APS-54 RWR instead of the tail warning radar.
-
+Goebel states that the B-57B initially an AN/APS-54 RWR instead of the tail-warning radar, but later was fitted with the AN/APS-54 tail-warning radar.
 
 # Operational History
 
