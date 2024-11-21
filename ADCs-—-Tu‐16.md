@@ -6,6 +6,20 @@
 
 ADC from TSOH.
 
+## Tu-16KS (Badger-B)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Tu-16KS.json)
+
+ADC from TSOH
+
+## Tu-16K (Badger-G)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Tu-16K.json)
+
+ADC from TSOH.
+
+This actually represents several -K subversions.
+
 # Notes and Changes
 
 ## Radar
