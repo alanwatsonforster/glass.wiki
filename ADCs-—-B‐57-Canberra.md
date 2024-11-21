@@ -41,4 +41,5 @@ Introduced in August 1953.
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avcanbra_3.html)
+- Knaacke, Encyclopedia of U.S. Air Force Aircraft and Missile Systems, Volume II
 - [Wikipedia](https://en.wikipedia.org/wiki/Martin_B-57_Canberra)
