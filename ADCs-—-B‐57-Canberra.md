@@ -1,13 +1,16 @@
-# B-57
+# Versions and Variants
 
 ## B-57B
 
-- [ADC for early B-57B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B-early.json)
 - [ADC for B-57B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B.json)
 
-The ADC for the B-57 is from TSOH.
+ADC from TSOH
 
-[Goebel](https://www.airvectors.net/avcanbra_3.html) states that the first 82 (of the total of 202) were equipped with eight .50 cal machine guns in the wings, with 300 rounds per gun, rather than four 20 mm M39 cannon and that these aircraft were not updated with the later cannon. In [aa50657](https://github.com/alanwatsonforster/apxo/commit/aa50657bca75cff56a782894343b6253c90a0883), I have added an ADC for the early B-57B. I've taken the gun characteristics from the [B-26K](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9026-Invader-and-A%E2%80%9026-Counter%E2%80%90Invader) (which also had eight .50 cals), and the ammunition capacity of 7.0 is from the early F-86s (which also had 300 rounds per gun). The air-to-air characteristics of the two sets of guns are identical (to hit rolls of 4/2/1 and air-to-air rating of 5), but the air-to-ground rating of the 20 mm is better (7* compared to 6**).
+## B-57B (Early)
+
+- [ADC for early B-57B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B-early.json)
+
+The ADC for the B-57 is from TSOH.
 
 
 ## B-57G
@@ -16,11 +19,18 @@ The ADC for the B-57 is from TSOH.
 
 ADC from TSOH.
 
-## Operational History
+# Notes and Changes
+
+## B-57B (Early)
+
+[Goebel](https://www.airvectors.net/avcanbra_3.html) states that the first 82 (of the total of 202) were equipped with eight .50 cal machine guns in the wings, with 300 rounds per gun, rather than four 20 mm M39 cannon and that these aircraft were not updated with the later cannon. In [aa50657](https://github.com/alanwatsonforster/apxo/commit/aa50657bca75cff56a782894343b6253c90a0883), I have added an ADC for the early B-57B. I've taken the gun characteristics from the [B-26K](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9026-Invader-and-A%E2%80%9026-Counter%E2%80%90Invader) (which also had eight .50 cals), and the ammunition capacity of 7.0 is from the early F-86s (which also had 300 rounds per gun). The air-to-air characteristics of the two sets of guns are identical (to hit rolls of 4/2/1 and air-to-air rating of 5), but the air-to-ground rating of the 20 mm is better (7* compared to 6**).
+
+
+# Operational History
 
 Introduced in August 1953.
 
-## Bibliography
+# Bibliography
 
 - [Goebel](https://www.airvectors.net/avcanbra_3.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Martin_B-57_Canberra)
