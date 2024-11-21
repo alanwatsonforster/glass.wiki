@@ -16,6 +16,9 @@ The Tu-16A radar is "PRS-1AG Argo" and the tail radar is "Bee Hind" (Goebel).
 
 The guns are NR-23. An additional one is mounted firing forwards.
 
+# Operational History
+
+Introduced in 1954.
 
 # Bibliography
 
