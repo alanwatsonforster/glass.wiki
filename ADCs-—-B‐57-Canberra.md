@@ -16,6 +16,10 @@ The ADC for the B-57 is from TSOH.
 
 ADC from TSOH.
 
+## Operational History
+
+Introduced in August 1953.
+
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/avcanbra_3.html)
