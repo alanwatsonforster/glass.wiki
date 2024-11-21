@@ -12,6 +12,12 @@ ADC from TSOH
 
 The is an early B-57B with eight .50 cal instead of four 20 mm M24.
 
+## B-57B (PAF)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57B%20(PAF).json)
+
+The is a B-57B variant in service with the PAF. It has a different radar and can carry FTs on the inner wing stations.
+
 ## B-57G
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-57G.json)
