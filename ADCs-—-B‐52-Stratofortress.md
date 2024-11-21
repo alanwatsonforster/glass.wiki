@@ -22,5 +22,5 @@ The tail guns are .50 cal M3 guns (Knaacke, p. 293).
 ## Bibliography
 
 - [Goebel](http://www.airvectors.net/avb52.html)
-- [Knaacke](Encyclopedia of U.S. Air Force Aircraft and Missile Systems, Volume II)
+- Knaacke, Encyclopedia of U.S. Air Force Aircraft and Missile Systems, Volume II
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress)
