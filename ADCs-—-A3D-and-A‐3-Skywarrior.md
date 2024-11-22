@@ -1,3 +1,5 @@
+# Versions and Variants
+
 ## A3D-2/A-3B
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A3D-2.json)/[ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-3B.json)
@@ -12,7 +14,9 @@ The SAC states that the tail guns are two 20 mm M3 each with 500 rounds. Added i
 
 ADC from TSOH, as a variant of the A-3.
 
-## Bibliography
+# Operational History
+
+# Bibliography
 
 - [Goebel](https://www.airvectors.net/avskywar.html)
 - SAC for A3D-2
