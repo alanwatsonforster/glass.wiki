@@ -16,6 +16,8 @@ ADC from TSOH, as a variant of the A-3.
 
 # Operational History
 
+Introduced March 1956.
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avskywar.html)
