@@ -1,5 +1,9 @@
 # Variants and Versions
 
+# Operational History
+
+Introduced in September 1950.
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avf89.html)
