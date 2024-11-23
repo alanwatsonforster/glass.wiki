@@ -19,6 +19,12 @@ ADC from TSOH.
 
 ADCs from TSOH.
 
+# Notes and Changes
+
+## AIM-4
+
+Need to specify which AIM-4 (and use GAR designations).
+
 # Operational History
 
 Introduced in September 1950.
