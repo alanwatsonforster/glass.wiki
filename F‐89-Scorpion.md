@@ -21,9 +21,12 @@ ADCs from TSOH.
 
 # Notes and Changes
 
-## AIM-4
+## Falcons
 
-Need to specify which AIM-4 (and use GAR designations).
+The F-89H Scorpion carried three Falcons and twenty-one FFARs in each wing-tip pod. The GAR-1 Falcon entered service on the F-89H in March 1956, but it was quickly replaced by the GAR-1D/-2/-2A (O’Connor, Maack p. 95).
+
+The main armament of the F-89J was a pair of MB-1 Genie rockets mounted under the wings. However, four infrared Falcons could be mounted on under-wing pylons inboard of the Genies. As mentioned above, the poor reliability of the GAR-2 when carried externally led to the development and deployment of the more robust GAR-2A, but continued problems led to these also being withdrawn and the interceptors relying only on the Genies.
+
 
 # Operational History
 
@@ -32,4 +35,6 @@ Introduced in September 1950.
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avf89.html)
+- Maack, Encyclopedia Of U.S. Air Force Aircraft And Missile Systems, Volume One
+- O'Connor, [Arming America's Interceptors](https://ausairpower.net/Falcon-Evolution.html), 
 - [Wikipedia](https://en.wikipedia.org/wiki/Northrop_F-89_Scorpion)
