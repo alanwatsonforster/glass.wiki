@@ -2,6 +2,52 @@
 
 See also the [A3D/A-3D](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-A3D-and-A%E2%80%903-Skywarrior) versions.
 
+## B-66B (Early)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-66B%20(Early).json)
+
+ADC from TSOH.
+
+Early version with tail guns.
+
+## B-66B (Late)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-66B%20(Late).json)
+
+ADC from TSOH
+
+Late version with ECM tail and IR jammer.
+
+## RB-66C
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-66C.json)
+
+ADC from TSOH
+
+## EB-66C
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/EB-66C.json)
+
+Redesignation of RB-66C in 1965 (Goebel)
+
+# Notes and Changes
+
+## Crew
+
+Sources differ on the crew of the EW versions.
+
+## Tail Guns
+
+Early RB-66C had the tail gun (Goebel).
+
+## Additional Versions
+
+See Goebel:
+
+- RB-66B (photographic reconnaissance)
+- EB-66B and EB-66E (EW)
+- WB-66D (weather reconnaissance)
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avskywar.html#m6)
