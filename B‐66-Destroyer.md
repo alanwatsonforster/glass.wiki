@@ -4,6 +4,6 @@ See also the [A3D/A-3D](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-
 
 # Bibliography
 
-- (Goebel)[https://www.airvectors.net/avskywar.html#m6]
-- (Wikipedia)[https://en.wikipedia.org/wiki/Douglas_B-66_Destroyer]
+- [Goebel](https://www.airvectors.net/avskywar.html#m6)
+- [Wikipedia](https://en.wikipedia.org/wiki/Douglas_B-66_Destroyer)
 
