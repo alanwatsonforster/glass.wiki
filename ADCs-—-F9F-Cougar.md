@@ -24,6 +24,11 @@ ADC from TSOH.
 
 ADC from TSOH.
 
+## Other Versions
+
+- F9F-8B tactical nuclear bomber
+- F9F-8T/TF-9J trainer also used as fast FAC in Vietnam.
+
 # Notes and Changes
 
 ## Guns
