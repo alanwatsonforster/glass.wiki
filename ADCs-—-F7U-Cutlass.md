@@ -36,6 +36,14 @@ It is not clear if the tank is can be jettisoned in flight.
 
 Thompson relates that the F7U was equipped with a nuclear weapon (perhaps a Mark 12?) and LABS.
 
+## Issues
+
+- Confirm the gun is M3 or Mk 12
+- Does the -3 have APQ-51?
+- Can the pod be jettisoned?
+- Can the -3 somehow fire Sparrows with just the APG-30?
+- Extra fuel for the -3M.
+
 # Operational History
 
 Introduced in January 1953.
