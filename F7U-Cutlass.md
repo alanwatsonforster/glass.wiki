@@ -2,11 +2,21 @@
 
 ## F7U-3
 
+- ADC
+
+ADC from TSOH.
+
 ## F7U-3M
+
+- ADC
+
+ADC from TSOH.
+
+# Notes and Changes
 
 # Operational History
 
-Introduced in July 1951.
+Introduced in January 1953.
 
 # Bibliography
 
