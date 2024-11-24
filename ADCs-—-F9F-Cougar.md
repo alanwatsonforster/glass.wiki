@@ -33,7 +33,7 @@ ADC from TSOH.
 
 ## Guns
 
-TSOH states these are Mk. 12, but Wikipedia has them as M3.
+TSOH states these are Mk. 12, but they are elsewhere noted as M3 (SAC for -8B/-8T Wikipedia has them as M3. Changed to M3 in [6c85305](https://github.com/alanwatsonforster/apxo/commit/6c85305ca812ca8ceeb81827026fdf5ccd997736).
 
 # Operational History
 
