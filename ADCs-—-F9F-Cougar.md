@@ -40,4 +40,5 @@ TSOH states these are Mk. 12, but Wikipedia has them as M3.
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avf9f.html#m4)
+- SAC of F9F-6/-6P/-8/-8P/-8T/-8B
 - [Wikipedia](https://en.wikipedia.org/wiki/Grumman_F-9_Cougar)
