@@ -18,15 +18,20 @@ ADC from TSOH.
 
 ADC from TSOH.
 
-## F9F-8
+## F9F-8P
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-8P.json)
 
 ADC from TSOH.
 
+## F9F-8B
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-8B.json)
+
+ADC created by AWF largely based on SAC.
+
 ## Other Versions
 
-- F9F-8B tactical nuclear bomber
 - F9F-8T/TF-9J trainer also used as fast FAC in Vietnam.
 
 # Notes and Changes
