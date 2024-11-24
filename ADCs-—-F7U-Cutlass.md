@@ -32,6 +32,10 @@ I have added these characteristics in [0e3d237](https://github.com/alanwatsonfor
 
 It is not clear if the tank is can be jettisoned in flight.
 
+## Nuclear Weapons
+
+Thompson relates that the F7U was equipped with a nuclear weapon (perhaps a Mark 12?) and LABS.
+
 # Operational History
 
 Introduced in January 1953.
