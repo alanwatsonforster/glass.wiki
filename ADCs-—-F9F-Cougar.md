@@ -30,9 +30,14 @@ ADC from TSOH.
 
 ADC created by AWF largely based on SAC.
 
-## Other Versions
+## F9F-8T/TF-9J 
 
-- F9F-8T/TF-9J trainer also used as fast FAC in Vietnam.
+- [ADC for F9F-8T](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-8T.json)
+- [ADC for TF-9J](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/TF-9J.json)
+
+Trainer also used as fast FAC in Vietnam.
+
+ADC created by AWF largely based on SAC.
 
 # Notes and Changes
 
