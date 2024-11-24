@@ -27,7 +27,7 @@ Faster-firing electrically feed-boosted version of the M2. Rate of fire is 1150-
 
 Used by: [AD/A-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-AD-and-A%E2%80%901-Skyraider), [AT-33](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), [F-80](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9080-and-T%E2%80%9033-Shooting-Star), [F-84](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9084), [F-86](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%9086-Sabre), and B-57.
 
-- Chin, The Machine Gun, Volume III, pp. 322–334.
+- Chinn, The Machine Gun, Volume III, pp. 322–334.
 - [Wikipedia](https://en.wikipedia.org/wiki/M2_Browning#AN/M3,_GAU-21/A,_and_M3P)
 
 ## 20 mm M2/M3
@@ -36,10 +36,13 @@ US adaptions of British version of the Hispano-Suiza HS.404. The M1 was adapted 
 
 Do not confuse the 20 mm M2 cannon with the 0.50 cal M2 machine gun.
 
+Rate of fire 620 RPM for M2 and 720 RPM for M3.
+
 M2 used by: [B-29](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-B%E2%80%9029-Superfortress), AD/A-1, F3D, F9F Panther, F9F Cougar
 
 M3 used by: [AU-1](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), [F4U-5](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F4U-and-AU-Corsair), F7U, [A3D-2/A-3B](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-A3D-and-A%E2%80%903-Skywarrior), [F2H-1/2](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F2H-Banshee), F9F Panther, F9F Cougar
 
+- Chinn, "The Machine Gun", Volume 3, pp. 19, 25
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
 ## 20 mm Mk 16
