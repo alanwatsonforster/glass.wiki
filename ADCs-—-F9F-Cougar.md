@@ -49,6 +49,8 @@ The SACs stated that 760 rounds are carried (except for the -8T which has 260). 
 
 # Operational History
 
+Introduced in December 1952.
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avf9f.html#m4)
