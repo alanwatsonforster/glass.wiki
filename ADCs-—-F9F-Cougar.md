@@ -1,5 +1,29 @@
 # Versions and Variants
 
+# F9F-6
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-6.json)
+
+ADC from TSOH.
+
+# F9F-6P
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-6P.json)
+
+ADC from TSOH.
+
+# F9F-8
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-8.json)
+
+ADC from TSOH.
+
+# F9F-8
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F9F-8P.json)
+
+ADC from TSOH.
+
 # Notes and Changes
 
 ## Guns
