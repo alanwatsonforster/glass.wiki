@@ -2,13 +2,13 @@
 
 ## F7U-3
 
-- ADC
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F7U-3.json)
 
 ADC from TSOH.
 
 ## F7U-3M
 
-- ADC
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F7U-3M.json)
 
 ADC from TSOH.
 
