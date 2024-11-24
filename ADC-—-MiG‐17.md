@@ -4,6 +4,8 @@
 
 # Operational History
 
+Introduced in October 1952 (Wikipedia).
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avmig15.html)
