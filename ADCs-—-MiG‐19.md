@@ -22,7 +22,9 @@ ADC from TSOH. NATO reporting name is Farmer-E.
 
 ## To Do
 
-- Add Chinese F.6/F.6A/F.6B and PAF variant of F.6 with AIM-9s.
+- Add MiG-19S and MiG-19PML.
+- Add Chinese F.6/F.6A/F.6B.
+- Add PAF variant of F.6 with AIM-9s.
 
 # Operational History
 
