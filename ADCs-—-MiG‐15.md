@@ -20,4 +20,5 @@ ADC originally from TSOH.
 
 # Bibliography
 
+- [Goebel](https://www.airvectors.net/avmig15_1.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15)
