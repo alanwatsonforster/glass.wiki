@@ -1,16 +1,16 @@
 # Versions and Variants
 
-## MiG-17P
-
-- [ADC]()
-
-ADC created by AWF by removing the AB from the MiG-17PF. NATO reporting name is Fresco-B.
-
 ## MiG-17F
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-17F.json)
 
 ADC from TSOH with errata on guns. NATO reporting name is Fresco-C.
+
+## MiG-17P
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-17P.json)
+
+ADC created by AWF by removing the AB from the MiG-17PF. NATO reporting name is Fresco-B.
 
 ## MiG-17PF
 
