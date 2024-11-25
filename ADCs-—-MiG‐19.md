@@ -18,3 +18,12 @@ ADC from TSOH. NATO reporting name is Farmer-D.
 
 ADC from TSOH. NATO reporting name is Farmer-E.
 
+# Notes and Changes
+
+# Operational History
+
+# Bibliography
+
+- [Goebel](https://www.airvectors.net/avmig15_3.html)
+- [Wikipedia](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-19)
+
