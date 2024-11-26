@@ -14,6 +14,10 @@ ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it s
 
 # Notes and Changes
 
+## Radars
+
+The radar in the F is the SRD-5 and in the F-13 is the SRD-5M (High Fix).
+
 # Operational History
 
 Introduced in fall of 1959 (Goebel).
