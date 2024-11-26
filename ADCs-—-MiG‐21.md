@@ -22,7 +22,7 @@ ADC from the TSOH.
 
 ## Radars
 
-The radar in the F is the SRD-5 and in the F-13 is the SRD-5M “High Fix” (Goebel). Added in [eff29b0](https://github.com/alanwatsonforster/apxo/commit/eff29b0bc1b5aaadd23793e636a073ea8512d915).
+I have taken the radar names from the Wikipedia article on MiG-21 versions, which is derived from Gordon. Added in [750fd28](https://github.com/alanwatsonforster/apxo/commit/750fd2867100ac5945edb520e325bed56558157e).
 
 # Operational History
 
@@ -31,5 +31,7 @@ Introduced in fall of 1959 (Goebel).
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avmig21.html)
+- Gordon, Mikoyan MiG-21 (Famous Russian aircraft).
 - [Wikipedia on MiG-21](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21)
+- [Wikipedia on MiG-21 Variants](https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_variants)
 - [Wikipedia on RP-21 radar](https://en.wikipedia.org/wiki/RP-21_Sapfir)
