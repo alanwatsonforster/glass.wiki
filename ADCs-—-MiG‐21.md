@@ -18,7 +18,7 @@ ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it s
 
 ADC from the TSOH.
 
-## MiG-21FL
+## MiG-21FL (Fishbed-D)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21FL.json)
 
