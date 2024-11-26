@@ -31,4 +31,5 @@ Introduced in fall of 1959 (Goebel).
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avmig21.html)
-- [Wikipedia](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21)
+- [Wikipedia on MiG-21](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21)
+- [Wikipedia on RP-21 radar](https://en.wikipedia.org/wiki/RP-21_Sapfir)
