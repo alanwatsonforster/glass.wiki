@@ -1,5 +1,11 @@
 # Variants
 
+## MiG-21F (Fishbed-B)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F.json)
+
+ADC adapted by AWF from that of the F-13.
+
 ## MiG-21F-13
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
