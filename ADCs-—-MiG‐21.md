@@ -30,6 +30,10 @@ ADC from the TSOH.
 
 I have taken the radar names from the Wikipedia article on MiG-21 versions, which is derived from Gordon. Added in [750fd28](https://github.com/alanwatsonforster/apxo/commit/750fd2867100ac5945edb520e325bed56558157e).
 
+## Additional Versions and Variants
+
+The TSOH ADC for the MiG-21PF mentions and improved version. What does this correspond to?
+
 # Operational History
 
 Introduced in fall of 1959 (Goebel).
