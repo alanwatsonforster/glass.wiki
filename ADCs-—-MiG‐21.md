@@ -56,8 +56,6 @@ The Wikipedia article on variants states that the MF could not use AA-2C RHMs, b
 
 The TSOH ADC for the MiG-21PF mentions an improved version. What does this correspond to?
 
-The TSOH ADC for the MiG-21MF mentions an early Fished-J PFMA version with the RP-22 (Jaybird) radar, lower AB power, no internal gun, and provision for an external GP-9 gun pod. This might be the MiG-21S
-
 # Operational History
 
 Introduced in fall of 1959 (Goebel).
