@@ -6,7 +6,7 @@
 
 ADC adapted by AWF from that of the F-13.
 
-## MiG-21F-13
+## MiG-21F-13 (Fishbed-C)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
 
