@@ -28,7 +28,7 @@ ADC from the TSOH.
 
 ## Radars
 
-I have taken the radar names from the Wikipedia article on MiG-21 versions, which is derived from Gordon. Added in [750fd28](https://github.com/alanwatsonforster/apxo/commit/750fd2867100ac5945edb520e325bed56558157e).
+I have taken the radar names from the Wikipedia article on MiG-21 versions, which is derived from Gordon. Added in [750fd28](https://github.com/alanwatsonforster/apxo/commit/750fd2867100ac5945edb520e325bed56558157e) and [baa63c7](https://github.com/alanwatsonforster/apxo/commit/baa63c78114b2940d2e13d44342c74bba76f8f48).
 
 ## Additional Versions and Variants
 
