@@ -24,7 +24,7 @@ ADC from the TSOH.
 
 ADC from the TSOH.
 
-## MiG-21S (Fished-J)
+## MiG-21S (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
 
