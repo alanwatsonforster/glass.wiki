@@ -24,6 +24,18 @@ ADC from the TSOH.
 
 ADC from the TSOH.
 
+## MiG-21SM (Fishbed-J)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21SM.json)
+
+ADC from the TSOH. The original ADC describes this as an MF, but the MF is an export version of the SM without AA-2C capability.
+
+## MiG-21MF (Fishbed-J)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21MF.json)
+
+ADC adapted by AWF based on information in the Wikipedia article on MiG-21 variants, which is based on Gordon.
+
 # Notes and Changes
 
 ## Radars
