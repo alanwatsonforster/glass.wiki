@@ -12,6 +12,12 @@ ADC adapted by AWF from that of the F-13.
 
 ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it seems to be an F-13 as it only has one gun, has provision for the AA-2, and has the NATO reporting name Fishbed-C.
 
+## MiG-21PF (Fishbed-D)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PF.json)
+
+ADC from the TSOH.
+
 # Notes and Changes
 
 ## Radars
