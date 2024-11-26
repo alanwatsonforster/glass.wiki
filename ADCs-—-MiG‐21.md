@@ -1,41 +1,18 @@
-# MiG-21 (Fishbed)
+# Variants
 
-## MiG-21F (Fishbed-B)
+## MiG-21F-13
 
-This is based on the MiG-21F-13 ADC described below.
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
 
-Guns
-- The F has two NR-30 cannon, whereas the F-13 has only one. The rules for multiple guns are that they have the same hit probability as a single gun, but add one to the air-to-air damage rating for each additional gun. Thus, the F should have a damage rating of 4.
+ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it seems to be an F-13 as it only has one gun, has provision for the AA-2, and has the NATO reporting name Fishbed-C.
 
-Radar
-- SRD-5MN Baza-6 (High Fix). This has no search capability, so can only acquire targets in boresight mode.
+# Notes and Changes
 
-Technology
-- Goebel mentions a Sirena-D radar warning receiver, but in the TSOH ADC doesn't have this.
-- No bombing system, so manual.
+# Operational History
 
-Stores:
-- Centerline: 490L FT
-- Wing pylons 1 and 3: BB or RP
+Introduced in fall of 1959 (Goebel).
 
-- [Wikipedia](https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_variants#Initial_mass_production_–_generation_one_(1957–1961))
-- [Goebel](https://www.airvectors.net/avmig21_1.html#m2)
+# Bibliography
 
-## MiG-21F-13 *Fishbed-C*
-
-TSOH has an ADC for a MiG-21F. However, the aircraft it describes more closely corresponds to the MiG-21F-13 (one cannon, able to use AA-2, and with a NATO reporting name of Fishbed-C).
-
-Radar:
-- SRD-5ND (High Fix) radar. This has no search capability, so can only acquire targets in boresight mode.
-
-Stores:
-- Centerline: 490L FT
-- Wing pylons 1 and 3: BB or RP
-
-- [Wikipedia](https://en.wikipedia.org/wiki/List_of_Mikoyan-Gurevich_MiG-21_variants#Initial_mass_production_–_generation_one_(1957–1961))
-- [Goebel](https://www.airvectors.net/avmig21_1.html#m2)
-
-## MiG-21PF *Fishbed-D*
-
-TSOH has an ADC for a MiG-21PF, as a variant on the MiG-21F.
-
+- [Goebel](http://www.airvectors.net/avmig21.html)
+- [Wikipedia](https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21)
