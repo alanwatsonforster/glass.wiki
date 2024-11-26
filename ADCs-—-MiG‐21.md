@@ -18,6 +18,12 @@ ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it s
 
 ADC from the TSOH.
 
+## MiG-21FL
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21FL.json)
+
+ADC from the TSOH.
+
 # Notes and Changes
 
 ## Radars
