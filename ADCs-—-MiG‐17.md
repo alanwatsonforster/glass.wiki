@@ -26,10 +26,6 @@ ADC from TSOH.  NATO reporting name is Fresco-E.
 
 # Notes and Changes
 
-## To Do
-
-- Add Chinese versions.
-
 # Operational History
 
 Introduced in October 1952 (Wikipedia).
