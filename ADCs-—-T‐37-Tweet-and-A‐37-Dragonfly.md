@@ -18,7 +18,13 @@ ADC from TSOH.
 
 ADC from TSOH, as a variant of the AT-37.
 
-## Bibliography
+# Operation History
+
+T-37 introduced in 1957.
+
+AT-37 introduced in 1967.
+
+# Bibliography
 
 - [Goebel](https://www.airvectors.net/avtweet.html)
 - [Wikipedia on T-37](https://en.wikipedia.org/wiki/Cessna_T-37_Tweet)
