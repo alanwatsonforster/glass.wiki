@@ -33,7 +33,7 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
 - Year: 1964
 - Interceptor with the RP-22 radar, able to use the AA-2 IRMs and RHMs and AA-1 BRMs. No internal guns, but able to mount a GP-9 gun pod. Not exported.
-- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an "early MiG-21PFMA" with less AB power that the MF, a RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs; this seems to correspond to the MiG-21S.
+- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an "MiG-21PFMA" that is an early version of the "MiG-21MF" but with less AB power that the MF, a RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs; since the "MiG-21MF" seems to be a MiG-21SM, this "MiG-21PFMA" seems to be a MiG-21S.
 
 ## MiG-21M (Fishbed-J)
 
