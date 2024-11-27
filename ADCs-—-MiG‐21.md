@@ -30,6 +30,12 @@ ADC from the TSOH.
 
 ADC from TSOH. The TSOH ADC for the MiG-21MF describes an early Fishbed-J with less AB power, the same RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs. This seems to correspond to the MiG-21S, and I am treating it as such.
 
+## MiG-21M (Fishbed-J)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
+
+ADC from TSOH. The TSOH ADC for the MiG-21MF describes an export version of the S with a Spin Scan-B radar and internal GSh-21 gun. This would seem to be a MiG-21M.
+
 ## MiG-21SM (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21SM.json)
