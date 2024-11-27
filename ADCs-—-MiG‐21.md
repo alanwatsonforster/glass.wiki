@@ -39,7 +39,7 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
 - Year: 1968
-- Description: Export version of the MiG-21S with the RP-21MA radar instead of RP.22, an internal GSh-23L gun, and AA-2 IRMs.
+- Description: Export version of the MiG-21S with the RP-21MA radar instead of RP-22, an internal GSh-23L gun, and AA-2 IRMs.
 - ADC from TSOH. The TSOH ADC for the MiG-21MF describes an export version of the S with a Spin Scan-B radar and internal GSh-21 gun. This would seem to be a MiG-21M.
 
 ## MiG-21SM (Fishbed-J)
