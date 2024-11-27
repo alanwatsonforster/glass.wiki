@@ -88,7 +88,7 @@ The Wikipedia article on variants states that the MF could not use AA-2C RHMs, b
 
 ## Use of GP-9
 
-Müller states that the GP-9 was only used on the PFM, FL, and S.
+Müller states that the GP-9 was only used on the PFM, FL, and S. Removed from PF in [4e62484](https://github.com/alanwatsonforster/apxo/commit/4e624841cf6d4b5e1c6cfd8189370378c6a86d6f).
 
 ## Additional Versions and Variants
 
