@@ -47,14 +47,14 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21SM.json)
 - Year: 1969
 - Description: Upgrade of the MiG-21S with a new engine and internal GSh-21L cannon.
-- ADC from the TSOH. The original ADC describes this as an MF, but the MF is an export version of the SM without AA-2C capability.
+- ADC from the TSOH. The TSOH ADC labels this as an MF.
 
 ## MiG-21MF (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21MF.json)
 - Year: 1970
 - Description: Export version of the MiG-21SM with the same RP-22 radar and engine and the ability to use AA-2 and AA-8 IRMs.
-- ADC adapted by AWF based on information in the Wikipedia article on MiG-21 variants, which is based on Gordon.
+- ADC from TSOH. The TSOH ADC describes an "MiG-21MF export version" with Spin Scan-B radar, but this appears to be simply a MiG-21MF. It is further adapted based on information in the Wikipedia article on MiG-21 variants, which is based on Gordon.
 
 # Notes and Changes
 
