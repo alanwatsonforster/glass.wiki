@@ -11,7 +11,7 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
 - Year: 1960
-- Description: Upgraded F with provision for AA-2 IRMs, but only one NR-30 gun and still without seach radar.
+- Description: Upgraded F with provision for AA-2 IRMs, but only one NR-30 gun and still without search radar.
 - ADC from the TSOH. The TSOH ADC describes an "MiG-21F" with only one gun, primitive radar, and the ability to carry AA-2 IRMs; this seems to be a MiG-21F-13.
 
 ## MiG-21PF (Fishbed-D)
