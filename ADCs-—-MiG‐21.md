@@ -25,7 +25,7 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PFM.json)
 - Year: 1964
-- Description: Updated MiG-21PF with improved RP-21M radar, the capability to carry the GP-9 gun pod, and from 1966 the capability to cary the Kh-66 ASM.
+- Description: Updated MiG-21PF with blown flaps, improved RP-21M radar, the capability to carry the GP-9 gun pod, and from 1966 the capability to cary the Kh-66 ASM.
 - ADC from TSOH. In TSOH it is described as an "improved PFM".
 
 ## MiG-21FL (Fishbed-D)
