@@ -3,50 +3,58 @@
 ## MiG-21F (Fishbed-B)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F.json)
-
-ADC adapted by AWF from that of the F-13.
+- Year: 1959
+- Description: First production version. Day fighter with two NR-30 guns, but without search radar or missiles.
+- ADC adapted by AWF from that of the F-13.
 
 ## MiG-21F-13 (Fishbed-C)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
-
-ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it seems to be an F-13 as it only has one gun, has provision for the AA-2, and has the NATO reporting name Fishbed-C.
+- Year: 1960
+- Description: Upgraded F with provision for AA-2 IRMs, but only one NR-30 gun and still without seach radar.
+- ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it seems to be an F-13 as it only has one gun, has provision for the AA-2, and has the NATO reporting name Fishbed-C.
 
 ## MiG-21PF (Fishbed-D)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PF.json)
-
-ADC from the TSOH.
+- Year: 1961
+- Description: First all-weather intercepter with RP-21 radar and the ability to use AA-1 BRMs and AA-2 IRMs.
+- ADC from the TSOH.
 
 ## MiG-21FL (Fishbed-D)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21FL.json)
-
-ADC from the TSOH.
+- Year: 1965
+- Description: Export version of the MiG-21 with less powerful engine (from the MiG-21F/F-13, no AA-1, and a downgraded version of the RP21 designated R1L.
+- ADC from the TSOH.
 
 ## MiG-21S (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
-
-ADC from TSOH. The TSOH ADC for the MiG-21MF describes an early Fishbed-J with less AB power, the same RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs. This seems to correspond to the MiG-21S, and I am treating it as such.
+- Year: 1964
+- Interceptor with the RP-22 radar, able to use the AA-2 IRMs and RHMs and AA-1 BRMs. No internal guns, but able to mount a GP-9 gun pod. Not exported.
+- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an early Fishbed-J with less AB power, the same RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs. This seems to correspond to the MiG-21S, and I am treating it as such.
 
 ## MiG-21M (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
-
-ADC from TSOH. The TSOH ADC for the MiG-21MF describes an export version of the S with a Spin Scan-B radar and internal GSh-21 gun. This would seem to be a MiG-21M.
+- Year: 1968
+- Description: Export version of the MiG-21S with the RP-21MA radar instead of RP.22, an internal GSh-23L gun, and AA-2 IRMs.
+- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an export version of the S with a Spin Scan-B radar and internal GSh-21 gun. This would seem to be a MiG-21M.
 
 ## MiG-21SM (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21SM.json)
-
+- Year: 1969
+- Description: Upgrade of the MiG-21S with a new engine and internal GSh-21L cannon.
 ADC from the TSOH. The original ADC describes this as an MF, but the MF is an export version of the SM without AA-2C capability.
 
 ## MiG-21MF (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21MF.json)
-
-ADC adapted by AWF based on information in the Wikipedia article on MiG-21 variants, which is based on Gordon.
+- Year: 1970
+- Description: Export version of the MiG-21SM with the same RP-22 radar and engine and the ability to use AA-2 and AA-8 IRMs.
+- ADC adapted by AWF based on information in the Wikipedia article on MiG-21 variants, which is based on Gordon.
 
 # Notes and Changes
 
