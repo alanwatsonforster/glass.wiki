@@ -18,7 +18,7 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PF.json)
 - Year: 1961
-- Description: First all-weather intercepter with RP-21 radar and the ability to use AA-1 BRMs and AA-2 IRMs.
+- Description: First all-weather intercepter with RP-21 radar, more powerful engine, and the ability to use AA-1 BRMs and AA-2 IRMs.
 - ADC from the TSOH.
 
 ## MiG-21FL (Fishbed-D)
