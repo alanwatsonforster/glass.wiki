@@ -19,7 +19,14 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PF.json)
 - Year: 1961
 - Description: First all-weather intercepter with RP-21 radar, more powerful engine, and the ability to use AA-1 BRMs and AA-2 IRMs.
-- ADC from the TSOH.
+- ADC from TSOH.
+
+## MiG-21PFM (Fishbed-F)
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21PFM.json)
+- Year: 1964
+- Description: Updated MiG-21PF with improved RP-21M radar, the capability to carry the GP-9 gun pod, and from 1966 the capability to cary the Kh-66 ASM.
+- ADC from TSOH. In TSOH it is described as an "improved PFM".
 
 ## MiG-21FL (Fishbed-D)
 
