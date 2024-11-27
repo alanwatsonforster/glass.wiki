@@ -12,7 +12,7 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21F-13.json)
 - Year: 1960
 - Description: Upgraded F with provision for AA-2 IRMs, but only one NR-30 gun and still without seach radar.
-- ADC from the TSOH, where it is apparently mislabeled as a MiG-21F. However, it seems to be an F-13 as it only has one gun, has provision for the AA-2, and has the NATO reporting name Fishbed-C.
+- ADC from the TSOH. The TSOH ADC describes an "MiG-21F" with only one gun, primitive radar, and the ability to carry AA-2 IRMs; this seems to be a MiG-21F-13.
 
 ## MiG-21PF (Fishbed-D)
 
@@ -33,14 +33,14 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
 - Year: 1964
 - Interceptor with the RP-22 radar, able to use the AA-2 IRMs and RHMs and AA-1 BRMs. No internal guns, but able to mount a GP-9 gun pod. Not exported.
-- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an early Fishbed-J with less AB power, the same RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs. This seems to correspond to the MiG-21S, and I am treating it as such.
+- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an "early MiG-21PFMA" with less AB power that the MF, a RP-22 (Jaybird) radar, no gun but the ability to carry a GP-9 gunpack, and the ability to use AA-2 IRMs and RHMs; this seems to correspond to the MiG-21S.
 
 ## MiG-21M (Fishbed-J)
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21S.json)
 - Year: 1968
 - Description: Export version of the MiG-21S with the RP-21MA radar instead of RP-22, an internal GSh-23L gun, and AA-2 IRMs.
-- ADC from TSOH. The TSOH ADC for the MiG-21MF describes an export version of the S with a Spin Scan-B radar and internal GSh-21 gun. This would seem to be a MiG-21M.
+- ADC from TSOH. The TSOH ADC describes an "MiG-21PFMA export version" as a "MiG-21PFMA" with a Spin Scan-B radar and internal GSh-21 gun; since the "MiG-21PFMA" seems to be an "MiG-21S", this "MiG-21PFMA export version" seems to be a MiG-21M.
 
 ## MiG-21SM (Fishbed-J)
 
