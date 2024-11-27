@@ -96,10 +96,6 @@ The Wikipedia article on variants states that the MF could not use AA-2C RHMs, b
 
 Müller states that the GP-9 was only used on the PFM, FL, and S. Removed from PF in [4e62484](https://github.com/alanwatsonforster/apxo/commit/4e624841cf6d4b5e1c6cfd8189370378c6a86d6f).
 
-## Additional Versions and Variants
-
-The TSOH ADC for the MiG-21PF mentions an improved version. What does this correspond to?
-
 # Operational History
 
 Introduced in fall of 1959 (Goebel).
