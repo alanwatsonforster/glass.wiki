@@ -65,7 +65,7 @@ The TSOH ADCs from 1994 give versions which do not seem to correspond precisely 
 - TSOH F = F-13 (able to use AA-2 IRMs)
 - TSOH PF = PF
 - TSOH FL = FL
-- TSOH Improved PF = ?
+- TSOH Improved PF = PFM
 - TSOH PFMA = S
 - TSOH export FPMA = M
 - TSOH MF = SM
