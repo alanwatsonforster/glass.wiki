@@ -47,7 +47,7 @@
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-21SM.json)
 - Year: 1969
 - Description: Upgrade of the MiG-21S with a new engine and internal GSh-21L cannon.
-ADC from the TSOH. The original ADC describes this as an MF, but the MF is an export version of the SM without AA-2C capability.
+- ADC from the TSOH. The original ADC describes this as an MF, but the MF is an export version of the SM without AA-2C capability.
 
 ## MiG-21MF (Fishbed-J)
 
