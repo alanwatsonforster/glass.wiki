@@ -14,13 +14,15 @@ ADC from TSOH.
 
 ## F-100D
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D.json)
+- [ADC for F-100D](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D.json)
+- [ADC for F-100D (Late)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D.json)
 
-ADC from TSOH.
+ADC from TSOH. The late version is from 1968 and later and has RWR-A.
 
 ## F-100F
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100F.json)
+- [ADC for F-100F](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100F.json)
+- [ADC for F-100F (Wild Weasel](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100F.json)
 
 ADC from TSOH.
 
