@@ -15,7 +15,7 @@ ADC from TSOH.
 ## F-100D
 
 - [ADC for F-100D](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D.json)
-- [ADC for F-100D (Late)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D.json)
+- [ADC for F-100D (Late)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-100D%20(Late).json)
 
 ADC from TSOH. The late version is from 1968 and later and has RWR-A.
 
