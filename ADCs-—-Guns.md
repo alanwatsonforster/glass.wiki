@@ -66,13 +66,13 @@ M24 used by: B-36, B-47, B-66, F-89C.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Hispano-Suiza_HS.404#U.S._production)
 
-## Colt Mk 12
+## 20 mm Colt Mk 12
 
 Developed from the M24, using a lighter round for a higher rate of fire (1000 RPM) and muzzle velocity (1010 m/s).
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Colt_Mk_12_cannon)
 
-## M39 (T-160)
+## 20 mm M39 (T-160)
 
 Single-barreled revolver. 1500 RPM and 1030 m/s.
 
@@ -81,3 +81,7 @@ Initially designated T-160 and used on the GUNVAL F-86s.
 Used on: F-86H, F-100, F-101A and F-101C, F-5, and B-57B.
 
 - [Wikipedia](https://en.wikipedia.org/wiki/M39_cannon)
+
+Characteristics:
+- F-100A/C/D: Four with 200 RPG. Hit: 6/4/3. Ammo: 4.0. Damage: 5/7*.
+- F-100F: Two with ??? RPG. Hit: 5/3/2. Ammo: 4.0. Damage: 4/4*.
