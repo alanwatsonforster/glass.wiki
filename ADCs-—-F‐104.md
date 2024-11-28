@@ -16,12 +16,14 @@ ADC from TSOH
 ## F-104C
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-104C.json)
+- [ADC with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-104C%20(ATA%20Refueling).json)
 
 ADC from TSOH
 
 ## F-104D
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-104D.json)
+- [ADC with ATA refueling](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-104D%20(ATA%20Refueling).json)
 
 ADC from TSOH
 
