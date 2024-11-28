@@ -33,6 +33,27 @@ ADC from TSOH
 
 The F-104A/B only had the wing-tip stations (for IRMs and FTs) and wing stations (for FTs) (Goebel). The F-104C/D added the centerline station for a MDR or B28 nuclear weapon, but not FTs (Goebel).
 
+According to the 1968 operating manual:
+
+A and B can carry:
+- Wing-tip AIM-9B
+- Pylon tanks
+- Tip tanks
+
+The C can carry
+- M117A on fuselage or wing pylons
+- MA-2 rocker launchers on wing pylons
+- LAU-3/A rocket pods on wing pylons
+- M117A, M116-A2, BLU-1/B, BLU-27/B (finned or unfinned) on wing pylons
+- AIM-9B on fuselage launcher
+
+The D can carry:
+- LAU-3/A, MA-2 rocket launchers, M-117 bombs, M116-A2 napalm bombs, Mk-83 bomb, LAU-10/A rocket pod, BLU-1/B, BLU-27/B (finned or unfinned), BLU-32/B on wing pylon
+
+I'm not sure what the MA-2 is; it might be a practice rocket launcher.
+
+Added in [eb36604](https://github.com/alanwatsonforster/apxo/commit/eb366042b07f1a089683c2f4cf881ecd37bf7520).
+
 # Operational History
 
 Introduced in February 1958.
@@ -40,5 +61,6 @@ Introduced in February 1958.
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avf104.html)
+- USAF, Operating Manual, 1968.
 - [Wikipedia on F-104](https://en.wikipedia.org/wiki/Lockheed_F-104_Starfighter)
 - [Wikipedia on F-104 variants](https://en.wikipedia.org/wiki/List_of_Lockheed_F-104_Starfighter_variants)
