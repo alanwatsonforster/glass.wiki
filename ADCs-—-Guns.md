@@ -83,5 +83,13 @@ Used on: F-86H, F-100, F-101A and F-101C, F-5, and B-57B.
 - [Wikipedia](https://en.wikipedia.org/wiki/M39_cannon)
 
 Characteristics:
-- F-100A/C/D: Four with 200 RPG. Hit: 6/4/3. Ammo: 4.0. Damage: 5/7*.
-- F-100F: Two with ??? RPG. Hit: 5/3/2. Ammo: 4.0. Damage: 4/4*.
+- F-100A/C/D: Four with 200 rounds per gun. Hit: 6/4/3. Ammo: 4.0. Damage: 5/7*.
+- F-100F: Two with ??? rounds per gun. Hit: 5/3/2. Ammo: 4.0. Damage: 4/4*.
+
+## 20 mm M61A1
+
+Six-barreled rotary. 6000 RPM and 1050 m/s.
+
+Used on:
+
+- [F-104](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%90104): 725 rounds. Hit: 7/5/3. Ammo: 3.5. Damage: 6/8*.
