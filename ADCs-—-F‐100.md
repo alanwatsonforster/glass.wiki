@@ -39,6 +39,10 @@ The Wild Weasel ADCs need specifications of the ECM pods.
 
 Did the original F-100F also get RWR-A in 1968?
 
+## Ranging Radar
+
+The ranging radar is the APG-30 (Wikipedia). Added in [b8ab6a3](https://github.com/alanwatsonforster/apxo/commit/b8ab6a36ea45fb13727fba54fa48a7f61633c036).
+
 # Operational History
 
 Introduced in September 1954 (Wikipedia).
@@ -46,4 +50,5 @@ Introduced in September 1954 (Wikipedia).
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avf100.html)
-- [Wikipedia](https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre)
+- [Wikipedia on F-100](https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre)
+- [Wikipedia on APG-30](https://en.wikipedia.org/wiki/List_of_radars#AN/APG_Series)
