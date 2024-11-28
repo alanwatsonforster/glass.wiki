@@ -29,6 +29,10 @@ ADC from TSOH
 
 # Notes and Changes
 
+## Stations and Loads
+
+The F-104A/B only had the wing-tip stations (for IRMs and FTs) and wing stations (for FTs) (Goebel). The F-104C/D added the centerline station for a MDR or B28 nuclear weapon, but not FTs (Goebel).
+
 # Operational History
 
 Introduced in February 1958.
