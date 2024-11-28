@@ -4,6 +4,8 @@
 
 # Operational History
 
+Introduced in February 1958.
+
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avf104.html)
