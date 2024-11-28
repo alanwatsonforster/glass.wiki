@@ -90,6 +90,8 @@ Characteristics:
 
 Six-barreled rotary. 6000 RPM and 1050 m/s.
 
+F-104 flight manual says 4000 RPM.
+
 Used on:
 
 - [F-104](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-F%E2%80%90104): 725 rounds. Hit: 7/5/3. Ammo: 3.5. Damage: 6/8*.
