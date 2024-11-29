@@ -2,15 +2,15 @@
 
 ## J-5/F-5
 
-- [ADC for J-5 (domestic version)]()
-- [ADC for F-5 (export version)]()
+- [ADC for J-5 (domestic version)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20J-5.json)
+- [ADC for F-5 (export version)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20F-5.json)
 
 Licensed version of [MiG-17F](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-MiG%E2%80%9017)
 
 ## J-5A/F-5A
 
-- [ADC for J-5A (domestic version)]()
-- [ADC for F-5A (export version)]()
+- [ADC for J-5A (domestic version)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20J-5A.json)
+- [ADC for F-5A (export version)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20F-5A.json)
 
 Licensed version of [MiG-17PF](https://github.com/alanwatsonforster/apxo/wiki/ADCs-—-MiG%E2%80%9017)
 
