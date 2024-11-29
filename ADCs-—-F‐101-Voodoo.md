@@ -10,6 +10,8 @@
 
 # Operational History
 
+Introduced May 1957 (Wikipedia).
+
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/avf101.html)
