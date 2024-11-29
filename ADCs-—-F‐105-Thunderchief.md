@@ -30,6 +30,10 @@ ADCs from TSOH
 
 # Notes and Changes
 
+## Radar
+
+The B has an APG-31 ranging radar (Goebel). Added in [8452424](https://github.com/alanwatsonforster/apxo/commit/84524246a5fc90dd9e8c1b4b9bc4185b96caca73).
+
 # Operational History
 
 Introduced in May 1958.
