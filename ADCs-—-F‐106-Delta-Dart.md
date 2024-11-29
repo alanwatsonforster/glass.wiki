@@ -13,6 +13,10 @@ ADCs from TSOH.
 
 Missiles from O'Connor.
 
+## Gun
+
+According to the page at the Delta Dar association, the gun was only fired at 4500 RPM. Perhaps reduce the damage rating?
+
 # Operational History
 
 Introduced in June 1959 (Wikipedia).
@@ -21,4 +25,5 @@ Introduced in June 1959 (Wikipedia).
 
 - [Goebel](http://www.airvectors.net/avf102.html)
 - O'Connor, “[Arming America's Interceptors](https://ausairpower.net/Falcon-Evolution.html)”
+- [Delta Dart Association Page on Project SIX SHOOTER](https://f-106deltadart.com/weapons_20mm_cannon.htm)
 - [Wikipedia](https://en.wikipedia.org/wiki/Convair_F-106_Delta_Dart)
