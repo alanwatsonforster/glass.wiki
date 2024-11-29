@@ -11,6 +11,8 @@ Licensed version of [MiG-17F](https://github.com/alanwatsonforster/apxo/wiki/ADC
 
 # Operational History
 
+Introduced in 1957 (Wikipedia).
+
 # Bibliography
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Shenyang_J-5)
