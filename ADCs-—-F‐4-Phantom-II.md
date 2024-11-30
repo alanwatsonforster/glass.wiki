@@ -54,7 +54,11 @@ ADC from the TSOH ADC for the F-4E/J.
 
 ADC from the TSOH ADC for the F-4E/J.
 
-## Bibliography
+# Operational History
+
+Introduced in December 1960.
+
+# Bibliography
 
 - [Goebel](http://airvectors.net/avf4.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II)
