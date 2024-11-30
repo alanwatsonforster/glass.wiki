@@ -1,7 +1,40 @@
 # Versions and Variants
 
+## J-6
+
+Similar to MiG-19S (Wikipedia).
+
+## J-6A/F-6A
+
+- [J-6A]
+- [J-6A (Guizhou) variant with PL-2 missiles]
+
+Similar to MiG-19PF (Wikipedia).
+
+## J-6B
+
+Similar to MiG-19PM (Wikipedia).
+
+## J-6C
+
+Day fighter with three 30 mm cannon (Wikipedia)
+
+## J-6D
+
+Advanced version of J-6A (Wikipedia)
+
+## JJ-6/FT-6
+
+Two seat trainer (Wikipedia).
+
+## JZ-6/FR-6
+
+Reconnaissance version (Wikipedia).
+
 # Notes and Changes
 
 # Operational History
 
 # Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Shenyang_J-6)
