@@ -20,6 +20,10 @@ ADC from TSOH. NATO reporting name is Farmer-E.
 
 # Notes and Changes
 
+## Radar
+
+Radar in PF and PM is RP-1 Izumrud (Scan Odd) (Goebel, Wikipedia). Added in [4f73dcf](https://github.com/alanwatsonforster/apxo/commit/4f73dcfc42645ed33a15bffe35cb048e1754b6cb).
+
 # Operational History
 
 # Bibliography
