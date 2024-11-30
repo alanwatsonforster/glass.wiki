@@ -62,4 +62,5 @@ Introduced in December 1960.
 
 - [Goebel](http://airvectors.net/avf4.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II)
+- [Wikipedia on F-4 variants](https://en.wikipedia.org/wiki/List_of_McDonnell_Douglas_F-4_Phantom_II_variants)
 
