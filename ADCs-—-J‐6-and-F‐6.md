@@ -1,6 +1,6 @@
 # Versions and Variants
 
-## J-6
+## J-6/F-6
 
 Similar to MiG-19S (Wikipedia).
 
