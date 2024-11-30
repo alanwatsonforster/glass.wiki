@@ -26,6 +26,9 @@ Similar to MiG-19PM (Wikipedia).
 
 ## J-6C
 
+- [ADC for J-6C](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20J-6C.json)
+
+
 Day fighter with three 30 mm cannon (Wikipedia). Similar to J-6 but with brake parachute relocated to tail fin (Goebel).
 
 ## J-6D
