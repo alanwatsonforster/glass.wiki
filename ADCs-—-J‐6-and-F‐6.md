@@ -37,4 +37,5 @@ Reconnaissance version (Wikipedia).
 
 # Bibliography
 
+- [Goebel](https://www.airvectors.net/avmig15_3.html#m5)
 - [Wikipedia](https://en.wikipedia.org/wiki/Shenyang_J-6)
