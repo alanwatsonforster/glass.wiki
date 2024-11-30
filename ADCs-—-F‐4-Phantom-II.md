@@ -54,6 +54,12 @@ ADC from the TSOH ADC for the F-4E/J.
 
 ADC from the TSOH ADC for the F-4E/J.
 
+# Notes and Changes
+
+## Radar
+
+The radar in the RF-4B/C was initially APQ-99, later upgraded in the RF-4C to the APQ-168 (possibly) and AN/APQ-172 (Wikipedia). Changed in [98d392b](https://github.com/alanwatsonforster/apxo/commit/98d392ba4934514e84b7c0addaa660188a7c7ffa).
+
 # Operational History
 
 Introduced in December 1960.
@@ -62,5 +68,6 @@ Introduced in December 1960.
 
 - [Goebel](http://airvectors.net/avf4.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II)
+- [Wikipedia on APQ-99/168/172](https://en.wikipedia.org/wiki/AN/APQ-116)
 - [Wikipedia on F-4 variants](https://en.wikipedia.org/wiki/List_of_McDonnell_Douglas_F-4_Phantom_II_variants)
 
