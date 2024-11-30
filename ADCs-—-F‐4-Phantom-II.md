@@ -1,56 +1,59 @@
 # F-4 Phantom II
 
-## F-4B
+## F4H-1/F-4B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B.json)
-- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1966%20Upgrade).json)
-- [ADC with 1967 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1967%20Upgrade).json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1975%20Upgrade).json)
+- [F4H-1](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4H-1.json)
+- [F-4B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B.json)
+- [F-4B (1966 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1966%20Upgrade).json)
+- [F-4B (1967 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1967%20Upgrade).json)
+- [F-4B (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1971%20Upgrade).json)
+- [F-4B (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4B/C.
 
 ## RF-4B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B.json)
-- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1966%20Upgrade).json)
-- [ADC with 1967 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1967%20Upgrade).json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1975%20Upgrade).json)
+
+- [F4H-1P](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4H-1P.json)
+- [RF-4B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B.json)
+- [RF-4B (1966 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1966%20Upgrade).json)
+- [RF-4B (1967 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1967%20Upgrade).json)
+- [RF-4B (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1971%20Upgrade).json)
+- [RF-4B (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1975%20Upgrade).json)
 
 Given as a variant of the F-4B on the TSOH ADC for the F-4B/C.
 
 ## F-4C
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C.json)
-- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1966%20Upgrade).json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1975%20Upgrade).json)
+- [F-4C](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C.json)
+- [F-4C (1966 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1966%20Upgrade).json)
+- [F-4C (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1971%20Upgrade).json)
+- [F-4C (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4B/C.
 
 ## RF-4C
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C.json)
-- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1966%20Upgrade).json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1975%20Upgrade).json)
+- [RF-4C](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C.json)
+- [RF-4C (1966 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1966%20Upgrade).json)
+- [RF-4C (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1971%20Upgrade).json)
+- [RF-4C (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1975%20Upgrade).json)
 
 Given as a variant of the F-4C on the TSOH ADC for the F-4B/C.
 
 ## F-4E
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E.json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1975%20Upgrade).json)
+- [F-4E](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E.json)
+- [F-4E (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1971%20Upgrade).json)
+- [F-4E (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4E/J.
 
 ## F-4J
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J.json)
-- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1971%20Upgrade).json)
-- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1975%20Upgrade).json)
+- [F-4J](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J.json)
+- [F-4J (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1971%20Upgrade).json)
+- [F-4J (1975 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4E/J.
 
