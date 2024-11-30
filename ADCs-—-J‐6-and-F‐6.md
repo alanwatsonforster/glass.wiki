@@ -12,7 +12,7 @@ Similar to MiG-19S (Wikipedia).
 
 ## J-6A/F-6A
 
-- [J-6A]
+- [J-6A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20J-6A.json)
 - [J-6A (Guizhou) variant with PL-2 missiles]
 
 Similar to MiG-19PF (Wikipedia).
