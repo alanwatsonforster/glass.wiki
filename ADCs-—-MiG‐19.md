@@ -1,8 +1,8 @@
 # Versions and Variants
 
-## MiG-19SF
+## MiG-19S
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19SF.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19S.json)
 
 ADC from TSOH. NATO reporting name is Farmer-C.
 
