@@ -2,6 +2,12 @@
 
 ## J-6/F-6
 
+- [ADC for J-6](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20J-6.json)
+- [ADC for F-6](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20F-6.json)
+- [ADC for F-6 (PAF) variant with additional stations for AIM-9](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Shenyang%20F-6%20(PAF).json)
+
+ADCs original from TSOH.
+
 Similar to MiG-19S (Wikipedia).
 
 ## J-6A/F-6A
