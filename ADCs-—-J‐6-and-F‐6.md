@@ -17,7 +17,7 @@ Similar to MiG-19PM (Wikipedia).
 
 ## J-6C
 
-Day fighter with three 30 mm cannon (Wikipedia)
+Day fighter with three 30 mm cannon (Wikipedia). Similar to J-6 but with brake parachute relocated to tail fin (Goebel).
 
 ## J-6D
 
