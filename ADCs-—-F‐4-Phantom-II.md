@@ -2,41 +2,60 @@
 
 ## F-4B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4B.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B.json)
+- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1966%20Upgrade).json)
+- [ADC with 1967 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1967%20Upgrade).json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4B%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4B/C.
 
 ## RF-4B
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/RF-4B.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B.json)
+- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1966%20Upgrade).json)
+- [ADC with 1967 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1967%20Upgrade).json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4B%20(1975%20Upgrade).json)
 
 Given as a variant of the F-4B on the TSOH ADC for the F-4B/C.
 
 ## F-4C
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4C.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C.json)
+- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1966%20Upgrade).json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4C%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4B/C.
 
 ## RF-4C
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/RF-4C.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C.json)
+- [ADC with 1966 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1966%20Upgrade).json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-4C%20(1975%20Upgrade).json)
 
 Given as a variant of the F-4C on the TSOH ADC for the F-4B/C.
 
 ## F-4E
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4E.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E.json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4E%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4E/J.
 
 ## F-4J
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/aa50657bca75cff56a782894343b6253c90a0883/apxo/aircraftdata/F-4J.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J.json)
+- [ADC with 1971 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1971%20Upgrade).json)
+- [ADC with 1975 upgrade](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-4J%20(1975%20Upgrade).json)
 
 ADC from the TSOH ADC for the F-4E/J.
 
 ## Bibliography
 
+- [Goebel](http://airvectors.net/avf4.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II)
 
