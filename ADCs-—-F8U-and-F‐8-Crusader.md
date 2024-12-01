@@ -4,6 +4,8 @@
 
 # Operational History
 
+Introduced March 1957
+
 # Bibliography
 
 - [Goebel](http://airvectors.net/avcrus.html)
