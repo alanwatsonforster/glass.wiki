@@ -1,5 +1,46 @@
 # Versions and Variants
 
+## A-7A
+
+- [ADC for A7-A.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7A.json)
+
+ADC from TSOH.
+
+## A-7B
+
+- [ADC for A7-B.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7B.json)
+
+ADC from TSOH.
+
+## A-7C
+
+- [ADC for A7-C.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7C.json)
+
+ADC from TSOH.
+
+## A-7D
+
+- [ADC for A7-D.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7D.json)
+- [ADC for A7-D (1975 Upgrade) with maneuvering slats and laser spot tracker.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7D%20(1975%20Upgrade).json)
+- [ADC for A7-D (1981 Upgrade) with RWR-C.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7D%20(1981%20Upgrade).json)
+
+ADC from TSOH.
+
+## A-7E
+
+- [ADC for A7-E](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7E.json)
+- [ADC for A7-E (1980 Upgrade) with maneuvering slats.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7E%20(1980%20Upgrade).json)
+- [ADC for A7-E (1985 Upgrade) with RWR-C, DJM-C4, and AGM-88 ARM capability.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7E%20(1985%20Upgrade).json)
+
+ADC from TSOH.
+
+## A-7P
+
+- [ADC for A7-P.](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-7P.json)
+
+ADC from TSOH.
+
+
 # Notes and Changes
 
 # Operational History
