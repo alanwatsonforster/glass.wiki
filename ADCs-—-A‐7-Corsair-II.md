@@ -1,0 +1,10 @@
+# Versions and Variants
+
+# Notes and Changes
+
+# Operational History
+
+# Bibliography
+
+- [Goebel](http://www.airvectors.net/ava7.html)
+- [Wikipedia](https://en.wikipedia.org/wiki/LTV_A-7_Corsair_II)
