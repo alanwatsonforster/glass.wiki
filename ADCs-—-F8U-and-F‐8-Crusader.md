@@ -4,7 +4,7 @@
 
 # Operational History
 
-Introduced March 1957
+Introduced March 1957 (Wikipedia).
 
 # Bibliography
 
