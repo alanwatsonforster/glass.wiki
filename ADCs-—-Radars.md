@@ -2,7 +2,7 @@
 
 - RP-1 Izumrud (Scan Fix)
   - MiG-15P
-- RP-1 Izumrud (Scan Odd)
+- RP-1 Izumrud (Scan Odd) — might be later Izumrud model
   - MiG-17PF/PFU, MiG-19PF/PM
 - SRD-5MN Baza-6 (High Fix)
   - MiG-21F
