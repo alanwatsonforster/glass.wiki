@@ -1,5 +1,13 @@
 # Soviet Radars
 
+- MiG-15P and UTI MiG-15P
+  - TSOH ADC: P has "Scan Fix".
+  - Goebel: One bis fitted with RP-1 Izumrud, but "not fitted to any production MiG-15 fighters". Also fitted to three UTI trainers.
+  - Wikipedia: One bis fitted with RP-1 Izumrud, as prototype. Also fitted to a "small number" of UTI trainers (armed with single 12.7 mm UBK-E).
+
+
+- MiG
+
 - RP-1 Izumrud (Scan Fix)
   - MiG-15P
 - RP-1 Izumrud (Scan Odd) — might be later Izumrud model
