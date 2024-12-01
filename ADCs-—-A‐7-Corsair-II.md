@@ -4,6 +4,8 @@
 
 # Operational History
 
+Introduced in February 1967.
+
 # Bibliography
 
 - [Goebel](http://www.airvectors.net/ava7.html)
