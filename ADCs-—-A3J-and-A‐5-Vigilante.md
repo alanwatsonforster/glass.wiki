@@ -29,6 +29,22 @@ ADC from TSOH.
 
 I'd guess that the RA-5C didn't have ECM before 1965.
 
+## Fuel
+
+- A-5A SAC: 2215 gal internal, two or three 295 gal FT, and up to two 400 gal FT on external pylons
+- A5-B SAC: 2715 gal internal, two or three 295 gal FT, and  up to four 400 gal FT on external pylons.
+- RA-5 SAC: 2715 gal internal, three 295 gal FT, and up to four 400 gal FT on external pylons
+
+- A-5A internal fuel = 2215 * 6.5 / 20 = 720
+- A-5A fuel points = (2215 + 2 * 295) * 6.5 / 20 = 911
+- A-5B/RA-5C internal fuel = 882
+- A-5B fuel points = (2715 + 2 * 295) * 6.5 / 20 = 1074
+- A-5B/RA-5C fuel points = (2715 + 3 * 295) * 6.5 / 20 = 1170
+
+
+
+- A-5B: internal fuel increased by 460 gal (Wikipedia)
+
 # Operational History
 
 Introduced in June 1961.
