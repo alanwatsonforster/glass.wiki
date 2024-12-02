@@ -1,4 +1,4 @@
-# F-5 Freedom Fighter
+# Versions and Variants
 
 ## F-5A
 
@@ -18,6 +18,8 @@ Given as a variant on the TSOH ADC for the F-5A/C.
 
 ADC from TSOH.
 
+# Notes and Changes
+
 ## Leading-Edge Slats
 
 All ADCs are modified with leading-edge slats from an ADC supplied by Carl Smeaton.
@@ -28,7 +30,11 @@ Drendel (p. 39) describes the slats on the NF-5A.
 
 Drendel (pp. 44) describes the slats on the F-5E (or more precisely the F-5A-21 prototype that became the F-5E).
 
-## Bibliography
+# Operational History
+
+Introduced in April 1964 (Wikipedia)
+
+# Bibliography
 
 - [Drendel](), F-5 Illustrated
 - [Wikipedia](https://en.wikipedia.org/wiki/Northrop_F-5)
