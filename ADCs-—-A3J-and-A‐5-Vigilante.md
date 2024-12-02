@@ -55,4 +55,8 @@ Introduced in June 1961.
 # Bibliography
 
 - [Goebel](https://airvectors.net/ava5.html)
+- SAC for A3J-1
+- SAC for A-5A
+- CS for A-5B
+- SAC for RA-5C
 - [Wikipedia](https://en.wikipedia.org/wiki/North_American_A-5_Vigilante)
