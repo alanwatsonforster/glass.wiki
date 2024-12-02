@@ -21,11 +21,13 @@ ADC from TSOH.
 - [ADC for RA-5C (1967 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RA-5C%20(1967%20Upgrade).json)
 - [ADC for RA-5C (1971 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RA-5C%20(1971%20Upgrade).json)
 
-
 ADC from TSOH.
 
-
 # Notes and Changes
+
+## Initial ECM
+
+I'd guess that the RA-5C didn't have ECM before 1965.
 
 # Operational History
 
