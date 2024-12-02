@@ -48,6 +48,14 @@ These are in good agreement with the value of 1170 given in the TSOH ADC for A-5
 
 Changed to these values (A-5A = 720, A-5B/RA-5C = 880, 295 FT = 95) in [b48ba52](https://github.com/alanwatsonforster/apxo/commit/b48ba521502ba64d9b6507f202606e89d27de2aa).
 
+## Nuclear Bombs
+
+According to the SAC/CS documents:
+
+- A-5A: one [Mark 28](https://en.wikipedia.org/wiki/B28_nuclear_bomb), [Mark 27](https://en.wikipedia.org/wiki/Mark_27_nuclear_bomb), and [Mark 43](https://en.wikipedia.org/wiki/B43_nuclear_bomb) internally and two Mark 43 externally.
+- A-5B: one [Mark 28](https://en.wikipedia.org/wiki/B28_nuclear_bomb), [Mark 27](https://en.wikipedia.org/wiki/Mark_27_nuclear_bomb), and [Mark 43](https://en.wikipedia.org/wiki/B43_nuclear_bomb) internally and (presumably up to four) Mark 28 and 43 externally.
+- RA-5C: Same as A-5A.
+
 # Operational History
 
 Introduced in June 1961.
