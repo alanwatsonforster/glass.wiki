@@ -1,5 +1,29 @@
 # Versions and Variants
 
+## A-6A
+
+- [ADC for A-6A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-6A.json)
+- [ADC for A-6A (1965 Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-6A%20(1965%20Upgrade).json)
+
+ADC from TSOH.
+
+## A-6B
+
+- [ADC for A-6B](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-6B.json)
+
+ADC from TSOH.
+
+## A-6C
+
+No ADC.
+
+## A-6E
+
+- [ADC for A-6E](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-6E.json)
+- [ADC for A-6E (1978 TRAM Upgrade)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-6E%20(1978%20TRAM%20Upgrade).json).json)
+
+ADC from TSOH.
+
 # Notes and Changes
 
 ## Thrust
