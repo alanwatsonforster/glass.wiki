@@ -6,6 +6,12 @@
 
 # Notes and Changes
 
+## FTs
+
+The weapon bay could carry an auxiliary 585 gal FT (weight 3800, fuel 190), but they were rarely used (Goebel).
+
+Most common FT was 600 gal (Goebel)
+
 # Operational History
 
 Introduced July 1967.
