@@ -32,9 +32,9 @@ Implemented in [f144ee5](https://github.com/alanwatsonforster/apxo/commit/f144ee
 
 According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000 lb for the wing stations. Also, the bomb loads in the original ADC are awry. Fixed in [629e15e](https://github.com/alanwatsonforster/apxo/commit/629e15e63b26d98343d38dc14a601caa492a45c3).
 
-## MTO Limitation
+## Load Limit
 
-The MTO is 173,000. Without any payload and with maximum fuel, the TO weight of the aircraft is about 163,000 lb. Thus, if more than 10,000 lb of stores are carried, the internal fuel must be reduced by the 50 points for every 1000 lb of excess. Added in [af01714](https://github.com/alanwatsonforster/apxo/commit/af017141e973f6f81721710dfb3cdb766dd09ea9).
+According to the SAC, the B-50D can carry 10,000 plus internal FT plus wing FT = 33,000.
 
 ## 700 gal FT
 
@@ -54,6 +54,17 @@ I added similar flight rules to the B-29, but allowing it to dive up to two leve
 I removed LBR and HTD in [68952d3](https://github.com/alanwatsonforster/apxo/commit/68952d35afb7d63dd1dbb2805c1f853e588cee0e). If the B-26 doesn't have LBR, the B-50 should not. HTD is irrelevant as the maximum dive speed if 4.5.
 
 ## Internal Fuel
+
+B-50A SAC:
+  - Internal fuel 7195 gal = 43,200 lb = 2160 fuel points 
+  - Bomb bay tank 2193 gal = 14,000 lb = 660 fuel points
+  - Wing FTs each 692 gal = 5000 lb = 200 fuel points
+
+B-50D SAC:
+  - Internal fuel 8051 gal = 48,300 lb = 2400 fuel points 
+  - Bomb bay tank 2193 gal = 14,250 lb = 712 fuel points
+  - Wing FTs each 692 gal = 5000 lb = 225 fuel points
+
 
 The SAC gives the internal fuel capacity as 11,685 gal = 4000 fuel points. Changed in [62db538](https://github.com/alanwatsonforster/apxo/commit/62db5384535bac4459ea947439b52f737a63f4c2).
 
@@ -91,8 +102,6 @@ In 1949, about 72 B-50A had been modified in the SADDLETREE (nuclear weapons add
 ## Bomb Bay FT
 
 The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 730 fuel points).
-
-According to the SAC, the TO weight with full internal fuel is 163,519 lb and the MTO is only 173,000 lb. The two wing tanks would contribute about 9000 lb. There doesn't seem to be much use for this tank (or indeed the wing tanks on combat missions).
 
 ## Power
 
