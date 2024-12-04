@@ -129,7 +129,11 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) with the A
 
 ## Silverplate
 
-Little (ch. XI): 46 aircraft were modified to carry atomic bombs by the end of WWII. No more modifications for about a year after the end of the war. 4 of the 46 were lost and 18 had been placed in storage. 19 more modified in 1947. Code name Silverplate discontinues in May 1947 and replaced by Saddletree, which also encompassed B-36s and B-50s.
+Little (ch. XI): 
+- 46 aircraft were modified to carry atomic bombs by the end of WWII. No more modifications for about a year after the end of the war. 4 of the 46 were lost and 18 had been placed in storage. 19 more modified in 1947. 
+- Code name Silverplate discontinues in May 1947 and replaced by Saddletree, which also encompassed B-36s and B-50s.
+- Saddletree modifications included removing all guns except the tail guns.
+
 
 - Possible bombs:
   - [Mark 3 Fat Man](https://en.wikipedia.org/wiki/Fat_Man): 10,000 lb; from 1945; 120 produced.
