@@ -79,11 +79,15 @@ The SAC say there were thirteen guns. Added in [3d36626](https://github.com/alan
 
 Updated crew from Wikipedia in [cf53b2b](https://github.com/alanwatsonforster/apxo/commit/cf53b2b39998156ffa86ac6880cf56403cdadb60).
 
+pilot, copilot, engineer, radio/electronic countermeasures operator, left side gunner, right side gunner, top gunner, and tail gunner.
+
 ## Saddletree
 
 All B-50As converted to nuclear bombers under the Saddletree program (Maacke, Little). Modifications completed between May and December 1948. Apparently never served as a conventional bomber. Subsequent modifications with winterization completed for March 1949 (Maacke, Little). Includes large single tank in bomb bay.
 
-Many or all B-50Ds coverted to nuclear bombers under the Saddletree program (Maacke). Modifications completed between May and December 1948. Apparently never served as a conventional bomber. Subsequent modifications with winterization completed for March 1949 (Maacke, Little). Includes large single tank in bomb bay.
+Reading Maacke and Little, it seems that the B-50D did not have a similar program, but rather was dual purpose.
+
+## Bombs
 
 The B-50 used:
 
