@@ -28,7 +28,7 @@ About half of the SADDLETREE B-29As were fitted with air-to-air refueling and wi
   
 - [ADC for RB-29A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RB-29A.json)
 
-# Changes
+# Notes and Changes
 
 ## In TSOH
 
@@ -127,8 +127,9 @@ In the [radar maps](http://www.philcrowther.com/6thBG/6bgradar2.html) with the A
 
 - RWR A seems about right. The jammer is probably a BJM. The only other aircraft I can find with one is the B-52 with B3. Since this jammer probably depends on power and the B-52 probably has a lot more, let's give A2 to the B-29. Added in [d7040ae](https://github.com/alanwatsonforster/apxo/commit/d7040ae9834e3540133b6b4af426e61abd1c0f0c).
 
+## Silverplate
 
-## SILVERPLATE
+Little (ch. XI): 46 aircraft were modified to carry atomic bombs by the end of WWII. No more modifications for about a year after the end of the war. 4 of the 46 were lost and 18 had been placed in storage. 19 more modified in 1947. Code name Silverplate discontinues in May 1947 and replaced by Saddletree, which also encompassed B-36s and B-50s.
 
 - Possible bombs:
   - [Mark 3 Fat Man](https://en.wikipedia.org/wiki/Fat_Man): 10,000 lb; from 1945; 120 produced.
