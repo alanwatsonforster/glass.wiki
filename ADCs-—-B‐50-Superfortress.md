@@ -65,8 +65,7 @@ B-50D SAC:
   - Bomb bay tank 2193 gal = 14,250 lb = 712 fuel points
   - Wing FTs each 692 gal = 5000 lb = 225 fuel points
 
-
-The SAC gives the internal fuel capacity as 11,685 gal = 4000 fuel points. Changed in [62db538](https://github.com/alanwatsonforster/apxo/commit/62db5384535bac4459ea947439b52f737a63f4c2).
+Added in [286f098](https://github.com/alanwatsonforster/apxo/commit/286f098a744cd133dda7426bf76fdd5937b6c470).
 
 ## ATA Refueling
 
