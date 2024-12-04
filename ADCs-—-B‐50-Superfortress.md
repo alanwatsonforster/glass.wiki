@@ -16,7 +16,7 @@ In [71c4d5a](https://github.com/alanwatsonforster/apxo/commit/71c4d5a405bc68c2a5
 
 See the discussion on the B-29 page. We choose CL to represent the aircraft after a ferry mission (98,000 lb), 1/2 to represent the aircraft just after dropping its bombs (116,000 to 122,000 lb), and DT to represent the aircraft just before dropping its bombs (126,000 to 131,000 lb). Weight without fuel or bombs is 93,000 lb, so return missions have 23,000 to 29,000 lb of fuel after dropping bombs. The weights are taken from the SAC.
 
-We uniformly treat 1000 lb or bombs or 50 fuel points as 1 load point.
+We uniformly treat 1000 lb of bombs or fuel (50 fuel points) as 1 load point.
 
 We then have:
 
