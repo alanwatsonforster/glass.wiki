@@ -34,7 +34,7 @@ According to the SAC, the weight limits are 20,000 lb for the bomb bay and 4,000
 
 ## Load Limit
 
-According to the SAC, the B-50D can carry 10,000 plus internal FT plus wing FT = 33,000.
+According to the SAC, the B-50A/D can carry 10,000 plus internal FT plus wing FT = 33,000. Added in [d4dd431](https://github.com/alanwatsonforster/apxo/commit/d4dd431f4d700a099c3aed5b12e5a84298a6aeea).
 
 ## 700 gal FT
 
