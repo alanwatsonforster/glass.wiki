@@ -73,7 +73,9 @@ Updated crew from Wikipedia in [cf53b2b](https://github.com/alanwatsonforster/ap
 
 Little (ch. CXI):
 - First B-50s delivered in September 1947. I presume these were B-50As. 36 modified for nuclear weapons to replaced Silverplate B-29s in the 509th BG. Modifications completed between May and December 1948.
-- FModification of 72 B-50As and 23 B-50Bs planned to be completed before end of 1948.
+- Modification of 72 B-50As and 23 B-50Bs planned to be completed before end of 1948.
+- Ruralist air-to-air refueling planned for 36 B-50As and 23 B-50Bs before end of 1948. Includes large single tank in bomb bay.
+- Modifications completed for March 1949.
 
 The B-50 used:
 
