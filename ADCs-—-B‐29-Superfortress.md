@@ -133,6 +133,9 @@ Little (ch. XI):
 - 46 aircraft were modified to carry atomic bombs by the end of WWII. No more modifications for about a year after the end of the war. 4 of the 46 were lost and 18 had been placed in storage. 19 more modified in 1947. 
 - Code name Silverplate discontinues in May 1947 and replaced by Saddletree, which also encompassed B-36s and B-50s.
 - Saddletree modifications included removing all guns except the tail guns.
+- Further modification of 80 B-29s planned to be completed before end of 1948.
+- Ruralist air-to-air refueling planned for 36 B-29s before end of 1948. Includes large single tank in bomb bay.
+- Modifications completed for March 1949.
 
 
 - Possible bombs:
