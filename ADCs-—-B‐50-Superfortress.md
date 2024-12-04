@@ -69,7 +69,11 @@ The SAC say there were thirteen guns. Added in [3d36626](https://github.com/alan
 
 Updated crew from Wikipedia in [cf53b2b](https://github.com/alanwatsonforster/apxo/commit/cf53b2b39998156ffa86ac6880cf56403cdadb60).
 
-## SADDLETREE and RURALIST
+## Silverplate
+
+Little (ch. CXI):
+- First B-50s delivered in September 1947. I presume these were B-50As. 36 modified for nuclear weapons to replaced Silverplate B-29s in the 509th BG. Modifications completed between May and December 1948.
+- FModification of 72 B-50As and 23 B-50Bs planned to be completed before end of 1948.
 
 The B-50 used:
 
