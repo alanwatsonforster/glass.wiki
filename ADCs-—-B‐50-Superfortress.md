@@ -87,6 +87,7 @@ In service June 1948 (Wikipedia).
 
 # Bibliography
 
+- [Baughter](http://www.joebaugher.com/usaf_bombers/b50.html)
 - [Little, “Air Force Participation in the Atomic Energy Program, 1943-1953”, Volume II, Part 2](https://web.archive.org/web/20160304113736/http://www.foia.af.mil/shared/media/document/afd-091021-047.pdf).
 - [Goebel](https://www.airvectors.net/avb29_2.html)
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
