@@ -6,7 +6,7 @@
 
 ADC uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in the airpower.io files area.
 
-# Modifications
+# Notes and Modifications
 
 ## Turn Rate
 
@@ -81,6 +81,17 @@ Added in [26fa984](https://github.com/alanwatsonforster/apxo/commit/26fa984f2760
 
 In 1949, about 72 B-50A had been modified in the SADDLETREE (nuclear weapons added and turrets and armor removed) and RURALIST (ATA refueling and winterization).
 
+
+## Bomb Bay FT
+
+The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 730 fuel points).
+
+According to the SAC, the TO weight with full internal fuel is 163,519 lb and the MTO is only 173,000 lb. The two wing tanks would contribute about 9000 lb. There doesn't seem to be much use for this tank (or indeed the wing tanks on combat missions).
+
+## Power
+
+Knaacke says the B-50 had 56% more power. At 1/2, the power to weight ratio increased by 1.56*100/130 = 1.20. This is not dramatic.
+
 # Operational History
 
 In service June 1948 (Wikipedia).
@@ -92,15 +103,3 @@ In service June 1948 (Wikipedia).
 - [Goebel](https://www.airvectors.net/avb29_2.html)
 - [SAC](https://www.avialogs.com/aircraft-b/boeing/item/3652-2770b-50dsuperfortressstandardaircraftcharacteristics-11july1952)
 - [Wikipedia](https://en.wikipedia.org/wiki/Boeing_B-50_Superfortress)
-
-# Notes
-
-## Bomb Bay FT
-
-The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 730 fuel points).
-
-According to the SAC, the TO weight with full internal fuel is 163,519 lb and the MTO is only 173,000 lb. The two wing tanks would contribute about 9000 lb. There doesn't seem to be much use for this tank (or indeed the wing tanks on combat missions).
-
-## Power
-
-Knaacke says the B-50 had 56% more power. At 1/2, the power to weight ratio increased by 1.56*100/130 = 1.20. This is not dramatic.
