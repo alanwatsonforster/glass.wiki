@@ -105,6 +105,10 @@ The SAC shows a bomb bay FT with a capacity of 2250 gal (8500L, weight 14000, 73
 
 Knaacke says the B-50 had 56% more power. At 1/2, the power to weight ratio increased by 1.56*100/130 = 1.20. This is not dramatic.
 
+## ECM
+
+I assume the B50 has RWR-A, BJM-A2, and a countermeasures operator, like the B-29. Added in [79fe2c9](https://github.com/alanwatsonforster/apxo/commit/79fe2c969d45a8bf2ad62b204ef4803ba6acb02e).
+
 # Operational History
 
 In service June 1948 (Wikipedia).
