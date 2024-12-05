@@ -94,7 +94,7 @@ pilot, copilot, engineer, radio/electronic countermeasures operator, left side g
 
 All B-50As converted to nuclear bombers under the Saddletree program (Maacke, Little). Modifications completed between May and December 1948. Apparently never served as a conventional bomber. Subsequent modifications with winterization completed for March 1949 (Maacke, Little). Includes large single tank in bomb bay.
 
-Reading Maacke and Little, it seems that the B-50D did not have a similar program, but rather was dual purpose.
+Reading Maack, Little, and Ailing, it seems that the B-50D did not have a similar program, but rather was dual purpose.
 
 ## Bombs
 
@@ -128,7 +128,7 @@ B-50D in service from 1949 to 1955 (Maacke).
 
 # Bibliography
 
-- [Alling, in ”A History of the Air Force Atomic Energy Program 1943-1953](), Study 1, Ch. 1.
+- [Alling, in ”A History of the Air Force Atomic Energy Program 1943-1953](https://web.archive.org/web/20150805031520/http://www.foia.af.mil/shared/media/document/afd-091021-052.pdf), Study 1, Ch. 1.
 - [Baughter](http://www.joebaugher.com/usaf_bombers/b50.html)
 - [Little, “Air Force Participation in the Atomic Energy Program, 1943-1953”, Volume II, Part 2](https://web.archive.org/web/20160304113736/http://www.foia.af.mil/shared/media/document/afd-091021-047.pdf).
 - [Goebel](https://www.airvectors.net/avb29_2.html)
