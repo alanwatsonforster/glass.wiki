@@ -1,10 +1,14 @@
 # Versions and Variants
 
+## B-50A
+
+- [ADC for B-50A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50A.json)
+- [ADC for B-50A (Saddletree)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50A%20(Saddletree).json)
+
 ## B-50D
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50D.json)
-
-ADC uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in the airpower.io files area.
+- [ADC for B-50D](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50D.json)
+- [ADC for B-50D (Saddletree)](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-50D%20(Saddletree).json)
 
 # Notes and Modifications
 
