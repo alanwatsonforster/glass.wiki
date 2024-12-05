@@ -128,6 +128,7 @@ B-50D in service from 1949 to 1955 (Maacke).
 
 # Bibliography
 
+- [Alling, in ”A History of the Air Force Atomic Energy Program 1943-1953](), Study 1, Ch. 1.
 - [Baughter](http://www.joebaugher.com/usaf_bombers/b50.html)
 - [Little, “Air Force Participation in the Atomic Energy Program, 1943-1953”, Volume II, Part 2](https://web.archive.org/web/20160304113736/http://www.foia.af.mil/shared/media/document/afd-091021-047.pdf).
 - [Goebel](https://www.airvectors.net/avb29_2.html)
