@@ -8,6 +8,11 @@ ADC uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in t
 
 # Notes and Modifications
 
+## Original ADC
+
+The original ADC is one for a B-50D uploaded by Thomas Russ "Yahoo Legacy/AirPowerUploads/ADCs/ADC B50.doc" in the airpower.io files area. I have changed it extensively.
+
+
 ## Turn Rate
 
 In [71c4d5a](https://github.com/alanwatsonforster/apxo/commit/71c4d5a405bc68c2a539c2618bf2c6e86f88a380), I allow the B-50 to HT when CL and otherwise TT. See the discussion in [[ADCs — Bombers]].
