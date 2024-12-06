@@ -9,6 +9,7 @@ ADC adapted from that of the Mk.31.
 ## Avon Sabre Mk.31
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Avon%20Sabre%20Mk.31.json)
+- [ADC of “Late” variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Avon%20Sabre%20Mk.31%20(Late).json)
 
 ADC in APJ 25, as a variant of the Avon Sabre Mk.32.
 
