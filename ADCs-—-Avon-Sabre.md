@@ -25,6 +25,10 @@ ADC in APJ 25.
 
 The Mk.31 has the unslatted 6-3 wing. The Mk.30 is essentially a Mk.31 with the earlier slatted wing (Wikipedia). The minimum speeds and turn drags of the Mk.31 match those of the F-86F-25, which also has the unslatted 6-3 wing. This suggests that we can create an ADC for the Mk.30 by modifying that of the Mk-31 with the minimum speeds and turn drag of the F-86F-10. Added in [30c23b1](https://github.com/alanwatsonforster/apxo/commit/30c23b11cc4ed029e767ed874b547de33682565e).
 
+## Weight Limits
+
+The weight limits are given uniformly as 1000 per station. Both could carry a 200 US gal (167 gal) FT on the outer pylons. This weights about 1400. Wikipedia gives the load limits of the F-86F and Mk.32 as 5300 and states they can both carry two 1000 lb bombs and two 200 US gal FTs, which would be a total of about 4800. I have increased the outer pylon loads to 1500 and the total loads to 3000 for the Mk.30/31 and 5000 for the Mk.32.
+
 # Bibliography
 
 - [Farquar](http://www.adf-serials.com.au/research/avon-sabre.pdf)
