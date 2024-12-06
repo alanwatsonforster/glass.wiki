@@ -20,6 +20,8 @@ ADC in APJ 25.
 
 # Notes and Changes
 
+## Mk.30
+
 The Mk.31 has the unslatted 6-3 wing. The Mk.30 is essentially a Mk.31 with the earlier slatted wing (Wikipedia). The minimum speeds and turn drags of the Mk.31 match those of the F-86F-25, which also has the unslatted 6-3 wing. This suggests that we can create an ADC for the Mk.30 by modifying that of the Mk-31 with the minimum speeds and turn drag of the F-86F-10.
 
 
