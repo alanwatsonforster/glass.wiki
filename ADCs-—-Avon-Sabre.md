@@ -28,4 +28,5 @@ The Mk.31 has the unslatted 6-3 wing. The Mk.30 is essentially a Mk.31 with the 
 
 # Bibliography
 
+- [Farquar](http://www.adf-serials.com.au/research/avon-sabre.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/CAC_Sabre)
