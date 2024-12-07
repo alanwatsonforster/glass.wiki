@@ -38,6 +38,8 @@ Photo on page 29 of “Swift to Destroy” shows armorers with 60lb HE rockets.
 
 Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral tank and sixteen rockets (apparently RP-3) on dual rails. The caption states that dual rails were in short supply.
 
+[Photo](http://www.aviation-history.com/gloster/meteor.html) shows IAF Meteor with eight RP-3.
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avmeteor.html)
