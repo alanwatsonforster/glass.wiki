@@ -14,9 +14,16 @@ ADC appears as a variant of the F-51D ADC in APJ 32.
 
 The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one vertical), and I assume the F-6D did too (Wikipedia). Added in [6f6319a](https://github.com/alanwatsonforster/apxo/commit/6f6319ac58eb8098d0159d2f888180dc3ee0aaea).
 
+# Notes and Changes
+
+## Loads
+
+RAAF Mustangs used 500 lb bombs, 60 lb rockets, 260 lb fragmentation bombs, 455L napalm tanks, and “armor piercing high-velocity rockets" (Stephens, p. 225).
+
 # Bibliography
 
 - [National Museum of the USAF on K24 camera](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196129/k-24-camera/)
 - [Camera Wiki on K24 camera](http://camera-wiki.org/wiki/Kodak_K-24)
+- Stephens, Alan (1995). [Going Solo: The Royal Australian Air Force 1946–1971](https://web.archive.org/web/20170822135528/http://airpower.airforce.gov.au/APDC/media/PDF-Files/Historical%20Publications/HIST03-Going-Solo-The-Royal-Australian-Air-Force-1946-1971.pdf)
 - Thomson, Warren, F-51 Units of the Korean War, Osprey Press
 - [Wikipedia](https://en.wikipedia.org/wiki/North_American_P-51_Mustang)
