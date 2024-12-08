@@ -21,6 +21,10 @@ Typical air-to-ground loads:
 
 Stations 1 and 4 and stations 5-10 cannot be used simultaneously.
 
+## Other Versions
+
+- F.10 seems to the FB.11 without the under-wing stores or perhaps with stations 1-4 but not the stations for rockets and with less armor.
+
 # Operational History
 
 In service with RN in August 1947 (BAE).
