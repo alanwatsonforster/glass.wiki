@@ -54,6 +54,7 @@ ADC originally from APJ 25.
 # Bibliography
 
 - [Air Force photo of F-86F-35 and caption](https://www.af.mil/News/Photos.aspx?igphoto=2000593829)
+- [Baughter](http://www.joebaugher.com/usaf_fighters/p86.html)
 - [Goebel](http://airvectors.net/avf86.html)
 - [Wikipedia on F-86](https://en.wikipedia.org/wiki/North_American_F-86_Sabre)
 - [Wikipedia on F-86D](https://en.wikipedia.org/wiki/North_American_F-86D_Sabre)
