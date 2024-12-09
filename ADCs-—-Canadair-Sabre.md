@@ -37,5 +37,6 @@ Essentially an F-86E-1 (Goebel, Wikipedia). Added in [e60bc05](https://github.co
 
 # Bibliography
 
+- [Baughter](http://www.joebaugher.com/usaf_fighters/p86.html)
 - [Goebel](http://www.airvectors.net/avf86_3.html#m4)
 - [Wikipedia](https://en.wikipedia.org/wiki/Canadair_Sabre)
