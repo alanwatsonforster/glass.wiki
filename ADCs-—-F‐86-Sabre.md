@@ -1,4 +1,4 @@
-# Variants
+# Versions and Variants
 
 ## F-86A
 
@@ -50,6 +50,12 @@ ADC originally from APJ 25.
 - [ADC for late variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F-86K%20(Late).json)
 
 ADC originally from APJ 25.
+
+# Notes and Changes
+
+## Radar Ranging
+
+Baughter states the APG-30 was standard in the E.
 
 # Bibliography
 
