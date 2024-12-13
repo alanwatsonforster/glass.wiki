@@ -61,6 +61,7 @@ Baughter states the APG-30 was standard in the E.
 
 - [Air Force photo of F-86F-35 and caption](https://www.af.mil/News/Photos.aspx?igphoto=2000593829)
 - [Baughter](http://www.joebaugher.com/usaf_fighters/p86.html)
+- [Curtis, Duncan](https://www.amazon.com/North-American-Sabre-Crowood-Aviation/dp/1861263589), “North American F-86 Sabre”, 2000, Crowood Press.
 - [Goebel](http://airvectors.net/avf86.html)
 - [Wikipedia on F-86](https://en.wikipedia.org/wiki/North_American_F-86_Sabre)
 - [Wikipedia on F-86D](https://en.wikipedia.org/wiki/North_American_F-86D_Sabre)
