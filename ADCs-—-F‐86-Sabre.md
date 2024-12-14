@@ -18,7 +18,7 @@ ADC originally from APJ 25.
 
 ADC originally from APJ 25.
 
-The E has an all-flying tail.
+The E has an all-flying tail and radar ranging.
 
 ## F-86F
 
