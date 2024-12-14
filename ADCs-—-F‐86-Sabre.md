@@ -55,7 +55,7 @@ ADC originally from APJ 25.
 
 ## Radar Ranging
 
-Baughter states the APG-30 was standard in the E.
+Baughter and Curtis (p. 62) states the APG-30 was standard in the E. Curtis (pp. 22-23) states that it was also installed on the last 25 As.
 
 # Bibliography
 
