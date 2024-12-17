@@ -1,5 +1,5 @@
 - Map: 0
-- Ground units: 0 + 0.1 * stack position (0 to 3)
+- Ground units: 0.1 * stack position (1 to 4)
 - Path lines: 0.9
 - Live aircraft: altitude + 1
 - Killed aircraft: altitude + 1
