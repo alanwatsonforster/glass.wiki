@@ -1,0 +1,8 @@
+- Map: 0
+- Ground units: 0 + 0.1 * stack position (0 to 3)
+- Path lines: 0.9
+- Live aircraft: altitude + 1
+- Killed aircraft: altitude + 1
+- Missile: altitude + 1
+- Path dot: altitude at start + 1
+- Marker: altitude + 1
