@@ -5,4 +5,6 @@
 - Killed aircraft: altitude + 1
 - Missile: altitude + 1
 - Path dot: altitude at start + 1
+- Blast zone: maximum altitude + 1.5
+- Barrage fire: maximum altitude + 1.5
 - Marker: altitude + 1
