@@ -14,7 +14,7 @@ One built as an test-bed for the Orenda engine.
 
 ## Sabre Mk.4
 
-Essentially an F-86E-10 (Goebel, Wikipedia). Some refitted with the 6-3 wing.
+Essentially an F-86E-10 (Goebel, Wikipedia). Some refitted with the 6-3 wing from 1954 in RAF service (Curtis. p. 154) or before being transferred to other users.
 
 ## Sabre Mk.5
 
@@ -37,5 +37,6 @@ Essentially an F-86E-1 (Goebel, Wikipedia). Added in [e60bc05](https://github.co
 
 # Bibliography
 
+- Curtis, “North American F-86 Sabre,” Crowood, 2000
 - [Goebel](http://www.airvectors.net/avf86_3.html#m4)
 - [Wikipedia](https://en.wikipedia.org/wiki/Canadair_Sabre)
