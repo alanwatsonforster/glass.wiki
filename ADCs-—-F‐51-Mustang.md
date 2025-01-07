@@ -20,6 +20,8 @@ The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one 
 
 RAAF Mustangs used 500 lb bombs, 60 lb rockets, 260 lb fragmentation bombs, 455L napalm tanks, and “armor piercing high-velocity rockets" (Stephens, p. 225).
 
+USAF Mustangs also used the RAM/ATAR (Wikipedia on RAM)
+
 # Bibliography
 
 - [National Museum of the USAF on K24 camera](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196129/k-24-camera/)
@@ -27,3 +29,4 @@ RAAF Mustangs used 500 lb bombs, 60 lb rockets, 260 lb fragmentation bombs, 455L
 - Stephens, Alan (1995). [Going Solo: The Royal Australian Air Force 1946–1971](https://web.archive.org/web/20170822135528/http://airpower.airforce.gov.au/APDC/media/PDF-Files/Historical%20Publications/HIST03-Going-Solo-The-Royal-Australian-Air-Force-1946-1971.pdf)
 - Thomson, Warren, F-51 Units of the Korean War, Osprey Press
 - [Wikipedia](https://en.wikipedia.org/wiki/North_American_P-51_Mustang)
+- [Wikipedia on RAM](https://en.wikipedia.org/wiki/Ram_(rocket))
