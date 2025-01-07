@@ -20,7 +20,7 @@ The earlier P-51A has two K24 7-inch cameras (one oblique pointing left and one 
 
 RAAF Mustangs used 500 lb bombs, 60 lb rockets, 260 lb fragmentation bombs, 455L napalm tanks, and “armor piercing high-velocity rockets" (Stephens, p. 225).
 
-USAF Mustangs also used the RAM/ATAR (Wikipedia on RAM)
+USAF Mustangs used 100 lb, 250 lb, or 500 lb bombs or a pair of 110 US gal (750 lb) napalm tanks on the inner wing stations (Thomson). USAF Mustangs also used the RAM/ATAR (Wikipedia on RAM)
 
 # Bibliography
 
