@@ -43,6 +43,7 @@ Cleaver mentions the following versions:
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/avf4u.html)
+- [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
