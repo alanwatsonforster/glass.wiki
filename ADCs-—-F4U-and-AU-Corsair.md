@@ -36,6 +36,10 @@ Cleaver mentions the following versions:
 
 He makes no mention of the plain F4U-5 serving.
 
+## Versions Serving in Suez and Indo-China
+
+F4U-7 and AU-1 according to Wikipedia.
+
 ## F4U-4 and -4B
 
 The SAC of the F4U-4 and F4U-5 show quite similar performance. It looks like the additional power of the -5 is balanced by its heavier weight.
