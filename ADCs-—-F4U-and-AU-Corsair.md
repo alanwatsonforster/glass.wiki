@@ -22,23 +22,29 @@ ADC appears as a variant on the F4U-5 ADC from APJ 32.
 
 ## Notes and Changes
 
+## Versions Serving in Korea
+
 Cleaver mentions the following versions:
 
-- F4U-4: Six .50 cal machine guns. Max speed 448 mph. Rate of climb 4,500 ft/min. Engine 2,100 hp and 2,450 hp with water/alcohol injection. Used by USN. USMC.
-
-- F4U-4B: As F4U-4, but with four 20 mm cannon. Used by USN.
-
+- F4U-4: USN & USMC.
+- F4U-4B: USN.
 - F4U-4P: USN.
-
-- F4U-5: Max speed 470 mph. Rate of cluimb 4,850 mph. Engine 2,760 hp. Not mentioned as being used in Korea.
-
-- F4U-5N: AN/APS-19 radar in pod on starboard wing. USMC. USN.
-
-- F4U-5NL: Winterized F4U-5N.
-
-- F4U-5P: Photo reconnaissance. USMC. USN.
-
+- F4U-5N: USMC & USN.
+- F4U-5NL: Winterized F4U-5N. USMC & USN?
+- F4U-5P: USMC & USN.
 - AU-1. USMC.
+
+He makes no mention of the plain F4U-5 serving.
+
+## F4U-4 and -4B
+
+The SAC of the F4U-4 and F4U-5 show quite similar performance. It looks like the additional power of the -5 is balanced by its heavier weight.
+
+The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel). The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
+
+The -4B has four 20 mm M3, like the -5. I have no information on the ammunition capacity, but presume it was the same as the -5.
+
+ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
 
 ## Bibliography
 
