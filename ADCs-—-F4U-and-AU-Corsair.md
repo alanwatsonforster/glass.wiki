@@ -27,7 +27,7 @@ ADC appears as a variant on the F4U-5 ADC from APJ 32.
 Cleaver mentions the following versions:
 
 - F4U-4: USN & USMC.
-- F4U-4B: USN.
+- F4U-4B: USN & USMC.
 - F4U-4P: USN.
 - F4U-5N: USMC & USN.
 - F4U-5NL: Winterized F4U-5N. USMC & USN?
@@ -35,6 +35,8 @@ Cleaver mentions the following versions:
 - AU-1. USMC.
 
 He makes no mention of the plain F4U-5 serving.
+
+Cleaver (ch. 16) notes that the -4 was preferred to the -4B on carriers: “The reason for this lay in the fact that the cannon were difficult to service and arm when the wings were folded, while the machine guns were not. Aboard the carriers, it was not possible due to space limitations to service the Corsairs on the cramped hangar decks without their wings being folded.”
 
 ## Versions Serving in Suez and Indo-China
 
