@@ -52,6 +52,12 @@ The -4B has four 20 mm M3, like the -5. I have no information on the ammunition 
 
 ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
 
+## F4U-5N
+
+AN/APS-19 radar in pod on starboard wing.
+
+“Pilots of VMF(N)-513 and VMF(AW)-542 could use their AN/APS-19 radars to map the terrain below for nearly 80 miles ahead.”
+
 ## Bibliography
 
 - [Goebel](https://www.airvectors.net/avf4u.html)
