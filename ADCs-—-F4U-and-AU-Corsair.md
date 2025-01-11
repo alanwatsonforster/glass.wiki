@@ -50,7 +50,7 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 ## Guns
 
-The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel). However the SAC says it has 2400 rounds which would be 400 for each gun. The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
+The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel; Tilman, ch. 1). However the SAC says it has 2400 rounds which would be 400 for each gun. The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
 
 The -4B, -5, and AU-1 have four 20 mm M3 with 231 rounds per gun (SACs).
 
@@ -77,6 +77,7 @@ AN/APS-19 radar in pod on starboard wing.
 - [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
+- Tilman, Barrett, “Corsair: The F4U in World War II and Korea”
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
 
 
