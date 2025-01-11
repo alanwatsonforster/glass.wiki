@@ -46,11 +46,23 @@ F4U-7 and AU-1 according to Wikipedia.
 
 The SAC of the F4U-4 and F4U-5 show quite similar performance. It looks like the additional power of the -5 is balanced by its heavier weight.
 
-The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel). The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
+ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
 
-The -4B has four 20 mm M3, like the -5. I have no information on the ammunition capacity, but presume it was the same as the -5.
+## Guns
+
+The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel). However the SAC says it has 2400 rounds which would be 400 for each gun. The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
+
+The -4B, -5, and AU-1 have four 20 mm M3 with 231 rounds per gun (SACs).
 
 ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
+
+## Stores
+
+The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC).
+
+The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
+
+The AU-1 has ten Aero 14A bomb and rocket launchers in place of the rocket launchers and each has a capacity of 500 lb (SAC). Loads include ten HVAR, ten 260 lb BB, and six 500 lb BB (SAC). It has trhee Mk 51 racks, two on the wing and one centerline, each with a capacity of 2000 lb (SAC). The total bomb capacity is 8,200 lb (SAC). Only the wing pylons are capable of carrying FTs (SAC). Loads include 1000 lb BB, 150 gal FT (SAC).
 
 ## F4U-5N
 
@@ -62,6 +74,7 @@ AN/APS-19 radar in pod on starboard wing.
 
 - [Goebel](https://www.airvectors.net/avf4u.html)
 - [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
+- [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
