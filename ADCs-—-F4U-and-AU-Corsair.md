@@ -34,7 +34,7 @@ Cleaver mentions the following versions:
 - F4U-5P: USMC & USN.
 - AU-1. USMC.
 
-He makes no mention of the plain F4U-5 serving.
+He makes no mention of the plain F4U-5 serving. Tilman (Warbird, ch. 5) confirms that the -5 did not serve in Korea.
 
 Cleaver (ch. 16) notes that the -4 was preferred to the -4B on carriers: “The reason for this lay in the fact that the cannon were difficult to service and arm when the wings were folded, while the machine guns were not. Aboard the carriers, it was not possible due to space limitations to service the Corsairs on the cramped hangar decks without their wings being folded.”
 
@@ -94,6 +94,7 @@ AN/APS-19 radar in pod on starboard wing.
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - Tilman, Barrett, “Corsair: The F4U in World War II and Korea”
+- Tilman, Barrett, "Warbird Tech: The F4U Corsair", ????
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
 - White, “[Action Report of CAG2](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg2-50-1.pdf)”, 15 September to 2 October 1950.
 
