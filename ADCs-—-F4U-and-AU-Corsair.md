@@ -60,11 +60,13 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 ## Stores
 
-The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC).
+The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some F4U-4s used the AERO 14A in Korea (Daniels).
 
-The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC). The Mk 9 could be swapped with a Mk 55 bomb rack, which
+The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
 
-The AU-1 has ten Aero 14A bomb and rocket launchers (presumably similar to the AD's Aero 14 racks) in place of the rocket launchers and each has a capacity of 500 lb (SAC). Loads include ten HVAR, ten 260 lb BB, and six 500 lb BB (SAC). It has three Mk 51 racks, two on the wing and one centerline, each with a capacity of 2000 lb (SAC). The total bomb capacity is 8,200 lb (SAC). Only the wing pylons are capable of carrying FTs (SAC). Loads include 1000 lb BB, 150 gal FT (SAC).
+The AU-1 has ten AERO 14A bomb and rocket launchers (presumably similar to the AD's Aero 14 racks) in place of the rocket launchers and each has a capacity of 500 lb (SAC). Loads include ten HVAR, ten 260 lb BB, and six 500 lb BB (SAC). It has three Mk 51 racks, two on the wing and one centerline, each with a capacity of 2000 lb (SAC). The total bomb capacity is 8,200 lb (SAC). Only the wing pylons are capable of carrying FTs (SAC). Loads include 1000 lb BB, 150 gal FT (SAC).
+
+At least some F4U-5Ns in Kora used Mk 55 bomb racks and could carry 260 lb frag BB, 250 lb GP, and 100 lb GP (Daniels). 
 
 ## Fuel Tanks
 
