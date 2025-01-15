@@ -60,7 +60,9 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 ## Stores
 
-The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White) on the outer wings, but at least initially some has only rocket rails (Lantham). Starting in 1951, some F4U-4s used the AERO 14A in Korea (Brehm Daniels).
+The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White) on the outer wings, but at least initially some has only rocket rails (Lantham). Starting in 1951, some F4U-4s used the AERO 14A in Korea (Brehm Daniels).
+
+The -4 and -4B do not have a centerline stations (SAC), which is surprising since it existed on the F4U-1, but I can find no photographic evidence to contract this.
 
 The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
 
@@ -68,9 +70,11 @@ The AU-1 has ten AERO 14A bomb and rocket launchers (presumably similar to the A
 
 At least some F4U-5Ns in Kora used Mk 55 bomb racks and could carry 260 lb frag BB, 250 lb GP, and 100 lb GP (Daniels). 
 
+I will simply note that early war F4Us were limited to HVARs and in some cases 100/200 lb BBs, but from 1951 they could also used 250/500 lb BBs.
+
 ## Fuel Tanks
 
-Early tanks were 174 gal on the centerline pylon and 154 or 178 gal tanks on the two wing pylons (Dial)
+Early tanks were 174 gal on the centerline pylon and 154 or 178 gal tanks on the two wing pylons (Dial). The F4U-4, -4B, and -5 used 150 gal tanks (SAC).
 
 ## F4U-5N
 
