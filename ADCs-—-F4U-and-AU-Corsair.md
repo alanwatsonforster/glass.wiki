@@ -62,7 +62,7 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White) on the outer wings, but at least initially some has only rocket rails (Lantham). Starting in 1951, some F4U-4s used the AERO 14A in Korea (Brehm Daniels).
 
-The -4 and -4B do not have a centerline stations (SAC), which is surprising since it existed on the F4U-1, but I can find no photographic evidence to contract this.
+The -4 and -4B do not have a centerline stations (SAC), which is surprising since it existed on the F4U-1, but I can find no photographic evidence to contract this. I've seen several photos of -4/-4B with a FT on one wing (or napalm?) and a 500 lb BB on the other (e.g., Tillman, Warbirds, p. 76).
 
 The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
 
