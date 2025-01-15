@@ -60,7 +60,7 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 ## Stores
 
-The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White) on the outer wings, but at least initially some has only rocket rails (Lantham). Some F4U-4s used the AERO 14A in Korea (Daniels).
+The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White) on the outer wings, but at least initially some has only rocket rails (Lantham). Starting in 1951, some F4U-4s used the AERO 14A in Korea (Brehm Daniels).
 
 The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
 
@@ -80,6 +80,7 @@ AN/APS-19 radar in pod on starboard wing.
 
 ## Bibliography
 
+- Brehm, “[Action Report of CVG-101](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg101-30apr-4jun51.pdf)”, 30 April to 4 June 1951
 - Daniels, “[Action Report of ATG2](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/atg2a-52.pdf)”, 18 July to 4 September 1952.
 - Dial, “The Chance Vought F4U Corsair,” Profile Publications, 1965
 - [Goebel](https://www.airvectors.net/avf4u.html)
