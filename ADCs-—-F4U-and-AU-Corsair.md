@@ -66,6 +66,10 @@ The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylo
 
 The AU-1 has ten Aero 14A bomb and rocket launchers (presumably similar to the AD's Aero 14 racks) in place of the rocket launchers and each has a capacity of 500 lb (SAC). Loads include ten HVAR, ten 260 lb BB, and six 500 lb BB (SAC). It has three Mk 51 racks, two on the wing and one centerline, each with a capacity of 2000 lb (SAC). The total bomb capacity is 8,200 lb (SAC). Only the wing pylons are capable of carrying FTs (SAC). Loads include 1000 lb BB, 150 gal FT (SAC).
 
+## Fuel Tanks
+
+Early tanks were 174 gal on the centerline pylon and 154 or 178 gal tanks on the two wing pylons (Dial)
+
 ## F4U-5N
 
 AN/APS-19 radar in pod on starboard wing.
@@ -74,6 +78,7 @@ AN/APS-19 radar in pod on starboard wing.
 
 ## Bibliography
 
+- Dial, “The Chance Vought F4U Corsair,” Profile Publications, 1965
 - [Goebel](https://www.airvectors.net/avf4u.html)
 - [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
 - [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
