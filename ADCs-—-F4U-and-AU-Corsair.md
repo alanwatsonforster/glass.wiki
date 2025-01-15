@@ -60,7 +60,7 @@ ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonf
 
 ## Stores
 
-The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some F4U-4s used the AERO 14A in Korea (Daniels).
+The -4 and -4P have eight Mk5 rocket launchers and two wing pylons (SAC). The rocket launchers are for HVARs. The wing pylons can carry two 150 gal FTs, two 1000/500/250 lb BBs or two "A.R. 11.5" Tiny Tim rockets (SAC). The -4B is the same, but with Mk 9 rocket launchers in place of the Mk 5 rocker launchers (SAC). The -4 and -4B do not have a centerline stations (SAC). Some used the Mk8 shackle to carry 110 lb and 220 lb frag bombs (White). Some F4U-4s used the AERO 14A in Korea (Daniels).
 
 The -5 has eight Mk 9 rocket launchers, two wing pylons, and one centerline pylon (SAC). The rocket launchers are for HVARs. The wing pylons can carry “A.R. 11.75"” Tiny Tim rockets, two 500/100/1000 lb BBs, or two 150 gal FTs. The centerline pylon can carry a 500/100/1600/2000 lb BB or another Tiny Tim (SAC). The total bomb capacity is 5200 lb (SAC).
 
@@ -89,6 +89,7 @@ AN/APS-19 radar in pod on starboard wing.
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - Tilman, Barrett, “Corsair: The F4U in World War II and Korea”
 - [Wikipedia](https://en.wikipedia.org/wiki/Vought_F4U_Corsair)
+- White, “[Action Report of CAG2](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg2-50-1.pdf)”, 15 September to 2 October 1950.
 
 
 
