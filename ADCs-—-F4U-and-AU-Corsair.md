@@ -2,9 +2,11 @@
 
 ## F4U-4
 
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-4.json)
 
-## F4U-4D
+## F4U-4B
 
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-4B.json)
 
 ## F4U-5
 
@@ -16,7 +18,7 @@ ADC from APJ 32.
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
 
-Attack variant for USMC, with armor, oil coolers relocated to reduce vulnerability,  simplified superchargers, and two additional weapon racks.
+Attack variant for USMC, with armor, oil coolers relocated to reduce vulnerability,  simplified superchargers, and two additional weapon racks. ADC from APJ 32.
 
 ADC appears as a variant on the F4U-5 ADC from APJ 32.
 
