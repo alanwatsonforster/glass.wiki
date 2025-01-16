@@ -48,9 +48,9 @@ The SAC of the F4U-4 and F4U-5 show quite similar performance. It looks like the
 
 ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
 
-## F4U-5P
+## F4U-4P and F4U-5P
 
-This seems to be essentially a -5 with overhead and oblique cameras.
+These seems to be essentially a -4 or -5 (complete with guns and weapon stations) with an overhead or oblique cameras (SAC).
 
 Overhead: 5000 ft AGL and 220 kt (Tilman, Warbirds, p. 54)
 
@@ -99,6 +99,7 @@ AN/APS-19 radar in pod on starboard wing.
 - Lantham, “[Action Report of CVG-5](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg5-16-31jul50.pdf)”, 16 to 31 July 1950.
 - [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
 - [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
+- [SAC for F4U-4P](https://www.aahs-online.org/images/Navy_SAC/F4U-4P.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for F4U-5P](https://www.aahs-online.org/images/Navy_SAC/F4U-5P.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
