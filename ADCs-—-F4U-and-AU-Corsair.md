@@ -48,6 +48,14 @@ The SAC of the F4U-4 and F4U-5 show quite similar performance. It looks like the
 
 ADCs based on the above were created in [18c8bcb](https://github.com/alanwatsonforster/apxo/commit/18c8bcbcba1c6b2a2de8be5b6dea1b2ea28ff5d6).
 
+## F4U-5P
+
+This seems to be essentially a -5 with overhead and oblique cameras.
+
+Overhead: 5000 ft AGL and 220 kt (Tilman, Warbirds, p. 54)
+
+Oblique: 400 ft AGL and 280 kk (Tillman, Warbirds, p. 57)
+
 ## Guns
 
 The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel; Tilman, ch. 1). However the SAC says it has 2400 rounds which would be 400 for each gun. The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
