@@ -133,6 +133,10 @@ When used as a ground nav radar, the 80 nm range would be 280 hexes. This makes 
 
 Added in [8622611](https://github.com/alanwatsonforster/apxo/commit/8622611a1603e29ffe88f50dfdbceb001c6ce439).
 
+### Dive Brakes
+
+The undercarriage could be lowered or trailed to act as a dive break. The maximum speed for this was 380 kn = 440 mph. I have added this as a 0.5 FP drag.
+
 ## Bibliography
 
 - Brehm, “[Action Report of CVG-101](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg101-30apr-4jun51.pdf)”, 30 April to 4 June 1951
