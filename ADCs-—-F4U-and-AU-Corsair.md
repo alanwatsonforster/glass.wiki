@@ -131,6 +131,8 @@ Perhaps give is 70-10 and 180+ like the APG-36. I'm deliberately ignoring the st
 
 When used as a ground nav radar, the 80 nm range would be 280 hexes. This makes is much more powerful than other ground mapping radars. I'll leave this for the time being.
 
+Added in [8622611](https://github.com/alanwatsonforster/apxo/commit/8622611a1603e29ffe88f50dfdbceb001c6ce439).
+
 ## Bibliography
 
 - Brehm, “[Action Report of CVG-101](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg101-30apr-4jun51.pdf)”, 30 April to 4 June 1951
