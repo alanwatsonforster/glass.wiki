@@ -58,6 +58,8 @@ Overhead: 5000 ft AGL and 220 kt (Tilman, Warbirds, p. 54)
 
 Oblique: 400 ft AGL and 280 kk (Tillman, Warbirds, p. 57)
 
+Added in [cd0ec03](https://github.com/alanwatsonforster/apxo/commit/cd0ec039f32a7bff25ab7fd357ca7af10f9a981f).
+
 ## Guns
 
 The -4 has six .50 cals with 390 rounds per gun, or more precisely 400 each for the inner two guns and 375 for the outer guns (Goebel; Tilman, ch. 1). However the SAC says it has 2400 rounds which would be 400 for each gun. The Mustang had about 300 rounds per gun and its ADC gives it 10.0 ammunition. Scaling, the F4U-4 should have 13.0. 
