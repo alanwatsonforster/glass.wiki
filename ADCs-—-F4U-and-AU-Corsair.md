@@ -125,6 +125,7 @@ When used as a ground nav radar, the 80 nm range would be 280 hexes. This makes 
 - [SAC for F4U-4P](https://www.aahs-online.org/images/Navy_SAC/F4U-4P.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
 - [SAC for F4U-5P](https://www.aahs-online.org/images/Navy_SAC/F4U-5P.pdf)
+- [SAC for F4U-5N](https://www.aahs-online.org/images/Navy_SAC/F4U-5N.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - Tilman, Barrett, “Corsair: The F4U in World War II and Korea”
 - Tilman, Barrett, "Warbird Tech: The F4U Corsair", ????
