@@ -102,6 +102,9 @@ AN/APS-19 radar in pod on starboard wing.
 
 “Pilots of VMF(N)-513 and VMF(AW)-542 could use their AN/APS-19 radars to map the terrain below for nearly 80 miles ahead.” (Cleaver)
 
+"
+“The APS-19 radar carried by the Corsairs and Skyraiders was useless when it came to detecting landmarks on the ground or small troop units, while the mountainous terrain of North Korea blocked the radar from seeing what might otherwise have been seen. The APS-6 was better for ground mapping. The result was that the night fliers relied on visual spotting of targets.” (Cleaver)
+
 Range given as 100 miles (nm?) for surface targets and 20 nm for aircraft (70 hexes), with a scan range of 130 deg (Manual).
 
 - F-86L Sabre Dog APG-36 has 70-10 and 180+
