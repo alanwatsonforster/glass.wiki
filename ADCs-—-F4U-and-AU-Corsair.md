@@ -92,11 +92,25 @@ Early tanks were 174 gal on the centerline pylon and 154 or 178 gal tanks on the
 
 Fuel tanks updated in [606b10b](https://github.com/alanwatsonforster/apxo/commit/606b10b401b1a90c493f17d3fea7f058634c8ef8).
 
+## F4U-2
+
+AIA radar in pod on starboard wing and only five .50 cal and ammunition reduced to 250 rounds per gun. Effective range 2 miles. Quoted range 3 miles.
+
 ## F4U-5N
 
 AN/APS-19 radar in pod on starboard wing.
 
-“Pilots of VMF(N)-513 and VMF(AW)-542 could use their AN/APS-19 radars to map the terrain below for nearly 80 miles ahead.”
+“Pilots of VMF(N)-513 and VMF(AW)-542 could use their AN/APS-19 radars to map the terrain below for nearly 80 miles ahead.” (Cleaver)
+
+Range given as 100 miles (nm?) for surface targets and 20 nm for aircraft (70 hexes), with a scan range of 130 deg (Manual).
+
+- F-86L Sabre Dog APG-36 has 70-10 and 180+
+- F-89D Starfire E-6 has 100-20 and 180+
+- F-94A Scorpion APG-33 has 60-10 and 180+
+
+Perhaps give is 70-10 and 180+ like the APG-36. I'm deliberately ignoring the statement that is has a scan angle of 130 deg, since no other early radar has a 150+ arc. It does not seem to have any automatic tracking capability, although perhaps we can consider it to have to 8 nm (20 hexes) the 30 deg cone (limited arc).
+
+When used as a ground nav radar, the 80 nm range would be 280 hexes. This makes is much more powerful than other ground mapping radars. I'll leave this for the time being.
 
 ## Bibliography
 
@@ -105,6 +119,7 @@ AN/APS-19 radar in pod on starboard wing.
 - Dial, “The Chance Vought F4U Corsair,” Profile Publications, 1965
 - [Goebel](https://www.airvectors.net/avf4u.html)
 - Lantham, “[Action Report of CVG-5](https://www.history.navy.mil/content/dam/nhhc/research/archives/action-reports/Korean%20War%20Carrier%20Air%20Group%20Combat/PDF%27s/cvg5-16-31jul50.pdf)”, 16 to 31 July 1950.
+- [Manual for F4U-5N](https://stephentaylorhistorian.com/wp-content/uploads/2020/04/f4u-5n-corsair.pdf)
 - [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
 - [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
 - [SAC for F4U-4P](https://www.aahs-online.org/images/Navy_SAC/F4U-4P.pdf)
