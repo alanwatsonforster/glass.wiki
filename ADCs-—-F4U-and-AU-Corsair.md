@@ -135,7 +135,7 @@ Added in [8622611](https://github.com/alanwatsonforster/apxo/commit/8622611a1603
 
 ### Dive Brakes
 
-The undercarriage could be lowered or trailed to act as a dive break. The maximum speed for this was 380 kn = 440 mph. I have added this as a 0.5 FP drag.
+The undercarriage could be lowered or trailed to act as a dive break. They could be selected up to 380 kn = 440 mph, but once selected (and locked in place) could be used at higher speeds. I have added this as a 0.5 FP drag. Added in [227c0eb](https://github.com/alanwatsonforster/apxo/commit/227c0eb0a607e956d59c478a7613d46fffab34c2).
 
 ## Bibliography
 
