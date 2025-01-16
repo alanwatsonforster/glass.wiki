@@ -80,9 +80,13 @@ At least some F4U-5Ns in Kora used Mk 55 bomb racks and could carry 260 lb frag 
 
 I will simply note that early war F4Us were limited to HVARs and in some cases 100/200 lb BBs, but from 1951 they could also used 250/500 lb BBs.
 
+Stores updated in [606b10b](https://github.com/alanwatsonforster/apxo/commit/606b10b401b1a90c493f17d3fea7f058634c8ef8).
+
 ## Fuel Tanks
 
 Early tanks were 174 gal on the centerline pylon and 154 or 178 gal tanks on the two wing pylons (Dial). The F4U-4, -4B, and -5 used 150 gal tanks (SAC).
+
+Fuel tanks updated in [606b10b](https://github.com/alanwatsonforster/apxo/commit/606b10b401b1a90c493f17d3fea7f058634c8ef8).
 
 ## F4U-5N
 
