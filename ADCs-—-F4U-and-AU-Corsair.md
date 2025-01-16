@@ -8,15 +8,31 @@
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-4B.json)
 
+## F4U-4P
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-4P.json)
+
 ## F4U-5
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
 
 ADC from APJ 32.
 
+## F4U-5P
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5P.json)
+
+## F4U-5N
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5N.json)
+
+## F4U-5NL
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5NL.json)
+
 ## AU-1
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/F4U-5.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AU-1.json)
 
 Attack variant for USMC, with armor, oil coolers relocated to reduce vulnerability,  simplified superchargers, and two additional weapon racks. ADC from APJ 32.
 
