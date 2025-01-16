@@ -92,6 +92,7 @@ AN/APS-19 radar in pod on starboard wing.
 - [SAC for F4U-4](https://www.aahs-online.org/images/Navy_SAC/F4U-4.pdf)
 - [SAC for F4U-4B](https://www.aahs-online.org/images/Navy_SAC/F4U-4B.pdf)
 - [SAC for F4U-5](https://www.aahs-online.org/images/Navy_SAC/F4U-5.pdf)
+- [SAC for F4U-5P](https://www.aahs-online.org/images/Navy_SAC/F4U-5P.pdf)
 - [SAC for AU-1](https://www.aahs-online.org/images/Navy_SAC/AU-1.pdf)
 - Tilman, Barrett, “Corsair: The F4U in World War II and Korea”
 - Tilman, Barrett, "Warbird Tech: The F4U Corsair", ????
