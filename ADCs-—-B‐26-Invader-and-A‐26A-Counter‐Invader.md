@@ -1,10 +1,23 @@
-# B-26 Invader and A-26A Counter-Invader
+# ADCs
 
 ## B-26B
 
 - [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(Two%20Turrets).json)
 - [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(One%20Turret).json)
 - [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26B%20(No%20Turrets).json)
+
+## B-26C
+
+- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(Two%20Turrets).json)
+- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(One%20Turret).json)
+- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(No%20Turrets).json)
+
+## B-26K/A-26A
+
+- [ADC for B-26K](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26K.json)
+- [ADC for A-26A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-26A.json)
+
+# Notes and Changes
 
 ADC in APJ 51.
 
@@ -17,10 +30,6 @@ In WWII, Invaders destined for service in Europe had two turrets whereas those d
 Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/apxo/commit/8ec22cc2e1af97e637dac1ec30304cb45490b675).
 
 ## B-26C
-
-- [ADC for two-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(Two%20Turrets).json)
-- [ADC for one-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(One%20Turret).json)
-- [ADC for no-turret variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26C%20(No%20Turrets).json)
 
 ADC in APJ 51. 
 
@@ -38,10 +47,6 @@ The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal no
 
 Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/apxo/commit/8ec22cc2e1af97e637dac1ec30304cb45490b675).
 
-## B-26K/A-26A
-
-- [ADC for B-26K](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/B-26K.json)
-- [ADC for A-26A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-26A.json)
 
 ADC in APJ 51.
 
@@ -61,4 +66,5 @@ Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/a
 - Drendel, "A/B-26 Invader Illustrated"
 - [Goebel](https://www.airvectors.net/ava26.html)
 - Graham, “Fly By Knights”
+- Larson, “Douglas B-26 Invader,” JAAHS, Fall 2002
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
