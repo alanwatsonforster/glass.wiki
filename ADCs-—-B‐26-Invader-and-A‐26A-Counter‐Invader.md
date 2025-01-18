@@ -37,11 +37,14 @@ The original B-26C had two .50 cal nose guns on the right side. However, I see n
 
 The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
-B-26K converted from 40 B-26s by On Mark Engineering Company (Graham).
+In Korea, the turrets could be used to engage targets on the ground (Larson).
 
-All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses.
+Armament in Korea:
+- 14 x HVAR and 6 x Mk5 flares (Larson)
+- Parachute-retarded bombs (Larson)
+- Napalm, but less than 1% of the weight of bombs (Larson)
 
-Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
+B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses. Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
 
 The A-26A was simply a redesignation of the B-26K to as an attack aircraft to avoid having bombers fly from Thailand (Graham).
 
