@@ -44,6 +44,7 @@ Armament in Korea:
 - Parachute-retarded bombs (Larson)
 - Napalm, but less than 1% of the weight of bombs (Larson)
 - 2 x 500 lb under wings and 3000 lb in bomb bay (Fucci)
+- 6 x 23 lb "butterfly bomb" clusters and napalm (Jamison) 
 
 B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses. Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
 
@@ -56,5 +57,6 @@ The A-26A was simply a redesignation of the B-26K to as an attack aircraft to av
 - Fucci, “The 37th Bombardment Squadron (L) Night Intruder Black Nights — Korea”, JAAHS, Spring 2018
 - [Goebel](https://www.airvectors.net/ava26.html)
 - Graham, “Fly By Knights”
+- Jamison, “Nightmare of the Korean Hills,” JAAHS, Summer 1989
 - Larson, “Douglas B-26 Invader,” JAAHS, Fall 2002
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
