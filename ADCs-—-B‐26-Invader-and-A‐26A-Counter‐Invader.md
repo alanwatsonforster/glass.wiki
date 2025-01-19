@@ -39,6 +39,10 @@ The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal no
 
 In Korea, the turrets could be used to engage targets on the ground (Larson).
 
+The ADC for the -B/-C has on each wing
+- One station for 500 lb BB. This can be replaced with rails for 4 HVARs.
+- One station for 500 lb BB or FT. This can be replaced with rails for 3 HVARs. 
+
 Armament in Korea:
 - 14 x HVAR and 6 x Mk5 flares (Larson)
 - Parachute-retarded bombs (Larson)
