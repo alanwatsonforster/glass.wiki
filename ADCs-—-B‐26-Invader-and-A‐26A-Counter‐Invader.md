@@ -37,6 +37,8 @@ The original B-26C had two .50 cal nose guns on the right side. However, I see n
 
 The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
+Multiple photos (e..g, in Drendel) show dual .50 cal pods on all four wing hard points in place of the six wing guns.
+
 In Korea, the turrets could be used to engage targets on the ground (Larson).
 
 The ADC for the -B/-C has on each wing
