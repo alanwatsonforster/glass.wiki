@@ -31,7 +31,7 @@ Guns specified as 0.5 cal M2 in [8ec22cc](https://github.com/alanwatsonforster/a
 
 In Korea, some B-26Cs carried an H2S radar for night bombing (Baughter).
 
-The B-26C had a Norden bombsight (Drendel, p. 8).
+The B-26C had a Norden bombsight (Drendel, p. 8). The B-26 also had a bomb signal light in the tail so that a -C could command -Bs when to drop (McAuliffe).
 
 The original B-26C had two .50 cal nose guns on the right side. However, I see no evidence for these in the 1950s aircraft shown by Drendel. The letters by McAuliffe and Jamison to JAAHS confirm that although the -C was fitted for two guns at the factory, it flew without guns in Korea (and presumably later). The reason is not completely clear.
 
