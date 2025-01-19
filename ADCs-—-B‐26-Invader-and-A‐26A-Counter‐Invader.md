@@ -61,6 +61,7 @@ The A-26A was simply a redesignation of the B-26K to as an attack aircraft to av
 - [Goebel](https://www.airvectors.net/ava26.html)
 - Graham, “Fly By Knights”
 - McAuliffe, Letter to JAAHS, Fall 1990.
-- Jamison, “Nightmare of the Korean Hills,” JAAHS, Summer 1989
+- Jamison, “Nightmare of the Korean Hills,” JAAHS, Spring 1991
+- Jamison, Letter to JAAHS, Summer 1989
 - Larson, “Douglas B-26 Invader,” JAAHS, Fall 2002
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-26_Invader)
