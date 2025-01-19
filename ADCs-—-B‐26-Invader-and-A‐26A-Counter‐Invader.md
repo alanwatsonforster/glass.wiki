@@ -42,6 +42,7 @@ In Korea, the turrets could be used to engage targets on the ground (Larson).
 The ADC for the -B/-C has on each wing
 - One station for 500 lb BB. This can be replaced with rails for 4 HVARs.
 - One station for 500 lb BB or FT. This can be replaced with rails for 3 HVARs. 
+Drendel (p. 19) shows documentation again with two stations per wing for 500 lb bombs.
 
 Armament in Korea:
 - 14 x HVAR and 6 x Mk5 flares (Larson)
