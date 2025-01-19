@@ -62,6 +62,7 @@ Armament in Korea:
 - Large FT on wing (Jamison)
 - Search light and 500 lb (?) bomb under wing (Drendel, p. 47)
 - Fourteen HVARs, two 165 gal FTs, or two 110 gal napalm BBs
+- Four HVARs (outer) and napalm (inner) (Drendel, p. 68).
 
 B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses. Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham).
 
