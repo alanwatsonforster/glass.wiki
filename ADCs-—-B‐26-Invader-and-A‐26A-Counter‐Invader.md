@@ -33,7 +33,7 @@ In Korea, some B-26Cs carried an H2S radar for night bombing (Baughter).
 
 The B-26C had a Norden bombsight (Drendel, p. 8).
 
-The original B-26C had two .50 cal nose guns on the right side. However, I see no evidence for these in the 1950s aircraft shown by Drendel.
+The original B-26C had two .50 cal nose guns on the right side. However, I see no evidence for these in the 1950s aircraft shown by Drendel. The letters by McAuliffe and Jamison to JAAHS confirm that although the -C was fitted for two guns at the factory, it flew without guns in Korea (and presumably later). The reason is not completely clear.
 
 The B-26C has only the six .50 cal wing guns compared to the fourteen .50 cal nose and wing guns of the B-26B, but the original ADC does not reduce the gun damage. I have reduced the AtA damage rating from 7 to 4, which matches the six .50 cal guns of the F-80C.
 
