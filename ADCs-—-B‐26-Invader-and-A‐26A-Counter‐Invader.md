@@ -71,6 +71,7 @@ Armament in Vietnam
 
 Farm Gate:
 
+- Six cans of napalm under the wings (Bourne, in Graham)
 - Three wings stations on each wing (Williams, in Graham).
 - 500 lb napalm or occasionally 500 lb bombs on the wings and 4000 lb of frag clusters in the bomb bay (Williams, in Graham)
 - Napalm under the wings and 250 lb frag bombs internally (Rose, in Graham).
