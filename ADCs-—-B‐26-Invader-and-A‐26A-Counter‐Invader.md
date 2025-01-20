@@ -96,6 +96,12 @@ B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26K
 
 The A-26A was simply a redesignation of the B-26K to as an attack aircraft to avoid having bombers fly from Thailand (Graham).
 
+### RB-26C
+
+Two in Fram Gate
+- KA-1 36-inch camera in nose, panoramic and split cameras aft of the cockput. 52 or 54 photoflash cateridges in bomb bay (Alnwick, in Graham).
+- 24-inch camera in the nose, 6-inch wide-angle overhead camera, two K36 9-inch cameras left and right in bomb bay, two K17 9-inch cameras overhead and oblique right, in rear compartment. Photo tech in rear comparment. (Phillips, in Graham).
+
 ## Bibliography
 
 - [Baughter](http://www.joebaugher.com/usattack/a26.html)
