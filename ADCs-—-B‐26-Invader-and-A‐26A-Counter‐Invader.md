@@ -69,6 +69,10 @@ Armament in Korea:
 
 Armament in Vietnam
 
+Farm Gate:
+
+- Four to six 500 lb napal cans and 12 x 110 fragmentation bombs in the bomb bay.
+
 B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26Ks were fitted with eight-gun noses and had the wing guns deleted (Graham). Baughter states that these could be replaced by the glass nose, but  all of the images in Graham show them with gun noses. Four were loaned to Belgium for use in in the Congo in 1964 (Graham). Later, they flew interdiction missions in Laos from Nakhon Phanom RTAB in 1966–1969 (Graham). 
 
 - 4000 lb in bomb bay and 8000 lb under wings (Drendel)
