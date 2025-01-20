@@ -79,6 +79,7 @@ B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26K
 - M47 white phosphorous bombs (Drendel)
 - CBU-24/25/29/49 units (Drendel)
 - 250/500/750 Mk81/Mk82/M117 BB (Drendel)
+- Six flares on a rack on each wing and CBUs (Kittinger, in Graham).
 
 The A-26A was simply a redesignation of the B-26K to as an attack aircraft to avoid having bombers fly from Thailand (Graham).
 
