@@ -63,6 +63,7 @@ Armament in Korea:
 - Search light and 500 lb (?) bomb under wing (Drendel, p. 47)
 - Fourteen HVARs, two 165 gal FTs, or two 110 gal napalm BBs
 - Four HVARs (outer) and napalm (inner) (Drendel, p. 68).
+
 - One 500 lb (?) bomb and six HVARS per wind (Drendel, p. 74).
 
 Armament in Vietnam
@@ -72,14 +73,17 @@ B-26K converted from 40 B-26s by On Mark Engineering Company (Graham). All B-26K
 
 - 4000 lb in bomb bay and 8000 lb under wings (Drendel)
 - two SUU-025 flare dispensers, two LAU-3A RPs, and four CBU-14 units (Drendel)
-- 500/750 lb BLU-23/37 finned napalm (Drendel)
-- M31/M32 incendiary clusters (Drendel)
+- 500/750 lb BLU-23/37 finned napalm (Drendel, Graham)
+- M31/M32 incendiary clusters (Drendel, Graham)
 - M34/M35 incendiary bombs (Drendel)
 - M1A4 fragmentation clusters (Drendel)
 - M47 white phosphorous bombs (Drendel)
-- CBU-24/25/29/49 units (Drendel)
+- CBU-14/24/25/29/49 units (Drendel)
 - 250/500/750 Mk81/Mk82/M117 BB (Drendel)
 - Six flares on a rack on each wing and CBUs (Kittinger, in Graham).
+- BLU-10 250 lb unfinned napalm
+- BLU-23/32 500 lb finned napalm
+- BLU-1/27 750 lb finned napalm
 
 The A-26A was simply a redesignation of the B-26K to as an attack aircraft to avoid having bombers fly from Thailand (Graham).
 
