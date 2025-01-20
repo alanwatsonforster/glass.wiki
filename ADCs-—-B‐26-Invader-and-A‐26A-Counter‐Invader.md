@@ -63,6 +63,7 @@ Armament in Korea:
 - Search light and 500 lb (?) bomb under wing (Drendel, p. 47)
 - Fourteen HVARs, two 165 gal FTs, or two 110 gal napalm BBs
 - Four HVARs (outer) and napalm (inner) (Drendel, p. 68).
+- One parachute flare on each HVAR rail (Drendel, p. 73)
 
 - One 500 lb (?) bomb and six HVARS per wind (Drendel, p. 74).
 
