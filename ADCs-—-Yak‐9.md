@@ -5,7 +5,7 @@
 
 # Notes and Changes
 
-ADC for -9D originally from APJ 50.
+ADC for -9D originally from APJ 50. The vulnerability should be -2 with extra fuel, not +2 (fixed in [0d47a6e](https://github.com/alanwatsonforster/apxo/commit/0d47a6e3a58299644825bf1d6405d230743c1a48)).
 
 ## Versions used by KPAAF
 
