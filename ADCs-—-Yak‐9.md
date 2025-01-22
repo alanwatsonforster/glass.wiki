@@ -29,6 +29,8 @@ I added a -9U in [c705135](https://github.com/alanwatsonforster/apxo/commit/c705
 
 The -9P seems to have been a -9U with all-metal wings (Wikipedia).
 
+I added a -9U in [94843bc](https://github.com/alanwatsonforster/apxo/commit/94843bc0c4b4e70d8a669ec2de628d24c948e3e5).
+
 # Bibliography
 
 - [Airpages.ru](https://airpages.ru/eng/ru/yak9u.shtml) on the Yak-9U
