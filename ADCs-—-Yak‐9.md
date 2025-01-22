@@ -13,8 +13,9 @@ There seems to have been two Yak-9Us: one prototype with the VK-105PF engine and
 
 The performance was slightly better to previous versions; the records reported in some places were set by a lightened and specially prepared aircraft (Airpages.ru). Speed at sea level was 360 mph and at 16,000 ft was again 360 mph (slightly faster than the -D) and the ceiling was 35,000 ft (somewhat more than the 30,000 ft of the -D) (Airpages.ru). 
 
+## Yak-9P
 
-
+The -9P seems to have been a -9U with all-metal wings (Wikipedia).
 
 # Bibliography
 
