@@ -33,7 +33,7 @@ I added a -9U in [94843bc](https://github.com/alanwatsonforster/apxo/commit/9484
 
 ## Stores
 
-The APJ 50 ADC for the -9D has two stations for 225 lb BBs. I have seen no photographic or written evidence in support of this.
+The APJ 50 ADC for the -9D has two stations for 225 lb BBs. I have seen no photographic or written evidence in support of the Yak-9 carrying bombs, except for the -T and -B.
 
 # Bibliography
 
