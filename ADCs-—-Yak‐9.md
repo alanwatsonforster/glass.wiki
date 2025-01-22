@@ -13,7 +13,7 @@ Yak-9U and -9P, and perhaps -9T (Seidov).
 
 ## Yak-9T
 
-This seems to be an early version, similar to the -9D but without the extended range (Airpages.ru).
+This seems to be an early version, similar to the -9D but without the extended range and with a 37 mm NS-37 gun instead of the 20 mm gun(Airpages.ru).
 
 ## Yak-9U
 
