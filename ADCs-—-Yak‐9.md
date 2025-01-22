@@ -7,6 +7,14 @@
 
 ADC for -9D originally from APJ 50.
 
+## Versions used by KPAAF
+
+Yak-9U and -9P, and perhaps -9T (Seidov).
+
+## Yak-9T
+
+This seems to be an early version, similar to the -9D but without the extended range (Airpages.ru).
+
 ## Yak-9U
 
 There seems to have been two Yak-9Us: one prototype with the VK-105PF engine and one that reached production with VK-107A. Both were aremed with a 20 mm ShVAK and two 12.7 mm UBS with 170 rounds each. 
@@ -20,4 +28,5 @@ The -9P seems to have been a -9U with all-metal wings (Wikipedia).
 # Bibliography
 
 - [Airpages.ru](https://airpages.ru/eng/ru/yak9u.shtml) on the Yak-9U
+- Seidov, “Red Devils Over the Yalu”
 - [Wikipedia](https://en.wikipedia.org/wiki/Yakovlev_Yak-9)
