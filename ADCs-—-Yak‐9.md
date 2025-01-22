@@ -35,6 +35,12 @@ I added a -9U in [94843bc](https://github.com/alanwatsonforster/apxo/commit/9484
 
 The APJ 50 ADC for the -9D has two stations for 225 lb BBs. I have seen no photographic or written evidence in support of the Yak-9 carrying bombs, except for the -T and -B.
 
+## Guns
+
+Airpages.ru states that the 12.7 mm UBS had a rate of fire of 700-800 RPM when used synchronously. The 240 rounds of the -9D then correspond to an ammunition of 9.6 and the 170 rounds per gun of the -9U/-9P to 6.8.
+
+Wikipedia states that the 20 m ShVAK has a rate of fire of 700-800 RPM when used asynchronously. The 120 rounds then corresponds to an ammunition of 5.0.
+
 # Bibliography
 
 - [Airpages.ru](https://airpages.ru/eng/ru/yak9u.shtml) on the Yak-9U
