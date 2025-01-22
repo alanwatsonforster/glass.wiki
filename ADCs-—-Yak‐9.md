@@ -9,7 +9,9 @@ ADC for -9D originally from APJ 50.
 
 ## Versions used by KPAAF
 
-Yak-9U and -9P (Seidov). Seidov also says a -9T was captured at Kimpo, but then says it had a VK-107A engine, which would make it a -9U or -9P.
+Yak-9U and -9P (Seidov). 
+
+Seidov also says a -9T was captured at Kimpo, but then says it had a VK-107A engine, which would make it a -9U or -9P. O'Malley says it was a -9U, and the photograph seems to confirm it was a -9U or -9P.
 
 ## Yak-9T
 
@@ -28,5 +30,6 @@ The -9P seems to have been a -9U with all-metal wings (Wikipedia).
 # Bibliography
 
 - [Airpages.ru](https://airpages.ru/eng/ru/yak9u.shtml) on the Yak-9U
+- O'Malley, “[WTF? Captured Enemy Aircraft](https://www.vintagewings.ca/stories/wtf)”
 - Seidov, “Red Devils Over the Yalu”
 - [Wikipedia](https://en.wikipedia.org/wiki/Yakovlev_Yak-9)
