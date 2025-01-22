@@ -18,4 +18,5 @@ The performance was slightly better to previous versions; the records reported i
 
 # Bibliography
 
+- [Airpages.ru](https://airpages.ru/eng/ru/yak9u.shtml) on the Yak-9U
 - [Wikipedia](https://en.wikipedia.org/wiki/Yakovlev_Yak-9)
