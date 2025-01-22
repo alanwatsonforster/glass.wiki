@@ -11,7 +11,7 @@ ADC for -9D originally from APJ 50.
 
 There seems to have been two Yak-9Us: one prototype with the VK-105PF engine and one that reached production with VK-107A. Both were aremed with a 20 mm ShVAK and two 12.7 mm UBS with 170 rounds each. 
 
-The performance was slightly better to previous versions; the records reported in some places were set by a lightened and specially prepared aircraft (Airpages.ru). Speed at sea level was 360 mph and at 16,000 ft was again 360 mph (slightly faster than the -D) and the ceiling was 35,000 ft (Airpages.ru). 
+The performance was slightly better to previous versions; the records reported in some places were set by a lightened and specially prepared aircraft (Airpages.ru). Speed at sea level was 360 mph and at 16,000 ft was again 360 mph (slightly faster than the -D) and the ceiling was 35,000 ft (somewhat more than the 30,000 ft of the -D) (Airpages.ru). 
 
 
 
