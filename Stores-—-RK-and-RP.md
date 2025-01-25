@@ -33,7 +33,7 @@ This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0
 
 This appears in TSOH with a weight of 140, load of 1.0, soft attack strength of 2.0 and hard attack strength of 1.0.
 
-
+- 1944
 - 1 × 127 mm
 - Warhead explosive weight: 8 lb
 - Weight: 140 lb
