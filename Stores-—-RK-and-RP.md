@@ -2,7 +2,7 @@
 
 ## RP-3
 
-This is similar to the HVAR, but has less weight and so probably less range and velocity but a more powerful warhead. I assign load 1.0 and the same attack strengths as the HVAR. 
+This is similar to the HVAR, but has less weight and so probably less range and velocity but a more powerful warhead. I assign load 1.0 and the same attack strengths as the HVAR. Added in [b8a27b5](https://github.com/alanwatsonforster/air-power-rules/commit/b8a27b5ee50b7c5dd0f1d0a1bd59c75769cbb68a).
 
 - 1943
 - 1 × 127 mm
@@ -65,7 +65,17 @@ This appears in TSOH with a weight of 1200, load of 3.0, soft attack strength of
 
 - 1945
 - 1 × 298 mm
-- Warhead explosive weight: ?
+- Warhead explosive weight: 148.5 lb
 - Weight: 1255 lb
 - [Wikipedia](https://en.wikipedia.org/wiki/Tiny_Tim_(rocket))
+- [NAVSEA OP 1415 (1955)](http://bulletpicker.com/pdf/OP%201415%2C%20Rocket%20Assemblies.pdf)
+
+## RAM/ATAR
+
+I can find very little information on this, but let's assume it is like the HVAR but with the soft and hard attack strengths reversed. Added in [9982877](https://github.com/alanwatsonforster/air-power-rules/commit/9982877253066595f81f61dd89dc400fc5f687c8).
+
+- 1950
+- 1 × 165 mm
+- [Wikipedia](https://en.wikipedia.org/wiki/Ram_(rocket))
+
 
