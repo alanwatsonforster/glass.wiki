@@ -2,6 +2,10 @@
 
 ## RS-82
 
+This is similar to the S-8, but overall has less weight and so probably less range and velocity. Nevertheless, we can probably consider it to have load 0.5 and attack strengths of 0.5 against both soft and hard targets. Added in [7ec474e](https://github.com/alanwatsonforster/air-power-rules/commit/7ec474e241e9561cb2437de12697026d143a1784).
+
+- 1937
+- 1 × 82 mm
 - Warhead explosive weight: 1 lb
 - Weight: 15 lb
 
@@ -9,8 +13,20 @@
 
 ## RS-132
 
+- 1938<
+- 1 × 132 mm
 - Warhead explosive weight: 2 lb
 - Weight: 50 lb
 
 - [Wikipedia](https://en.wikipedia.org/wiki/RS-82_(rocket_family))
+
+## S-8
+
+This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0.5 and hard attack strength of 0.5.
+
+- 1 × 80 mm
+- Warhead explosive weight: 0.9 lb
+- Weight: 25 lb
+
+- [Wikipedia](https://en.wikipedia.org/wiki/S-8_(rocket))
 
