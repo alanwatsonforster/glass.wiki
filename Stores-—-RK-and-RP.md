@@ -41,6 +41,8 @@ This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0
 
 ## TRS-190
 
+This appears in TSOH with a weight of 100, load of 1.0, soft attack strength of 1.5 and hard attack strength of 1.0.
+
 - 1956
 - Weight: 46 kg = 101 lb
 - [Weaponssystem.net](https://weaponsystems.net/system/1163-190mm%20TRS-190)
