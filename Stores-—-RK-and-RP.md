@@ -59,3 +59,13 @@ This appears in TSOH with a weight of 140, load of 1.0, soft attack strength of 
 - Weight: 140 lb
 - [Wikipedia](https://en.wikipedia.org/wiki/High_Velocity_Aircraft_Rocket)
 
+## Tiny Tim
+
+This appears in TSOH with a weight of 1200, load of 3.0, soft attack strength of 4.0 and hard attack strength of 4.0.
+
+- 1945
+- 1 × 298 mm
+- Warhead explosive weight: ?
+- Weight: 1255 lb
+- [Wikipedia](https://en.wikipedia.org/wiki/Tiny_Tim_(rocket))
+
