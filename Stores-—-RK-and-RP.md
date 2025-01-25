@@ -47,6 +47,16 @@ This appears in TSOH with a weight of 100, load of 1.0, soft attack strength of 
 - Weight: 46 kg = 101 lb
 - [Weaponssystem.net](https://weaponsystems.net/system/1163-190mm%20TRS-190)
 
+## S-24
+
+This appears in TSOH with a weight of 350, load of 1.5, soft attack strength of 2.0 and hard attack strength of 2.0. Weight updated to 520 lb in [6b62dda](https://github.com/alanwatsonforster/air-power-rules/commit/6b62ddabbaa2b4b11d6c998bd4093eaef07bf5f7).
+
+- 1960?
+- Weight: 235 kg = 517 lb
+- Warhead explosive weight: 25.5 kg = 56 lb
+- [Weaponsystems.net](https://weaponsystems.net/system/1328-240mm%20S-24)
+- [Wikipedia](https://en.wikipedia.org/wiki/S-24_rocket)
+
 # US RK and RP
 
 ## HVAR
