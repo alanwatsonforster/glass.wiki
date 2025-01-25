@@ -8,16 +8,14 @@ This is similar to the S-8, but overall has less weight and so probably less ran
 - 1 × 82 mm
 - Warhead explosive weight: 1 lb
 - Weight: 15 lb
-
 - [Wikipedia](https://en.wikipedia.org/wiki/RS-82_(rocket_family))
 
 ## RS-132
 
-- 1938<
+- 1938
 - 1 × 132 mm
 - Warhead explosive weight: 2 lb
 - Weight: 50 lb
-
 - [Wikipedia](https://en.wikipedia.org/wiki/RS-82_(rocket_family))
 
 ## S-8
@@ -27,6 +25,14 @@ This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0
 - 1 × 80 mm
 - Warhead explosive weight: 0.9 lb
 - Weight: 25 lb
-
 - [Wikipedia](https://en.wikipedia.org/wiki/S-8_(rocket))
+
+# US RK and RP
+
+## HVAR
+
+- 1 × 127 mm
+- Warhead explosive weight: 8 lb
+- Weight: 140 lb
+- [Wikipedia](https://en.wikipedia.org/wiki/High_Velocity_Aircraft_Rocket)
 
