@@ -39,6 +39,10 @@ This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0
 - Weight: 25 lb
 - [Wikipedia](https://en.wikipedia.org/wiki/S-8_(rocket))
 
+## TRS-190
+
+- [Weaponssystem.net](https://weaponsystems.net/system/1163-190mm%20TRS-190)
+
 # US RK and RP
 
 ## HVAR
