@@ -2,9 +2,9 @@
 
 ## RP-3
 
-This is similar to the HVAR, but has less weight and so probably less range and velocity but a more powerful warhead. 
+This is similar to the HVAR, but has less weight and so probably less range and velocity but a more powerful warhead. I assign load 1.0 and the same attack strengths as the HVAR. 
 
-- 1944
+- 1943
 - 1 × 127 mm
 - Warhead explosive weight: 13 lb
 - Weight: 100 lb
