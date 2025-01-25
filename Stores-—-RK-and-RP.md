@@ -47,7 +47,7 @@ This appears in TSOH with a weight of 100, load of 1.0, soft attack strength of 
 - Weight: 46 kg = 101 lb
 - [Weaponssystem.net](https://weaponsystems.net/system/1163-190mm%20TRS-190)
 
-## S21/ARS-212
+## S-21/ARS-212
 
 This appears in TSOH with a weight of 260, load of 1.0, soft attack strength of 1.5 and hard attack strength of 2.0. Weight updated to 520 lb in [6b62dda](https://github.com/alanwatsonforster/air-power-rules/commit/6b62ddabbaa2b4b11d6c998bd4093eaef07bf5f7).
 
