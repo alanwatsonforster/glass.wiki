@@ -10,6 +10,12 @@ This is similar to the HVAR, but has less weight and so probably less range and 
 - Weight: 100 lb
 - [Wikipedia](https://en.wikipedia.org/wiki/RP-3)
 
+# French RK and RP
+
+## SNEB
+
+- [JRAFHS, vol 45](file:///Users/alan/Downloads/Journal_45_Seminar_conventional_weapons.pdf)
+
 # Soviet RK and RP
 
 ## RS-82
