@@ -65,11 +65,12 @@ Two could be carried by a MiG-15/17.
 
 This appears in TSOH with a weight of 350, load of 1.5, soft attack strength of 2.0 and hard attack strength of 2.0. Weight updated to 520 lb in [6b62dda](https://github.com/alanwatsonforster/air-power-rules/commit/6b62ddabbaa2b4b11d6c998bd4093eaef07bf5f7).
 
-- 1960?
+- 1960
 - Weight: 235 kg = 517 lb
 - Warhead explosive weight: 25.5 kg = 56 lb
 - [Weaponsystems.net](https://weaponsystems.net/system/1328-240mm%20S-24)
 - [Wikipedia](https://en.wikipedia.org/wiki/S-24_rocket)
+- [Ruslet](https://ruslet.webnode.cz/technika/ruska-technika/letecka-vyzbroj/nerizene-rakety/s-24-ars-240-buran/)
 
 # UB-8-57/UB-16-57/UB-32-57
 
