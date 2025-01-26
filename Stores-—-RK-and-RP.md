@@ -14,7 +14,7 @@ This is similar to the HVAR, but has less weight and so probably less range and 
 
 ## SNEB
 
-- [JRAFHS, vol 45](file:///Users/alan/Downloads/Journal_45_Seminar_conventional_weapons.pdf)
+- [JRAFHS, vol 45](https://www.rafmuseum.org.uk/documents/Research/RAF-Historical-Society-Journals/Journal_45_Seminar_conventional_weapons.pdf)
 
 # Soviet RK and RP
 
