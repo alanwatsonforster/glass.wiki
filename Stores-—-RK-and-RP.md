@@ -133,3 +133,4 @@ I assume these are similar to other 80 mm rockets. Weight is 25 lb, load is 0.5,
 - Weight 25 lb
 - Warhead explosive weight 1.9 lb
 - [Wikipedia](https://en.wikipedia.org/wiki/SNORA_and_SURA-D_rockets)
+- [Brochure](https://www.bulletpicker.com/pdf/SURA-Oerlikon-80mm-Rockets.pdf)
