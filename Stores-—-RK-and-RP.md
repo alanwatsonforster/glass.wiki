@@ -34,6 +34,8 @@ This is similar to the S-8, but overall has less weight and so probably less ran
 
 This appears in TSOH with a weight of 25, load of 0.5, soft attack strength of 0.5 and hard attack strength of 0.5.
 
+It doesn't appear to have been used singly, so I removed it in [593cd77](https://github.com/alanwatsonforster/air-power-rules/commit/593cd77dd2bd64f31fcd58dadce471db15e9a9a1).
+
 - 1 × 80 mm
 - Warhead explosive weight: 0.9 lb
 - Weight: 25 lb
