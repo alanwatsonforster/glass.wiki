@@ -69,6 +69,17 @@ This appears in TSOH with a weight of 350, load of 1.5, soft attack strength of 
 - [Weaponsystems.net](https://weaponsystems.net/system/1328-240mm%20S-24)
 - [Wikipedia](https://en.wikipedia.org/wiki/S-24_rocket)
 
+# UB-8-57/UB-16-57/UB-32-57
+
+These appear in TSOH and use the S-5 rocket.
+
+- ORO-57K = UB-8-57: 1955; 85 kg = 190 lb loaded
+- UB-16-57: 1960
+- UB-32-57: 1970?
+
+- [Wikipedia](https://en.wikipedia.org/wiki/S-5_rocket)
+- [Ruslet](https://ruslet.webnode.cz/technika/ruska-technika/letecka-vyzbroj/nerizene-rakety/s-5-ars-57-skvorec/)
+
 # US RK and RP
 
 ## HVAR
