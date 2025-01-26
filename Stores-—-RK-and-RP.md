@@ -111,6 +111,15 @@ I can find very little information on this, but let's assume it is like the HVAR
 - 1 × 165 mm
 - [Wikipedia](https://en.wikipedia.org/wiki/Ram_(rocket))
 
+## Zuni RPs
+
+- LAU-10: 4 x Zuni; 1959 (date of first-edition of NOTS TP 2244)
+- LAU-33: 2 x Zuni
+  - Could be carried by F-8 and F-4 in place of AIM-9s, so up to 8 Zunis.
+  - OV-10A
+  - [Thomason](https://thanlont.blogspot.com/2013/03/a-brief-history-of-f8u-crusader-armament.html)
+- LAU-37: 7 x Zuni
+
 # Spanish RKs
 
 ## SURA 80R
