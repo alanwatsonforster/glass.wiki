@@ -24,6 +24,8 @@ This is similar to the S-8, but overall has less weight and so probably less ran
 
 ## RS-132
 
+At first sight, we might consider this to be similar to a HVAR or RP-3, but the tiny explosive charge argues against this. I suggest 1.0 for the soft attack strength and 0.5 for the hard attack strength.
+
 - 1938
 - 1 × 132 mm
 - Warhead explosive weight: 2 lb
