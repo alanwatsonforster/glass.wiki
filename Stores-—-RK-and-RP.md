@@ -98,4 +98,13 @@ I can find very little information on this, but let's assume it is like the HVAR
 - 1 × 165 mm
 - [Wikipedia](https://en.wikipedia.org/wiki/Ram_(rocket))
 
+# Spanish RKs
 
+## SURA 80R
+
+I assume these are similar to other 80 mm rockets. Weight is 25 lb, load is 0.5, and attack strengths are both 0.5.
+
+- 1962
+- Weight 25 lb
+- Warhead explosive weight 1.9 lb
+- [Wikipedia](https://en.wikipedia.org/wiki/SNORA_and_SURA-D_rockets)
