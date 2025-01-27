@@ -1,6 +1,12 @@
 # ADCs
 
+- [A-10A](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/A-10A.json)
+
 # Notes and Changes
 
+Original A-10A ADC from [Puma](https://airpower.groups.io/g/main/files/Puma%27s%20Files/UnitedStates%20ADCs.xlsx)
+
 # Bibliography
+
+- [Wikipedia](https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II)
 
