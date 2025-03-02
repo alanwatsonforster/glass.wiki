@@ -2,21 +2,18 @@
 
 ## MiG-19S
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19S.json)
+- [ADC for Early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19S.json)
 
 ADC from TSOH. NATO reporting name is Farmer-C.
 
-## MiG-19P (Early)
+## MiG-19P
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19P (Early).json)
+- [ADC for Early variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19P%20(Early).json)
+- [ADC for Late variant](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19P%20(Late).json)
 
-ADC created by AWF by taking the characteristics of the two NR-23 cannons from the MiG-15P.
+ADC for the Late variant is from TSOH. NATO reporting name is Farmer-B. The TSOH ADC lists it as a "-19PF Farmer-D" but seems to correspond more to the "-19P Farmer-B" late versrion. 
 
-## MiG-19P (Late)
-
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19P (Late).json)
-
-ADC from TSOH. NATO reporting name is Farmer-B. The TSOH ADC lists it as a "-19PF Farmer-D" but seems to correspond more to the "-19P Farmer-B" late versrion. 
+ADC for the Early variant created by AWF by taking the characteristics of the two NR-23 cannons from the MiG-15P.
 
 ## MiG-19PM
 
