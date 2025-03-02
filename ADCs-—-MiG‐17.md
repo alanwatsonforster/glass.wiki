@@ -1,5 +1,11 @@
 # Versions and Variants
 
+## MiG-17
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-17.json)
+
+ADC created by AWF by removing the AB from the MiG-17F. NATO reporting name is Fresco-A. 
+
 ## MiG-17F
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-17F.json)
