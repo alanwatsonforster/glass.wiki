@@ -14,6 +14,10 @@ ADC from APJ 14
 
 # Notes and Changes
 
+## Rocket Pods
+
+The original ADCs assign 2 factors of rockets to the pods on the Mk 4B but 4.5 to the pods on the Mk 5. Both seem to carry 29 FFARs (Wikipedia).
+
 # Bibliography
 
 - [Goebel](https://www.airvectors.net/avcf100.html)
