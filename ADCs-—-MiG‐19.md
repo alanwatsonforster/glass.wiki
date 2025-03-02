@@ -6,11 +6,11 @@
 
 ADC from TSOH. NATO reporting name is Farmer-C.
 
-## MiG-19PF
+## MiG-19P
 
-- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19PF.json)
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/MiG-19P.json)
 
-ADC from TSOH. NATO reporting name is Farmer-D.
+ADC from TSOH. NATO reporting name is Farmer-B. The TSOH ADC lists it as a "-19PF Farmer-D" but seems to correspond more to the "-19P Farmer-B". 
 
 ## MiG-19PM
 
