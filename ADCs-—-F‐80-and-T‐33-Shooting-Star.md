@@ -28,7 +28,7 @@ Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/a
 
 ## RT-33A
 
-Drendel (p. 92) shows an RT-33A in service with the Armée de l'Air.
+Drendel (p. 92 and p. 102) shows an RT-33A in service with the Armée de l'Air and the Royal Thai AF.
 
 ## Notes
 
