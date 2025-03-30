@@ -57,3 +57,4 @@ Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral
 - [Wikipedia on No 77 Squadron RAAF](https://en.wikipedia.org/wiki/No._77_Squadron_RAAF)
 - [Swift to Destroy](https://hunterlivinghistories.com/wp-content/uploads/2020/07/Swift-to-Destroy-2020-FINAL.pdf), An Illustrated History of 77 Squadron RAAS 1942-2012 (Brown et al.)
 - Wilson, David, Lion Over Korea
+- White, Ian, “[A Short History of Air Intercept Radar and the British Night-Fighter](https://web.archive.org/web/20140714232332/http://600squadronassociation.com/uploads/A_SHORT_HISTORY_OF_AIR_INTERCEPT_RADAR_AND_THE_BRITISH_Pt_2.pdf)”
