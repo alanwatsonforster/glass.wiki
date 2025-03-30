@@ -29,6 +29,7 @@ The Mk.31 has the unslatted 6-3 wing. The Mk.30 is essentially a Mk.31 with the 
 
 - Curtis (p. 114) states that the Mk.32 could carry 100 gal (450L) and 167 gal (750L) FTs (perhaps on the inner pylons).
 - Wkipedia states they could carry 200 gal (910L) FTs on the outer pylons.
+- Farquar states that the Mk.32 could carry 100 gal FTs on the inner pylones and 167 gal FTs on the outer ones.
 
 ## Weight Limits
 
