@@ -40,7 +40,7 @@ Drendel (p. 13) states that RF-80Cs had one or two KF-14 cameras.
 
 ### Internal Fuel
 
-Drendel (p. 52) states that the T-33A had an internal capacity of 353 gal compared to 425 gal for the P-80C.
+Drendel (p. 52) states that the T-33A had an internal capacity of 353 gal compared to 425 gal for the P-80C. Scaling from the 135 FPs of the F-80C, this gives 112 FPs. Changed in [db5c52f](https://github.com/alanwatsonforster/apxo/commit/db5c52f564f379a3e7268709ee95afe27e91fe05).
 
 ### Fuel Tanks
 
