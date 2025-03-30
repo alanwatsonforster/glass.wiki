@@ -6,8 +6,6 @@
 
 ADC from TSOH.
 
-Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/apxo/commit/5d648cfe184e56db52e87879456f3b8b4f05f358) (Wikipedia).
-
 ## RF-80C
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/RF-80C.json)
@@ -30,9 +28,15 @@ Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/a
 
 ## Notes
 
-### Fuel
+### Guns
+
+Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/apxo/commit/5d648cfe184e56db52e87879456f3b8b4f05f358) (Wikipedia).
+
+### Fuel Tanks
 
 Misawa tanks has 265 gal of fuel (compared to the usual 165 gal), but stressed the wings (Thompson, ch. 2 & 3). According to the ADC for the F-80C, the wing-tip stations 1 and 4 have a capacity of 1100 lb but may be overloaded to 1500 lb at a cost of reducing the maximum turn rate to HT. The loads corresponding to 160 gallon (600 liter), 225 gallon (850 liter), and 265 gallon (1000 liter) tanks are 1100 lb, 1500 lb, and 1800 lb. Thus, the original the ADC does not permit mounting a 265 gallon wing-tip tank. I have modified the ADC to permit this in [2bdac9b](https://github.com/alanwatsonforster/apxo/commit/2bdac9bca63a80d6df43ce8388d179c18d7fe8f7).
+
+### Load
 
 Thompson (ch. 3) quotes a pilot stating that they routinely carried two 265 gal Misawa tanks, two 1000 lb bombs, and four HVARs.
 
