@@ -30,6 +30,8 @@ Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/a
 
 ### Guns
 
+Drendel (p. 12) states that the M2 machine guns of the P-80A were replaced by M3 machine guns in the P-80B.
+
 Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/apxo/commit/5d648cfe184e56db52e87879456f3b8b4f05f358) (Wikipedia).
 
 ### Fuel Tanks
