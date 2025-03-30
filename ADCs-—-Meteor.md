@@ -8,7 +8,6 @@ ADC from APJ 50.
 
 - The blind arc might better be 30L rather than 30-.
 
-
 ## Meteor FR.9
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/Meteor%20FR.9.json)
@@ -39,6 +38,14 @@ Photo on page 29 of “Swift to Destroy” shows armorers with 60lb HE rockets.
 Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral tank and sixteen rockets (apparently RP-3) on dual rails. The caption states that dual rails were in short supply.
 
 [Photo](http://www.aviation-history.com/gloster/meteor.html) shows IAF Meteor with eight RP-3.
+
+## Possible Additional Versions
+
+- PR.10.
+- NF.11.
+- NF.12: APS-21 radar.
+- NF.13: tropicalized NF.12.
+- NF.14: NF.11 with different canopy and longer nose.
 
 # Bibliography
 
