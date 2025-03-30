@@ -38,7 +38,9 @@ Misawa tanks has 265 gal of fuel (compared to the usual 165 gal), but stressed t
 
 ### Load
 
-Thompson (ch. 3) quotes a pilot stating that they routinely carried two 265 gal Misawa tanks, two 1000 lb bombs, and four HVARs.
+Thompson (ch. 3) quotes a Col. Clure Smith as stating that they routinely carried two 265 gal Misawa tanks, two 1000 lb bombs, and four HVARs. With this load, it required JATO to take off.
+
+Thompson (ch. 4) shows a photo of 7th FBS F-80s which appear to have Misawa tanks, napalm bombs on the mid-wing stations, and four HVARs on the inner stations (two on each wing stacked one above the other).
 
 ## Bibliography
 
