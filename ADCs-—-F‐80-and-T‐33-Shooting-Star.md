@@ -70,6 +70,14 @@ Thomson (ch. 5) quotes a pilot as saying they carried four 500-lb bombs. Might t
 
 Thomson (ch. 5) shows a photo of a 35th FBS F-80 armed with two 250-lb bombs on the mid-wing station and four 100-lb bombs on the inner-wing stations.
 
+The stations seem to be:
+
+- Two wing-tip stations with a capacity of 1100 lb (for 600L FTs or 500/1000-lb bombs)
+- Two mid-wing stations with a capacity of 1000 lb (2 HVARs or one 500/1000-lb bomb)
+- Four inner-wing stations with a capacity of 280 lb (2 HVARs or one 250-lb bomb).
+
+Added in [1aa5b7b](https://github.com/alanwatsonforster/apxo/commit/1aa5b7bb74aa86a4094d6d2119758389c36d69a8).
+
 ## Bibliography
 
 - Thompson, Warren, F-80 Units of the Korean War, Osprey
