@@ -43,9 +43,11 @@ Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral
 
 - PR.10.
 - NF.11.
+  - AI.10 (US SCR-720) radar (Goebel)
 - NF.12: APS-21 radar.
 - NF.13: tropicalized NF.12.
 - NF.14: NF.11 with different canopy and longer nose.
+  - AN/APQ-43 radar
 
 # Bibliography
 
