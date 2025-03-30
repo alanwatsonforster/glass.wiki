@@ -31,5 +31,6 @@ The weight limits are given uniformly as 1000 per station. Both could carry a 20
 
 # Bibliography
 
+- Curtis, “North American F-86 Sabre”, 2000, Crowood
 - [Farquar](http://www.adf-serials.com.au/research/avon-sabre.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/CAC_Sabre)
