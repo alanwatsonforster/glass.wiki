@@ -16,6 +16,12 @@ Misawa tanks has 265 gal of fuel (compared to the usual 165 gal), but stressed t
 
 ADC from TSOH, as a variant of the F-80C.
 
+## T-33A
+
+- [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/T-33A.json)
+
+ADC adapted from AT-33A by removing the underwing weapon stations.
+
 ## AT-33A
 
 - [ADC](https://github.com/alanwatsonforster/apxo/blob/main/apxo/aircraftdata/AT-33A.json)
