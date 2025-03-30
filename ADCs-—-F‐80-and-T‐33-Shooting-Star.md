@@ -26,6 +26,10 @@ ADC from TSOH, as a variant of the F-80. The original ADC refers to this as an "
 
 Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/apxo/commit/5d648cfe184e56db52e87879456f3b8b4f05f358), under the assumption that they are the same as in the F-80C.
 
+## RT-33A
+
+Drendel (p. 92) shows an RT-33A in service with the Armée de l'Air.
+
 ## Notes
 
 ### Guns
