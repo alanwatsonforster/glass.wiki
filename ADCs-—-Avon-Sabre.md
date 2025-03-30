@@ -29,7 +29,7 @@ The Mk.31 has the unslatted 6-3 wing. The Mk.30 is essentially a Mk.31 with the 
 
 - Curtis (p. 114) states that the Mk.32 could carry 100 gal (450L) and 167 gal (750L) FTs (perhaps on the inner pylons).
 - Wkipedia states they could carry 200 gal (910L) FTs on the outer pylons.
-- Farquar states that the Mk.32 could carry 100 gal FTs on the inner pylones and 167 gal FTs on the outer ones.
+- Farquhar states that the Mk.32 could carry 100 gal FTs on the inner pylones and 167 gal FTs on the outer ones.
 
 ## Weight Limits
 
@@ -38,5 +38,5 @@ The weight limits are given uniformly as 1000 per station. Both could carry a 20
 # Bibliography
 
 - Curtis, “North American F-86 Sabre”, 2000, Crowood
-- [Farquar](http://www.adf-serials.com.au/research/avon-sabre.pdf)
+- [Farquhar](http://www.adf-serials.com.au/research/avon-sabre.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/CAC_Sabre)
