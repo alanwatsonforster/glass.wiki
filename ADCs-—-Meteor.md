@@ -43,11 +43,14 @@ Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral
 
 - PR.10.
 - NF.11.
-  - AI.10 (US SCR-720) radar (Goebel)
-- NF.12: APS-21 radar.
-- NF.13: tropicalized NF.12.
-- NF.14: NF.11 with different canopy and longer nose.
-  - AN/APQ-43 radar
+  - AI Mk.10 (US SCR-720B) radar (Goebel/White)
+- NF.12: 
+  - AI MK.21 (APS-57) radar (White)
+- NF.13: 
+  - Tropicalized NF.12 (Goebel/White)
+- NF.14: 
+  - NF.11 with different canopy and longer nose.
+  - What says APS-57 radar. Gobel says AN/APS-21 radar, but this seems to be a confusion with the Mk.21 radar.
 
 # Bibliography
 
@@ -55,6 +58,7 @@ Photo on page 33 of “Swift to Destroy” shows an RAAF Meteor with the ventral
 - [Tempora Aviation Museum](https://aviationmuseum.com.au/gloster-meteor-f-8/)
 - [Wikipedia on Meteor](https://en.wikipedia.org/wiki/Gloster_Meteor)
 - [Wikipedia on No 77 Squadron RAAF](https://en.wikipedia.org/wiki/No._77_Squadron_RAAF)
+- [Wikipedia on AI radar](https://en.wikipedia.org/wiki/Aircraft_interception_radar
 - [Swift to Destroy](https://hunterlivinghistories.com/wp-content/uploads/2020/07/Swift-to-Destroy-2020-FINAL.pdf), An Illustrated History of 77 Squadron RAAS 1942-2012 (Brown et al.)
 - Wilson, David, Lion Over Korea
 - White, Ian, “[A Short History of Air Intercept Radar and the British Night-Fighter](https://web.archive.org/web/20140714232332/http://600squadronassociation.com/uploads/A_SHORT_HISTORY_OF_AIR_INTERCEPT_RADAR_AND_THE_BRITISH_Pt_2.pdf)”
