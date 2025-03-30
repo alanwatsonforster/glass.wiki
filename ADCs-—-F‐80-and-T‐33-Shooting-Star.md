@@ -38,9 +38,20 @@ Misawa tanks has 265 gal of fuel (compared to the usual 165 gal), but stressed t
 
 ### Load
 
+Thompson mentions in many places the use of 500-lb bombs.
+
+
 Thompson (ch. 3) quotes a Col. Clure Smith as stating that they routinely carried two 265 gal Misawa tanks, two 1000 lb bombs, and four HVARs in the winter of 1951. With this load, it required JATO to take off. The 1000 lb bombs were for attacking the bridges across the Yalu.
 
 Thompson (ch. 4) shows a photo of 7th FBS F-80s which appear to have Misawa tanks, napalm bombs on the mid-wing stations, and four HVARs on the inner stations (two on each wing stacked one above the other).
+
+Thompson (ch. 4) mentions a "90 gal napalm tank". This would be about 340L.
+
+Thompson (ch. 5) quotes a pilot as saying that the napalm tanks were of low quality and restricted the approach speed.
+
+Thompson (ch. 5) mentions a load of two 500-lb bombs and four 250-lb fragmentation bombs. I presume the 250-lb bombs were carried in place of HVARs.
+
+Thomson (ch. 5) quotes a pilot as saying they carried four 500-lb bombs. Might this have been using the wing-tip stations?
 
 ## Bibliography
 
