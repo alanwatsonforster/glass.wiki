@@ -57,3 +57,4 @@ Four 20 mm M3 each with 200 rounds (SAC). Guns changed from Mk 12 (from the orig
 - [Wikipedia](https://en.wikipedia.org/wiki/Douglas_A-1_Skyraider)
 - [Wikipedia on Farm Gate](https://en.wikipedia.org/wiki/Operation_Farm_Gate)
 - [Air Force Magazine on A-1E](https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2007/June%202007/0607classics.pdf), which mentions the A-1E was used in Farm Gate with a Vietnamese crew member.
+- Leone, Dario, [Article on weapons](https://theaviationgeekclub.com/this-cool-photo-features-the-impressive-ordnance-load-carried-by-an-a-1-skyraider-during-a-sandy-mission/)
