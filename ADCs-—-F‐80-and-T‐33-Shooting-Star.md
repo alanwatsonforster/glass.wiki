@@ -53,6 +53,8 @@ Thompson (ch. 5) mentions a load of two 500-lb bombs and four 250-lb fragmentati
 
 Thomson (ch. 5) quotes a pilot as saying they carried four 500-lb bombs. Might this have been using the wing-tip stations?
 
+Thomson (ch. 5) shows a photo of a 35th FBS F-80 armed with two 250-lb bombs on the mid-wing station and four 100-lb bombs on the inner-wing stations.
+
 ## Bibliography
 
 - Thompson, Warren, F-80 Units of the Korean War, Osprey
