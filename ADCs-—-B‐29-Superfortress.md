@@ -119,6 +119,8 @@ Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github
 
 Dorr (ch. 2) shows a photo of a forward dorsal turret with four guns.
 
+All of the B-29s shown in color plates by Dorr have forward dorsal turrets with four guns.
+
 ## Fuel Tanks
 
 - The SAC shows the bomb-bay tanks as having a capacity of 1280 gal. They are actually two 640 gal tanks (Howett). Added in [12aad42](https://github.com/alanwatsonforster/apxo/commit/12aad420a4efb3e6b8635b402c7dd74a16acb645) and 
