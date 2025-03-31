@@ -46,6 +46,8 @@ Drendel (p. 13) states that RF-80Cs had one or two KF-14 cameras.
 
 Drendel (p. 52) states that the T-33A had an internal capacity of 353 gal compared to 425 gal for the P-80C. Scaling from the 135 FPs of the F-80C, this gives 112 FPs. Changed in [db5c52f](https://github.com/alanwatsonforster/apxo/commit/db5c52f564f379a3e7268709ee95afe27e91fe05).
 
+Yip (p. 134) states that the RT-33A can carry a maximum of 978 gal is 165 gal more than the T-33A. This would seem to agree since 460 (two 230 gal tanks) + 353 (T-33A internal) + 165 = 978. Thus, the internal fuel of the RF-33A is 518 gal. Scaling from the 135 FPs of the F-80C, this gives 165 FPs.
+
 ### Fuel Tanks
 
 Misawa tanks has 265 gal of fuel (compared to the usual 165 gal), but stressed the wings (Thompson, ch. 2 & 3). According to the ADC for the F-80C, the wing-tip stations 1 and 4 have a capacity of 1100 lb but may be overloaded to 1500 lb at a cost of reducing the maximum turn rate to HT. The loads corresponding to 160 gallon (600 liter), 225 gallon (850 liter), and 265 gallon (1000 liter) tanks are 1100 lb, 1500 lb, and 1800 lb. Thus, the original the ADC does not permit mounting a 265 gallon wing-tip tank. I have modified the ADC to permit this in [2bdac9b](https://github.com/alanwatsonforster/apxo/commit/2bdac9bca63a80d6df43ce8388d179c18d7fe8f7).
