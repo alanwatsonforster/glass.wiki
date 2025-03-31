@@ -89,4 +89,5 @@ Added in [1aa5b7b](https://github.com/alanwatsonforster/apxo/commit/1aa5b7bb74aa
 - [Wikipedia on T-33](https://en.wikipedia.org/wiki/Lockheed_T-33)
 - [T-33B SAC](https://www.aahs-online.org/images/Navy_SAC/T-33B.pdf)
 - [AFSC T-33A Performance Evaluation](https://apps.dtic.mil/sti/tr/pdf/AD0258317.pdf)
+- Yip, W, “[Lockheed's RT-33A](https://www.aahs-online.org/pubs/journals/files/692133.pdf)”, AAHSJ, Summer 2024, pp. 133-146
 
