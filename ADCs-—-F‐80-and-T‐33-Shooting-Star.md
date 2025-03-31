@@ -28,7 +28,9 @@ Guns specified as .50 cal M3 in [5d648cf](https://github.com/alanwatsonforster/a
 
 ## RT-33A
 
-Drendel (pp. 88, 92, 102, and 103) shows an RT-33A in service with the Armée de l'Air, the Royal Thai AF, Turkish AF, and the Imperial Iranian AF. Wikipedia states that the rear cockpit was used for other equipment.
+Drendel (pp. 88, 92, 102, and 103) shows an RT-33A in service with the Armée de l'Air, the Royal Thai AF, Turkish AF, and the Imperial Iranian AF. Yip states that the rear cockpit was used for equipment relocated from the nose of the T-33A and for fuel.
+
+Added in [b5e763e](https://github.com/alanwatsonforster/apxo/commit/b5e763e9e925c6f808ab7000c7ba832a6382bc06).
 
 ## Notes
 
