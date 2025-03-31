@@ -117,7 +117,7 @@ The guns are specified as .50 cal M2 in [a991a31](https://github.com/alanwatsonf
 
 Third .50 cal in tail, replacing the 20 mm M2, added in [571fa22](https://github.com/alanwatsonforster/apxo/commit/571fa22f640b09fc04bc0c51e12ac17eb69bde2c) for Korean War aircraft (Dorr, ch. 1).
 
-Dorr (ch. 2) shows a photo of a forward dorsal turret with four guns.
+Dorr (ch. 1 and 2) shows photos of B-29s with forward dorsal turret with four guns.
 
 All of the B-29s shown in color plates by Dorr have forward dorsal turrets with four guns.
 
