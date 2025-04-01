@@ -45,7 +45,7 @@ Given the similarity between their fire-control systems and rates of fire, the r
 - Tu-4		0=2	1=1	2=1	Ammo = 20		AtA = 4	60+ arc
 - Tu-4		0=3	1=2	2=2	Ammo = 20		AtA = 4	60− arc
 
-The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The weight of the NS-23 round is about 6.2 oz. Assuming the same weight of ammunition, the Tu-4 would carry 380 rounds per gun. With a rate of 550 RPM, this gives 20 two-second bursts.
+The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The weight of the NS-23 round is about 12 oz ([Arsenal](https://arsenal-defense.com/wp-content/uploads/spec-sheets/TP_23x115_AIR.pdf)). Assuming the same weight of ammunition, the Tu-4 would carry 200 rounds per gun. With a rate of 550 RPM, this gives 11 two-second bursts.
 
 ## Radar
 
