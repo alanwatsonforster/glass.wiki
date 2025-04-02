@@ -57,6 +57,10 @@ Wikipedia (quoting Gordon) states that the bomb load was six 1,000 kg (2,200 lb)
 
 I am assuming the M46 series was carried. Comparing it to the B-29A, a reasonable guess is two 1500 kg, six 500 kg, or twelve 250 kg bombs per bay.
 
+## FTs
+
+I presume the Soviets deployed internal FTs like those in the B-29.
+
 ## Nuclear Weapons
 
 Added to Tu-4A in [624b2d5](https://github.com/alanwatsonforster/apxo/commit/624b2d578a4ff93d2fd2c8f36ee3104ac4641200).
