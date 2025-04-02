@@ -60,7 +60,7 @@ I am assuming the M46 series was carried. Comparing it to the B-29A, a reasonabl
 
 ## FTs
 
-I presume the Soviets deployed internal FTs like those in the B-29.
+I presume the Soviets deployed internal FTs like those in the B-29. Added in [2d81218](https://github.com/alanwatsonforster/apxo/commit/2d81218ee0aaa166e1c80f16eeb6519176d520df) and [a253f9d](https://github.com/alanwatsonforster/apxo/commit/a253f9d40113dbfbc4b4e4eb193fd6e4c28d14c6).
 
 ## Nuclear Weapons
 
