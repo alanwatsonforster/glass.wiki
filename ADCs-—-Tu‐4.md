@@ -51,6 +51,10 @@ The ammunition of the B-29 is given as 500 rounds or about 150 lb per gun. The w
 
 I doubt the Tu-4 had radar. Removed in [faab60](https://github.com/alanwatsonforster/apxo/commit/2faab6011d7566f6ca941e21c1f7b522ff94bf32).
 
+## Bomb Load
+
+Wikipedia (quoting Gordon) states that the bomb load was six 1,000 kg (2,200 lb) bombs = 13,200 lb total. I don't think the M46 series had a 1,000 kg variant, but the M54 series does. The B-29A could carry eight 2,000 lb bombs = 16,000 lb total.
+
 ## Nuclear Weapons
 
 Added to Tu-4A in [624b2d5](https://github.com/alanwatsonforster/apxo/commit/624b2d578a4ff93d2fd2c8f36ee3104ac4641200).
