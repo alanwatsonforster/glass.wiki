@@ -53,7 +53,9 @@ I doubt the Tu-4 had radar. Removed in [faab60](https://github.com/alanwatsonfor
 
 ## Bomb Load
 
-Wikipedia (quoting Gordon) states that the bomb load was six 1,000 kg (2,200 lb) bombs = 13,200 lb total. I don't think the M46 series had a 1,000 kg variant, but the M54 series does. The B-29A could carry eight 2,000 lb bombs = 16,000 lb total.
+Wikipedia (quoting Gordon) states that the bomb load was six 1,000 kg (2,200 lb) bombs = 13,200 lb total. I don't think the M46 series had a 1,000 kg variant, but the M54 series does. 
+
+I am assuming the M46 series was carried. Comparing it to the B-29A, a reasonable guess is two 1500 kg, six 500 kg, or twelve 250 kg bombs per bay.
 
 ## Nuclear Weapons
 
