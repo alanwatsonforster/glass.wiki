@@ -55,7 +55,8 @@ I doubt the Tu-4 had radar. Removed in [faab60](https://github.com/alanwatsonfor
 
 Wikipedia (quoting Gordon) states that the bomb load was six 1,000 kg (2,200 lb) bombs = 13,200 lb total. I don't think the M46 series had a 1,000 kg variant, but the M54 series does. 
 
-I am assuming the M46 series was carried. Comparing it to the B-29A, a reasonable guess is two 1500 kg, six 500 kg, or twelve 250 kg bombs per bay.
+I am assuming the M46 series was carried. Comparing it to the B-29A, a reasonable guess is two 1500 kg, six 500 kg, or twelve 250 kg bombs per bay. Added in [e55d0dd](https://github.com/alanwatsonforster/apxo/commit/e55d0dd8a505ec074af6063614089593241af6fa).
+
 
 ## FTs
 
@@ -71,6 +72,11 @@ Added to Tu-4A in [624b2d5](https://github.com/alanwatsonforster/apxo/commit/624
 ## Radar
 
 The Tu-4 (may)[https://nuclearcompanion.com/data/tupolev-tu-4-standard-specification-performance/] have been equipped with a navigation radar.
+
+## Tu-4A
+
+I presume the Tu-4A was stripped, like the Silverplate/Saddletree B-29s. Added in 
+
 
 # Bibliography
 
