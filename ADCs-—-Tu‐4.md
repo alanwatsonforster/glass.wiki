@@ -75,7 +75,7 @@ The Tu-4 (may)[https://nuclearcompanion.com/data/tupolev-tu-4-standard-specifica
 
 ## Tu-4A
 
-I presume the Tu-4A was stripped, like the Silverplate/Saddletree B-29s. Added in [cfd5e7b](https://github.com/alanwatsonforster/apxo/commit/cfd5e7b42f714086cc7ff712895a3fdbaba31d4b).
+I presume the Tu-4A was stripped, like the Silverplate/Saddletree B-29s. Added in [cfd5e7b](https://github.com/alanwatsonforster/apxo/commit/cfd5e7b42f714086cc7ff712895a3fdbaba31d4b) and [c4f6ef1](https://github.com/alanwatsonforster/apxo/commit/c4f6ef185207aa902909689a25cbad6d601c028a).
 
 # Bibliography
 
