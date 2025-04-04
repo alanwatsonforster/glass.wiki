@@ -79,4 +79,5 @@ I presume the Tu-4A was stripped, like the Silverplate/Saddletree B-29s. Added i
 
 # Bibliography
 
+- [Tokarev], Maksim Y., “[Kamikazes: The Soviet Legacy](https://digital-commons.usnwc.edu/nwc-review/vol67/iss1/7/)” (Tu-4k)
 - [Wikipedia](https://en.wikipedia.org/wiki/Tupolev_Tu-4)
